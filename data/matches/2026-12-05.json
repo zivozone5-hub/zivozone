@@ -4,36 +4,6 @@
   "timezone": "Asia/Amman",
   "matches": [
     {
-      "id": "tsdb-2420145",
-      "league": {
-        "id": "tsdb-4638",
-        "key": "tsdb-4638",
-        "ar": "بطولة كرة القدم",
-        "icon": "⚽"
-      },
-      "leagueName": "بطولة كرة القدم",
-      "leagueRaw": "Georgian Erovnuli Liga",
-      "leagueKey": "tsdb-4638",
-      "date": "2026-12-05T09:30:00",
-      "dateKey": "2026-12-05",
-      "home": "Dinamo Tbilisi",
-      "away": "Samgurali Tskhaltubo",
-      "homeShort": "Dinamo Tbilisi",
-      "awayShort": "Samgurali Tskhaltubo",
-      "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/mtef0m1781222095.png",
-      "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/9pwe0q1610049557.png",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "UPCOMING",
-      "statusText": "NS",
-      "venue": "Boris Paichadze Dinamo Arena",
-      "city": "",
-      "broadcast": [],
-      "source": "TheSportsDB",
-      "sourceLeagueId": "4638",
-      "summaryUrl": "https://www.thesportsdb.com/event/2420145"
-    },
-    {
       "id": "tsdb-2399215",
       "league": {
         "id": "tsdb-4358",
@@ -92,6 +62,36 @@
       "source": "TheSportsDB",
       "sourceLeagueId": "4358",
       "summaryUrl": "https://www.thesportsdb.com/event/2399222"
+    },
+    {
+      "id": "tsdb-2413143",
+      "league": {
+        "id": "tsdb-4627",
+        "key": "tsdb-4627",
+        "ar": "بطولة كرة القدم",
+        "icon": "⚽"
+      },
+      "leagueName": "بطولة كرة القدم",
+      "leagueRaw": "Chile Primera Division",
+      "leagueKey": "tsdb-4627",
+      "date": "2026-12-05T21:00:00",
+      "dateKey": "2026-12-05",
+      "home": "Huachipato",
+      "away": "Ñublense",
+      "homeShort": "Huachipato",
+      "awayShort": "Ñublense",
+      "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/uhzow91736214236.png",
+      "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/0jpiwm1610649915.png",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "UPCOMING",
+      "statusText": "NS",
+      "venue": "Estadio CAP",
+      "city": "",
+      "broadcast": [],
+      "source": "TheSportsDB",
+      "sourceLeagueId": "4627",
+      "summaryUrl": "https://www.thesportsdb.com/event/2413143"
     }
   ]
 }
