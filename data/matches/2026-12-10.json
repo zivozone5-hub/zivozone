@@ -34,7 +34,7 @@
       "summaryUrl": "https://www.thesportsdb.com/event/2483944"
     },
     {
-      "id": "tsdb-2491530",
+      "id": "tsdb-2491529",
       "league": {
         "id": "tsdb-5074",
         "key": "tsdb-5074",
@@ -46,22 +46,22 @@
       "leagueKey": "tsdb-5074",
       "date": "2026-12-10T12:00:00",
       "dateKey": "2026-12-10",
-      "home": "Borac 1926 Čačak",
-      "away": "Dubočica",
-      "homeShort": "Borac 1926 Čačak",
-      "awayShort": "Dubočica",
-      "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/3n4x051751911916.png",
-      "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/mzl09a1691150392.png",
+      "home": "Metalac Gornji Milanovac",
+      "away": "Voždovac",
+      "homeShort": "Metalac Gornji Milanovac",
+      "awayShort": "Voždovac",
+      "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/p462sy1595000279.png",
+      "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/oevgdv1578920600.png",
       "homeScore": null,
       "awayScore": null,
       "status": "UPCOMING",
       "statusText": "NS",
-      "venue": "Stadion Borca kraj Morave",
+      "venue": "Stadion FK Metalac",
       "city": "",
       "broadcast": [],
       "source": "TheSportsDB",
       "sourceLeagueId": "5074",
-      "summaryUrl": "https://www.thesportsdb.com/event/2491530"
+      "summaryUrl": "https://www.thesportsdb.com/event/2491529"
     },
     {
       "id": "tsdb-2483945",
