@@ -64,34 +64,34 @@
       "summaryUrl": "https://www.thesportsdb.com/event/2493864"
     },
     {
-      "id": "tsdb-2493866",
+      "id": "tsdb-2493647",
       "league": {
-        "id": "tsdb-4966",
-        "key": "tsdb-4966",
+        "id": "tsdb-4644",
+        "key": "tsdb-4644",
         "ar": "بطولة كرة القدم",
         "icon": "⚽"
       },
       "leagueName": "بطولة كرة القدم",
-      "leagueRaw": "Israeli Liga Leumit",
-      "leagueKey": "tsdb-4966",
-      "date": "2026-12-21T17:00:00",
+      "leagueRaw": "Israeli Premier League",
+      "leagueKey": "tsdb-4644",
+      "date": "2026-12-21T18:30:00",
       "dateKey": "2026-12-21",
-      "home": "Maccabi Kabilio Jaffa",
-      "away": "Ashdod",
-      "homeShort": "Maccabi Kabilio Jaffa",
-      "awayShort": "Ashdod",
-      "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/w9x8b41664188942.png",
-      "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/ccwrfk1715765767.png",
+      "home": "Maccabi Haifa",
+      "away": "Maccabi Tel Aviv",
+      "homeShort": "Maccabi Haifa",
+      "awayShort": "Maccabi Tel Aviv",
+      "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/kh3psh1781805608.png",
+      "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/oeer261781239315.png",
       "homeScore": null,
       "awayScore": null,
       "status": "UPCOMING",
       "statusText": "NS",
-      "venue": "Bloomfield Stadium",
+      "venue": "Sammy Ofer Stadium",
       "city": "",
       "broadcast": [],
       "source": "TheSportsDB",
-      "sourceLeagueId": "4966",
-      "summaryUrl": "https://www.thesportsdb.com/event/2493866"
+      "sourceLeagueId": "4644",
+      "summaryUrl": "https://www.thesportsdb.com/event/2493647"
     }
   ]
 }
