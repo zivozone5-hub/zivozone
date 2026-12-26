@@ -1,6 +1,72 @@
 {
-  "updatedAt": 1798239188648,
+  "updatedAt": 1798264272919,
   "sports": [
+    {
+      "headline": "القهوة قبل النوم.. ما الذي يحدث في دماغك ليلا؟",
+      "source": "Sky News Arabia",
+      "url": "https://www.skynewsarabia.com/technology/1913752-%D8%A7%D9%84%D9%82%D9%87%D9%88%D8%A9-%D8%A7%D9%84%D9%86%D9%88%D9%85-%D8%A7%D9%84%D8%B0%D9%8A-%D9%8A%D8%AD%D8%AF%D8%AB-%D8%AF%D9%85%D8%A7%D8%BA%D9%83-%D9%84%D9%8A%D9%84%D8%A7",
+      "published": "Sat, 26 Dec 2026 05:25:04 GMT"
+    },
+    {
+      "headline": "حصاد 2026.. 10 أحداث من حرب إيران إلى سباق القمر",
+      "source": "Sky News Arabia",
+      "url": "https://www.skynewsarabia.com/varieties/1911879-%D8%AD%D8%B5%D8%A7%D8%AF-2026-10-%D8%A3%D8%AD%D8%AF%D8%A7%D8%AB-%D8%AD%D8%B1%D8%A8-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%B3%D8%A8%D8%A7%D9%82-%D8%A7%D9%84%D9%82%D9%85%D8%B1",
+      "published": "Sat, 26 Dec 2026 05:22:48 GMT"
+    },
+    {
+      "headline": "في منتجع والده.. قاعدة خاصة تحيط ببارون ترامب",
+      "source": "Sky News Arabia",
+      "url": "https://www.skynewsarabia.com/varieties/1913748-%D9%85%D9%86%D8%AA%D8%AC%D8%B9-%D9%88%D8%A7%D9%84%D8%AF%D9%87-%D9%82%D8%A7%D8%B9%D8%AF%D8%A9-%D8%AE%D8%A7%D8%B5%D8%A9-%D8%AA%D8%AD%D9%8A%D8%B7-%D8%A8%D8%A8%D8%A7%D8%B1%D9%88%D9%86-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8",
+      "published": "Sat, 26 Dec 2026 05:17:16 GMT"
+    },
+    {
+      "headline": "فائق بلقية.. أمير تطارده حكاية أغنى لاعب في العالم",
+      "source": "Sky News Arabia",
+      "url": "https://www.skynewsarabia.com/sport/1913749-%D9%81%D8%A7%D8%A6%D9%82-%D8%A8%D9%84%D9%82%D9%8A%D8%A9-%D8%A3%D9%85%D9%8A%D8%B1-%D8%AA%D8%B7%D8%A7%D8%B1%D8%AF%D9%87-%D8%AD%D9%83%D8%A7%D9%8A%D8%A9-%D8%A3%D8%BA%D9%86%D9%89-%D9%84%D8%A7%D8%B9%D8%A8-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85",
+      "published": "Sat, 26 Dec 2026 05:13:05 GMT"
+    },
+    {
+      "headline": "حريق يلتهم دارا للمسنين في البرازيل.. 13 قتيلا و7 مصابين",
+      "source": "Sky News Arabia",
+      "url": "https://www.skynewsarabia.com/world/1913743-%D8%AD%D8%B1%D9%8A%D9%82-%D9%8A%D9%84%D8%AA%D9%87%D9%85-%D8%AF%D8%A7%D8%B1%D8%A7-%D9%84%D9%84%D9%85%D8%B3%D9%86%D9%8A%D9%86-%D8%A7%D9%84%D8%A8%D8%B1%D8%A7%D8%B2%D9%8A%D9%84-13-%D9%82%D8%AA%D9%8A%D9%84%D8%A7-%D9%887-%D9%85%D8%B5%D8%A7%D8%A8%D9%8A%D9%86",
+      "published": "Sat, 26 Dec 2026 05:10:43 GMT"
+    },
+    {
+      "headline": "زاهي حواس يرد على اتهامات احتكار علم المصريات",
+      "source": "Sky News Arabia",
+      "url": "https://www.skynewsarabia.com/varieties/1913745-%D8%B2%D8%A7%D9%87%D9%8A-%D8%AD%D9%88%D8%A7%D8%B3-%D9%8A%D8%B1%D8%AF-%D8%A7%D8%AA%D9%87%D8%A7%D9%85%D8%A7%D8%AA-%D8%A7%D8%AD%D8%AA%D9%83%D8%A7%D8%B1-%D8%B9%D9%84%D9%85-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A7%D8%AA",
+      "published": "Sat, 26 Dec 2026 04:19:13 GMT"
+    },
+    {
+      "headline": "عراقجي: لا مفاوضات جادة مع أميركا لوقف إطلاق النار",
+      "source": "Sky News Arabia",
+      "url": "https://www.skynewsarabia.com/world/1913741-%D8%B9%D8%B1%D8%A7%D9%82%D8%AC%D9%8A-%D9%85%D9%81%D8%A7%D9%88%D8%B6%D8%A7%D8%AA-%D8%AC%D8%A7%D8%AF%D8%A9-%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D8%A7-%D9%84%D9%88%D9%82%D9%81-%D8%A5%D8%B7%D9%84%D8%A7%D9%82-%D8%A7%D9%84%D9%86%D8%A7%D8%B1",
+      "published": "Sat, 26 Dec 2026 03:11:50 GMT"
+    },
+    {
+      "headline": "آيزنكوت يكشف عن منتدى إسرائيلي أميركي بشأن حرب إيران",
+      "source": "Sky News Arabia",
+      "url": "https://www.skynewsarabia.com/world/1913737-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%8A%D9%83%D8%B4%D9%81-%D9%85%D9%86%D8%AA%D8%AF%D9%89-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A-%D8%A8%D8%B4%D8%A3%D9%86-%D8%AD%D8%B1%D8%A8-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86",
+      "published": "Sat, 26 Dec 2026 02:45:46 GMT"
+    },
+    {
+      "headline": "فنلندا تشتبه في انتهاك روسي جديد لأجوائها مساء عيد الميلاد",
+      "source": "Sky News Arabia",
+      "url": "https://www.skynewsarabia.com/world/1913735-%D9%81%D9%86%D9%84%D9%86%D8%AF%D8%A7-%D8%AA%D8%B4%D8%AA%D8%A8%D9%87-%D8%A7%D9%86%D8%AA%D9%87%D8%A7%D9%83-%D8%B1%D9%88%D8%B3%D9%8A-%D8%AC%D8%AF%D9%8A%D8%AF-%D9%84%D8%A3%D8%AC%D9%88%D8%A7%D8%A6%D9%87%D8%A7-%D9%85%D8%B3%D8%A7%D8%A1-%D8%B9%D9%8A%D8%AF-%D8%A7%D9%84%D9%85%D9%8A%D9%84%D8%A7%D8%AF",
+      "published": "Sat, 26 Dec 2026 01:25:23 GMT"
+    },
+    {
+      "headline": "الزيدي: وقعنا شهادة وفاة السلاح خارج الدولة في العراق",
+      "source": "Sky News Arabia",
+      "url": "https://www.skynewsarabia.com/middle-east/1913733-%D8%A7%D9%84%D8%B2%D9%8A%D8%AF%D9%8A-%D9%88%D9%82%D8%B9%D9%86%D8%A7-%D8%B4%D9%87%D8%A7%D8%AF%D8%A9-%D9%88%D9%81%D8%A7%D8%A9-%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D8%AD-%D8%AE%D8%A7%D8%B1%D8%AC-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82",
+      "published": "Sat, 26 Dec 2026 00:36:50 GMT"
+    },
+    {
+      "headline": "آيزنكوت يعلن عزمه عقد اجتماعات دورية مع نتنياهو",
+      "source": "Sky News Arabia",
+      "url": "https://www.skynewsarabia.com/world/1913731-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%8A%D8%B9%D9%84%D9%86-%D8%B9%D8%B2%D9%85%D9%87-%D8%B9%D9%82%D8%AF-%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D8%A7%D8%AA-%D8%AF%D9%88%D8%B1%D9%8A%D8%A9-%D9%86%D8%AA%D9%86%D9%8A%D8%A7%D9%87%D9%88",
+      "published": "Fri, 25 Dec 2026 23:50:44 GMT"
+    },
     {
       "headline": "انفجارات في كييف مع انتهاء هدنة عيد الميلاد",
       "source": "Sky News Arabia",
@@ -26,168 +92,114 @@
       "published": "Fri, 25 Dec 2026 20:29:19 GMT"
     },
     {
-      "headline": "حلويات ووجبات دسمة.. كيف تحمي صحتك خلال الكريسماس؟",
-      "source": "Sky News Arabia",
-      "url": "https://www.skynewsarabia.com/technology/1913721-%D8%AD%D9%84%D9%88%D9%8A%D8%A7%D8%AA-%D9%88%D9%88%D8%AC%D8%A8%D8%A7%D8%AA-%D8%AF%D8%B3%D9%85%D8%A9-%D8%AA%D8%AD%D9%85%D9%8A-%D8%B5%D8%AD%D8%AA%D9%83-%D8%A7%D9%84%D9%83%D8%B1%D9%8A%D8%B3%D9%85%D8%A7%D8%B3",
-      "published": "Fri, 25 Dec 2026 20:03:45 GMT"
-    },
-    {
-      "headline": "قيود التدريب تثير استياء مستخدمين لمنصة \"كلود\".. ماذا يحدث؟",
-      "source": "Sky News Arabia",
-      "url": "https://www.skynewsarabia.com/technology/1913723-%D9%82%D9%8A%D9%88%D8%AF-%D8%A7%D9%84%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8-%D8%AA%D8%AB%D9%8A%D8%B1-%D8%A7%D8%B3%D8%AA%D9%8A%D8%A7%D8%A1-%D9%85%D8%B3%D8%AA%D8%AE%D8%AF%D9%85%D9%8A%D9%86-%D9%84%D9%85%D9%86%D8%B5%D8%A9-%D9%83%D9%84%D9%88%D8%AF-%D9%8A%D8%AD%D8%AF%D8%AB",
-      "published": "Fri, 25 Dec 2026 19:59:10 GMT"
-    },
-    {
-      "headline": "الدلافين وأسود البحر.. لماذا تستعين بها أميركا بمهام عسكرية؟",
-      "source": "Sky News Arabia",
-      "url": "https://www.skynewsarabia.com/world/1913712-%D8%A7%D9%84%D8%AF%D9%84%D8%A7%D9%81%D9%8A%D9%86-%D9%88%D8%A3%D8%B3%D9%88%D8%AF-%D8%A7%D9%84%D8%A8%D8%AD%D8%B1-%D9%84%D9%85%D8%A7%D8%B0%D8%A7-%D8%AA%D8%B3%D8%AA%D8%B9%D9%8A%D9%86-%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D8%A7-%D8%A8%D9%85%D9%87%D8%A7%D9%85-%D8%B9%D8%B3%D9%83%D8%B1%D9%8A%D8%A9",
-      "published": "Fri, 25 Dec 2026 19:50:55 GMT"
-    },
-    {
-      "headline": "فيديو.. تصرف \"غريب\" من لاعب في الدوري العراقي",
-      "source": "Sky News Arabia",
-      "url": "https://www.skynewsarabia.com/sport/1913720-%D9%81%D9%8A%D8%AF%D9%8A%D9%88-%D8%AA%D8%B5%D8%B1%D9%81-%D8%BA%D8%B1%D9%8A%D8%A8-%D9%84%D8%A7%D8%B9%D8%A8-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82%D9%8A",
-      "published": "Fri, 25 Dec 2026 19:35:20 GMT"
-    },
-    {
-      "headline": "سوريا.. توقيف نائب وزير الدفاع السابق في عهد الأسد ونجله",
-      "source": "Sky News Arabia",
-      "url": "https://www.skynewsarabia.com/middle-east/1913715-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D8%AA%D9%88%D9%82%D9%8A%D9%81-%D9%86%D8%A7%D8%A6%D8%A8-%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%AF%D9%81%D8%A7%D8%B9-%D8%A7%D9%84%D8%B3%D8%A7%D8%A8%D9%82-%D8%B9%D9%87%D8%AF-%D8%A7%D9%84%D8%A3%D8%B3%D8%AF-%D9%88%D9%86%D8%AC%D9%84%D9%87",
-      "published": "Fri, 25 Dec 2026 19:24:49 GMT"
-    },
-    {
-      "headline": "اضطراب ضربات القلب.. دراسة تكشف طريقة فعالة للحد منه",
-      "source": "Sky News Arabia",
-      "url": "https://www.skynewsarabia.com/technology/1913716-%D8%A7%D8%B6%D8%B7%D8%B1%D8%A7%D8%A8-%D8%B6%D8%B1%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D9%82%D9%84%D8%A8-%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9-%D8%AA%D9%83%D8%B4%D9%81-%D8%B7%D8%B1%D9%8A%D9%82%D8%A9-%D9%81%D8%B9%D8%A7%D9%84%D8%A9-%D9%84%D9%84%D8%AD%D8%AF-%D9%85%D9%86%D9%87",
-      "published": "Fri, 25 Dec 2026 19:15:20 GMT"
-    },
-    {
-      "headline": "الإمارات تدين استهداف الكويت بطائرات مسيرة قادمة من العراق",
-      "source": "Sky News Arabia",
-      "url": "https://www.skynewsarabia.com/middle-east/1913713-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D8%AA%D8%AF%D9%8A%D9%86-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D8%A7%D9%81-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA-%D8%A8%D8%B7%D8%A7%D8%A6%D8%B1%D8%A7%D8%AA-%D9%85%D8%B3%D9%8A%D8%B1%D8%A9-%D9%82%D8%A7%D8%AF%D9%85%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82",
-      "published": "Fri, 25 Dec 2026 19:04:45 GMT"
-    },
-    {
-      "headline": "البربرين لخفض سكر الدم.. ماذا يقول خبراء في مصر؟",
-      "source": "Sky News Arabia",
-      "url": "https://www.skynewsarabia.com/technology/1913688-%D8%A7%D9%84%D8%A8%D8%B1%D8%A8%D8%B1%D9%8A%D9%86-%D9%84%D8%AE%D9%81%D8%B6-%D8%B3%D9%83%D8%B1-%D8%A7%D9%84%D8%AF%D9%85-%D9%8A%D9%82%D9%88%D9%84-%D8%AE%D8%A8%D8%B1%D8%A7%D8%A1-%D9%85%D8%B5%D8%B1",
-      "published": "Fri, 25 Dec 2026 18:59:55 GMT"
-    },
-    {
-      "headline": "مصدر: لقاء بين الحية وكوشنير تناول تنفيذ خطة السلام في غزة",
-      "source": "Sky News Arabia",
-      "url": "https://www.skynewsarabia.com/middle-east/1913710-%D9%85%D8%B5%D8%AF%D8%B1-%D9%84%D9%82%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D9%8A%D8%A9-%D9%88%D9%83%D9%88%D8%B4%D9%86%D9%8A%D8%B1-%D8%AA%D9%86%D8%A7%D9%88%D9%84-%D8%AA%D9%86%D9%81%D9%8A%D8%B0-%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85-%D8%BA%D8%B2%D8%A9",
-      "published": "Fri, 25 Dec 2026 18:11:12 GMT"
-    },
-    {
-      "headline": "غارات إسرائيلية جديدة على بلدات جنوبي لبنان",
-      "source": "Sky News Arabia",
-      "url": "https://www.skynewsarabia.com/middle-east/1913637-%D8%BA%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D8%A8%D9%84%D8%AF%D8%A7%D8%AA-%D8%AC%D9%86%D9%88%D8%A8%D9%8A-%D9%84%D8%A8%D9%86%D8%A7%D9%86",
-      "published": "Fri, 25 Dec 2026 17:59:36 GMT"
-    },
-    {
-      "headline": "كوريا الجنوبية.. تصادم ناقلتين يتسبب بتسرب نفطي",
-      "source": "Sky News Arabia",
-      "url": "https://www.skynewsarabia.com/world/1913705-%D9%83%D9%88%D8%B1%D9%8A%D8%A7-%D8%A7%D9%84%D8%AC%D9%86%D9%88%D8%A8%D9%8A%D8%A9-%D8%AA%D8%B5%D8%A7%D8%AF%D9%85-%D9%86%D8%A7%D9%82%D9%84%D8%AA%D9%8A%D9%86-%D9%8A%D8%AA%D8%B3%D8%A8%D8%A8-%D8%A8%D8%AA%D8%B3%D8%B1%D8%A8-%D9%86%D9%81%D8%B7%D9%8A",
-      "published": "Fri, 25 Dec 2026 17:50:40 GMT"
-    },
-    {
-      "headline": "تونس توقع اتفاقية بـ205 ملايين دولار لتفادي أزمة الكهرباء خلال الصيف",
+      "headline": "صمت انتخابي في صربيا ومرشح رئاسي يعلق على اتهام روسيا بحادث مصنع الذخائر",
       "source": "الجزيرة",
-      "url": "https://www.aljazeera.net/news/2026/12/26/%d8%aa%d9%88%d9%86%d8%b3-%d8%aa%d9%88%d9%82%d8%b9-%d8%a7%d8%aa%d9%81%d8%a7%d9%82%d9%8a%d8%a9-%d8%a8%d9%80205-%d9%85%d9%84%d8%a7%d9%8a%d9%8a%d9%86-%d8%af%d9%88%d9%84%d8%a7%d8%b1?traffic_source=rss",
-      "published": "Fri, 25 Dec 2026 22:14:50 +0300"
+      "url": "https://www.aljazeera.net/news/2026/12/26/%d8%b5%d9%85%d8%aa-%d8%a7%d9%86%d8%aa%d8%ae%d8%a7%d8%a8%d9%8a-%d9%81%d9%8a-%d8%b5%d8%b1%d8%a8%d9%8a%d8%a7-%d9%88%d9%85%d8%b1%d8%b4%d8%ad-%d8%b1%d8%a6%d8%a7%d8%b3%d9%8a-%d9%8a%d8%b9%d9%84%d9%82?traffic_source=rss",
+      "published": "Sat, 26 Dec 2026 05:39:05 +0300"
     },
     {
-      "headline": "الإعلام الإيراني ينفي اغتيال قآني وينشر صورة له في تجمع بطهران",
+      "headline": "بوكو حرام تباغت دورية لجيش تشاد وتوقع عشرات القتلى والجرحى",
       "source": "الجزيرة",
-      "url": "https://www.aljazeera.net/news/2026/12/26/%d8%a7%d9%84%d8%a5%d8%b9%d9%84%d8%a7%d9%85-%d8%a7%d9%84%d8%a5%d9%8a%d8%b1%d8%a7%d9%86%d9%8a-%d9%8a%d9%86%d9%81%d9%8a-%d8%a7%d8%ba%d8%aa%d9%8a%d8%a7%d9%84-%d9%82%d8%a7%d8%a2%d9%86%d9%8a?traffic_source=rss",
-      "published": "Fri, 25 Dec 2026 22:00:09 +0300"
+      "url": "https://www.aljazeera.net/news/2026/12/26/%d9%85%d9%82%d8%aa%d9%84-24-%d8%ac%d9%86%d8%af%d9%8a%d8%a7-%d8%aa%d8%b4%d8%a7%d8%af%d9%8a%d8%a7-%d9%88%d8%a5%d8%b5%d8%a7%d8%a8%d8%a9-114-%d9%81%d9%8a-%d9%87%d8%ac%d9%88%d9%85?traffic_source=rss",
+      "published": "Sat, 26 Dec 2026 03:53:46 +0300"
     },
     {
-      "headline": "\"قلادة العظماء الذهبية\".. الأولمبية المصرية تكرّم جوهر نبيل وهاني أبو ريدة",
+      "headline": "هجوم صاروخي على كييف عقب انتهاء هدنة رفضت موسكو تمديدها",
       "source": "الجزيرة",
-      "url": "https://www.aljazeera.net/sport/2026/12/26/%d8%ac%d9%88%d9%87%d8%b1-%d9%86%d8%a8%d9%8a%d9%84-%d9%87%d8%a7%d9%86%d9%8a-%d8%a3%d8%a8%d9%88-%d8%b1%d9%8a%d8%af%d8%a9-%d9%85%d8%b5%d8%b1?traffic_source=rss",
-      "published": "Fri, 25 Dec 2026 21:45:00 +0300"
+      "url": "https://www.aljazeera.net/news/2026/12/26/%d9%87%d8%ac%d9%88%d9%85-%d8%b5%d8%a7%d8%b1%d9%88%d8%ae%d9%8a-%d8%b9%d9%84%d9%89-%d9%83%d9%8a%d9%8a%d9%81-%d8%b9%d9%82%d8%a8-%d8%a7%d9%86%d8%aa%d9%87%d8%a7%d8%a1-%d9%87%d8%af%d9%86%d8%a9?traffic_source=rss",
+      "published": "Sat, 26 Dec 2026 03:16:26 +0300"
     },
     {
-      "headline": "162 عقوبة لأندية بلد واحد.. لماذا تتراكم قضايا الأندية العربية أمام الفيفا؟",
+      "headline": "آلة موسيقية وجوارب ولعبة أطفال.. هدايا غير متوقعة لنجوم ريال مدريد (فيديو)",
       "source": "الجزيرة",
-      "url": "https://www.aljazeera.net/sport/2026/12/26/162-%d8%b9%d9%82%d9%88%d8%a8%d8%a9-%d9%84%d8%a3%d9%86%d8%af%d9%8a%d8%a9-%d8%a8%d9%84%d8%af-%d9%88%d8%a7%d8%ad%d8%af-%d9%84%d9%85%d8%a7%d8%b0%d8%a7-%d8%aa%d8%aa%d8%b1%d8%a7%d9%83%d9%85?traffic_source=rss",
-      "published": "Fri, 25 Dec 2026 21:10:00 +0300"
+      "url": "https://www.aljazeera.net/sport/2026/12/26/%d8%a2%d9%84%d8%a9-%d9%85%d9%88%d8%b3%d9%8a%d9%82%d9%8a%d8%a9-%d8%ac%d9%88%d8%a7%d8%b1%d8%a8-%d9%87%d8%af%d8%a7%d9%8a%d8%a7-%d8%b1%d9%8a%d8%a7%d9%84-%d9%85%d8%af%d8%b1%d9%8a%d8%af?traffic_source=rss",
+      "published": "Sat, 26 Dec 2026 02:25:00 +0300"
     },
     {
-      "headline": "إيران مباشر.. طهران تحذر واشنطن من مغامرة برية واصطدام 4 ناقلات بألغام في هرمز",
+      "headline": "معادلة ترمب الصعبة لإسقاط النظام في كوبا",
       "source": "الجزيرة",
-      "url": "https://www.aljazeera.net/news/liveblog/2026/12/26/%d8%a5%d9%8a%d8%b1%d8%a7%d9%86-%d9%85%d8%a8%d8%a7%d8%b4%d8%b1-%d8%b7%d9%87%d8%b1%d8%a7%d9%86-%d8%aa%d8%ad%d8%b0%d8%b1-%d9%88%d8%a7%d8%b4%d9%86%d8%b7%d9%86-%d9%85%d9%86?traffic_source=rss",
-      "published": "Fri, 25 Dec 2026 21:02:00 +0300"
+      "url": "https://www.aljazeera.net/politics/2026/12/26/%d9%83%d9%88%d8%a8%d8%a7-%d9%81%d9%8a-%d9%85%d8%b1%d9%85%d9%89-%d8%aa%d8%b1%d9%85%d8%a8-%d9%85%d8%a7%d8%b0%d8%a7-%d8%a8%d8%b9%d8%af-%d8%a7%d9%84%d8%ad%d8%b5%d8%a7%d8%b1?traffic_source=rss",
+      "published": "Sat, 26 Dec 2026 01:40:29 +0300"
     },
     {
-      "headline": "اليمن مباشر.. غارات مكثفة على مواقع الحوثيين ودعوة لتحرك دولي لفك الحصار عن تعز",
+      "headline": "حماس تنفي عقد لقاء بين الحية وكوشنر في إسطنبول",
       "source": "الجزيرة",
-      "url": "https://www.aljazeera.net/news/liveblog/2026/12/26/%d8%a7%d9%84%d9%8a%d9%85%d9%86-%d9%85%d8%a8%d8%a7%d8%b4%d8%b1-%d8%ba%d8%a7%d8%b1%d8%a7%d8%aa-%d9%85%d9%83%d8%ab%d9%81%d8%a9-%d8%b9%d9%84%d9%89-%d9%85%d9%88%d8%a7%d9%82%d8%b9?traffic_source=rss",
-      "published": "Fri, 25 Dec 2026 21:02:00 +0300"
+      "url": "https://www.aljazeera.net/news/2026/12/26/%d8%ad%d9%85%d8%a7%d8%b3-%d8%aa%d9%86%d9%81%d9%8a-%d8%b9%d9%82%d8%af-%d9%84%d9%82%d8%a7%d8%a1-%d8%a8%d9%8a%d9%86-%d8%a7%d9%84%d8%ad%d9%8a%d8%a9-%d9%88%d9%83%d9%88%d8%b4%d9%86%d8%b1-%d9%81%d9%8a?traffic_source=rss",
+      "published": "Sat, 26 Dec 2026 01:14:38 +0300"
     },
     {
-      "headline": "في ذكرى رحيله الـ62.. \"المرأة المستحيلة\" في شعر بدر شاكر السياب",
+      "headline": "فرّ والداه من الحرب وتعلّم فن الدفاع على أيدي الطليان.. حكاية البوسني الذي أبهر البريميرليغ",
       "source": "الجزيرة",
-      "url": "https://www.aljazeera.net/culture/2026/12/25/%d9%81%d9%8a-%d8%b0%d9%83%d8%b1%d9%89-%d8%b1%d8%ad%d9%8a%d9%84%d9%87-%d8%a7%d9%84%d9%8062-%d8%a7%d9%84%d9%85%d8%b1%d8%a3%d8%a9-%d8%a7%d9%84%d9%85%d8%b3%d8%aa%d8%ad%d9%8a%d9%84%d8%a9-%d9%81%d9%8a?traffic_source=rss",
-      "published": "Fri, 25 Dec 2026 20:57:17 +0300"
+      "url": "https://www.aljazeera.net/sport/2026/12/26/%d8%b7%d8%a7%d8%b1%d9%82-%d9%85%d8%ad%d8%b1%d9%85%d9%88%d9%81%d9%8a%d8%aa%d8%b4-%d9%84%d9%8a%d8%af%d8%b2-%d8%b3%d8%a7%d8%b3%d9%88%d9%84%d9%88?traffic_source=rss",
+      "published": "Sat, 26 Dec 2026 01:00:00 +0300"
     },
     {
-      "headline": "حين تخدعك أوراق الخس.. 6 سلطات تنافس البرغر في السعرات الحرارية",
+      "headline": "من هو \"السيد أوروبا\" الذي افتقدته القارة؟",
       "source": "الجزيرة",
-      "url": "https://www.aljazeera.net/lifestyle/2026/12/25/%d8%ad%d9%8a%d9%86-%d8%aa%d8%ae%d8%af%d8%b9%d9%83-%d8%a3%d9%88%d8%b1%d8%a7%d9%82-%d8%a7%d9%84%d8%ae%d8%b3-6-%d8%b3%d9%84%d8%b7%d8%a7%d8%aa-%d8%aa%d9%86%d8%a7%d9%81%d8%b3?traffic_source=rss",
-      "published": "Fri, 25 Dec 2026 20:54:29 +0300"
+      "url": "https://www.aljazeera.net/politics/2026/12/26/%d8%a7%d8%aa%d8%ad%d8%a7%d8%af-%d8%a8%d9%84%d8%a7-%d8%b5%d9%88%d8%aa-%d9%85%d9%88%d8%ad%d8%af-%d9%85%d9%86-%d9%87%d9%88-%d8%a7%d9%84%d8%b3%d9%8a%d8%af-%d8%a3%d9%88%d8%b1%d9%88%d8%a8%d8%a7?traffic_source=rss",
+      "published": "Sat, 26 Dec 2026 00:42:35 +0300"
     },
     {
-      "headline": "قطر توجه رسالة لمجلس الأمن والأمم المتحدة بشأن استهداف ناقلة غاز",
+      "headline": "الجزائر تفعّل بروتوكول التعاون العسكري مع النيجر استكمالا لقرار تبون إرسال قوات إليها",
       "source": "الجزيرة",
-      "url": "https://www.aljazeera.net/news/2026/12/25/%d8%b9%d8%a7%d8%ac%d9%84-%d8%a7%d9%84%d8%ae%d8%a7%d8%b1%d8%ac%d9%8a%d8%a9-%d8%a7%d9%84%d9%82%d8%b7%d8%b1%d9%8a%d8%a9-%d9%82%d8%b7%d8%b1-%d8%aa%d9%88%d8%ac%d9%87-%d8%b1%d8%b3%d8%a7%d9%84%d8%a9?traffic_source=rss",
-      "published": "Fri, 25 Dec 2026 20:54:09 +0300"
+      "url": "https://www.aljazeera.net/news/2026/12/26/%d8%a7%d9%84%d8%ac%d8%b2%d8%a7%d8%a6%d8%b1-%d9%88%d8%a7%d9%84%d9%86%d9%8a%d8%ac%d8%b1-%d8%aa%d9%81%d8%b9%d9%84%d8%a7%d9%86-%d8%a8%d8%b1%d9%88%d8%aa%d9%88%d9%83%d9%88%d9%84?traffic_source=rss",
+      "published": "Sat, 26 Dec 2026 00:28:26 +0300"
     },
     {
-      "headline": "وزير دفاع إسرائيل يسعى لملاحقة نتنياهو جنائيا بسبب خطة لمهاجمة إيران",
+      "headline": "خريطة الميركاتو الشتوي 2027.. ما الصفقات التي يحتاجها كبار أوروبا في الشتاء؟",
       "source": "الجزيرة",
-      "url": "https://www.aljazeera.net/news/2026/12/25/%d9%88%d8%b2%d9%8a%d8%b1-%d8%af%d9%81%d8%a7%d8%b9-%d8%a5%d8%b3%d8%b1%d8%a7%d8%a6%d9%8a%d9%84-%d9%8a%d8%b3%d8%b9%d9%89-%d9%84%d9%85%d9%84%d8%a7%d8%ad%d9%82%d8%a9?traffic_source=rss",
-      "published": "Fri, 25 Dec 2026 20:53:20 +0300"
+      "url": "https://www.aljazeera.net/sport/2026/12/26/%d9%85%d9%8a%d8%b1%d9%83%d8%a7%d8%aa%d9%88-%d8%a7%d9%84%d8%b4%d8%aa%d8%a7%d8%a1-%d8%a3%d9%88%d8%b1%d9%88%d8%a8%d8%a7?traffic_source=rss",
+      "published": "Sat, 26 Dec 2026 00:12:00 +0300"
     },
     {
-      "headline": "سوريا.. طلال طلاس نائب وزير الدفاع السابق ونجله في قبضة الأمن",
+      "headline": "هل تنجح صيغة مونترو في احتواء الصراع بمضيق هرمز؟",
       "source": "الجزيرة",
-      "url": "https://www.aljazeera.net/news/2026/12/25/%d8%b3%d9%88%d8%b1%d9%8a%d8%a7-%d8%a7%d9%84%d8%a5%d8%b7%d8%a7%d8%ad%d8%a9-%d8%a8%d8%b7%d9%84%d8%a7%d9%84-%d8%b7%d9%84%d8%a7%d8%b3-%d9%88%d9%86%d8%ac%d9%84%d9%87-%d9%81%d9%8a-%d9%82%d8%a8%d8%b6%d8%a9?traffic_source=rss",
-      "published": "Fri, 25 Dec 2026 20:44:07 +0300"
+      "url": "https://www.aljazeera.net/politics/2026/12/26/%d9%87%d9%84-%d8%aa%d9%86%d8%ac%d8%ad-%d8%b5%d9%8a%d8%ba%d8%a9-%d9%85%d9%88%d9%86%d8%aa%d8%b1%d9%88-%d9%81%d9%8a-%d8%a7%d8%ad%d8%aa%d9%88%d8%a7%d8%a1-%d8%a7%d9%84%d8%b5%d8%b1%d8%a7%d8%b9-%d9%81%d9%8a?traffic_source=rss",
+      "published": "Sat, 26 Dec 2026 00:04:20 +0300"
     },
     {
-      "headline": "الكويت تدين الهجمات على أراضيها وكتائب حزب الله العراقية تتبناها",
+      "headline": "احتجاجات حزب الله تعود لوسط بيروت بعد تعليقها في عيد الميلاد",
       "source": "الجزيرة",
-      "url": "https://www.aljazeera.net/news/2026/12/25/%d8%a7%d9%84%d9%83%d9%88%d9%8a%d8%aa-%d8%aa%d8%af%d9%8a%d9%86-%d8%a7%d9%84%d9%87%d8%ac%d9%85%d8%a7%d8%aa-%d8%b9%d9%84%d9%89-%d8%a3%d8%b1%d8%a7%d8%b6%d9%8a%d9%87%d8%a7?traffic_source=rss",
-      "published": "Fri, 25 Dec 2026 20:43:09 +0300"
+      "url": "https://www.aljazeera.net/news/2026/12/26/%d8%a7%d8%ad%d8%aa%d8%ac%d8%a7%d8%ac%d8%a7%d8%aa-%d8%ad%d8%b2%d8%a8-%d8%a7%d9%84%d9%84%d9%87-%d8%aa%d8%b9%d9%88%d8%af-%d9%84%d9%88%d8%b3%d8%b7-%d8%a8%d9%8a%d8%b1%d9%88%d8%aa-%d8%a8%d8%b9%d8%af?traffic_source=rss",
+      "published": "Fri, 25 Dec 2026 23:33:02 +0300"
     },
     {
-      "headline": "\"نقاش الساعة\".. مخاوف من تمدد حرب السودان وتحوُّل العراق إلى ساحة مواجهة",
+      "headline": "ألغام مضيق هرمز تصيب 4 ناقلات نفط في يوم واحد",
       "source": "الجزيرة",
-      "url": "https://www.aljazeera.net/video/niqash-alsaaea/2026/12/25/%d9%86%d9%82%d8%a7%d8%b4-%d8%a7%d9%84%d8%b3%d8%a7%d8%b9%d8%a9-%d9%85%d8%ae%d8%a7%d9%88%d9%81-%d9%85%d9%86-%d8%aa%d9%85%d8%af%d8%af-%d8%ad%d8%b1%d8%a8-%d8%a7%d9%84%d8%b3%d9%88%d8%af%d8%a7%d9%86?traffic_source=rss",
-      "published": "Fri, 25 Dec 2026 20:39:56 +0300"
+      "url": "https://www.aljazeera.net/news/2026/12/26/%d8%a7%d8%b1%d8%aa%d9%81%d8%a7%d8%b9-%d8%b9%d8%af%d8%af-%d9%86%d8%a7%d9%82%d9%84%d8%a7%d8%aa-%d8%a7%d9%84%d9%86%d9%81%d8%b7-%d8%a7%d9%84%d9%85%d8%b5%d8%a7%d8%a8%d8%a9?traffic_source=rss",
+      "published": "Fri, 25 Dec 2026 23:29:22 +0300"
     },
     {
-      "headline": "تراجع ليبرون جيمس ودفع دورانت الثمن.. نايكي تخوض معركة \"داود وجالوت\" في ملاعب السلة",
+      "headline": "كيف يستفيد أبناؤنا من الذكاء الاصطناعي دون أن يفقدوا مهارة التفكير؟",
       "source": "الجزيرة",
-      "url": "https://www.aljazeera.net/sport/2026/12/25/%d9%84%d9%8a%d8%a8%d8%b1%d9%88%d9%86-%d8%ac%d9%8a%d9%85%d8%b3-%d8%b9%d9%82%d8%af-%d9%86%d8%a7%d9%8a%d9%83%d9%8a-%d8%af%d9%88%d8%b1%d8%a7%d9%86%d8%aa?traffic_source=rss",
-      "published": "Fri, 25 Dec 2026 20:35:00 +0300"
+      "url": "https://www.aljazeera.net/lifestyle/2026/12/26/%d9%83%d9%8a%d9%81-%d9%8a%d8%b3%d8%aa%d9%81%d9%8a%d8%af-%d8%a3%d8%a8%d9%86%d8%a7%d8%a4%d9%86%d8%a7-%d9%85%d9%86-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1?traffic_source=rss",
+      "published": "Fri, 25 Dec 2026 23:17:02 +0300"
     },
     {
-      "headline": "وفاء لزميلهم الراحل.. لاعبو الرجاء يهدون مكافأة الفوز بالديربي لعائلة الفردوسي",
+      "headline": "من دفء برشلونة إلى صقيع باريس.. هل ندم فيران توريس على الرحيل؟",
       "source": "الجزيرة",
-      "url": "https://www.aljazeera.net/sport/2026/12/25/%d8%a7%d9%84%d8%b1%d8%ac%d8%a7%d8%a1-%d9%87%d9%84%d8%a7%d9%84-%d8%a7%d9%84%d9%81%d8%b1%d8%af%d9%88%d8%b3%d9%8a-%d8%a7%d9%84%d9%88%d8%af%d8%a7%d8%af?traffic_source=rss",
-      "published": "Fri, 25 Dec 2026 20:05:00 +0300"
+      "url": "https://www.aljazeera.net/sport/2026/12/26/%d9%81%d9%8a%d8%b1%d8%a7%d9%86-%d8%aa%d9%88%d8%b1%d9%8a%d8%b3-%d8%b3%d8%a7%d9%86-%d8%ac%d9%8a%d8%b1%d9%85%d8%a7%d9%86?traffic_source=rss",
+      "published": "Fri, 25 Dec 2026 23:00:00 +0300"
     }
   ],
   "general": [
+    {
+      "headline": "روسيا تشن هجمات على كييف بعد ساعة من انتهاء هدنة عيد الميلاد",
+      "source": "BBC عربي",
+      "url": "https://www.bbc.com/arabic/articles/cq3990rljxr2o?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 26 Dec 2026 04:39:45 GMT"
+    },
     {
       "headline": "حزب الله العراقي يتبنى هجوماً بمسيّرات استهدفت الكويت",
       "source": "BBC عربي",
       "url": "https://www.bbc.com/arabic/articles/cw244nqqnqn6o?at_medium=RSS&at_campaign=rss",
       "published": "Fri, 25 Dec 2026 21:52:53 GMT"
+    },
+    {
+      "headline": "الصين تحذر من فوضى اقتصادية عالمية بسبب قانون أمريكي للرقائق الإلكترونية",
+      "source": "BBC عربي",
+      "url": "https://www.bbc.com/arabic/articles/cwm22l6gp1zdo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 26 Dec 2026 01:01:57 GMT"
     },
     {
       "headline": "الجيش السوداني يُعلن صد هجمات من قوات الدعم السريع انطلاقاً من إثيوبيا، ومصر تدين انتهاك حدود السودان",
@@ -196,16 +208,16 @@
       "published": "Fri, 25 Dec 2026 17:46:55 GMT"
     },
     {
-      "headline": "الملك تشارلز في خطابه بمناسبة عيد الميلاد: \"يجب ألا تحجب التكنولوجيا نور الإنسانية أبداً\"",
-      "source": "BBC عربي",
-      "url": "https://www.bbc.com/arabic/articles/c6y99ql39z95o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 25 Dec 2026 19:19:49 GMT"
-    },
-    {
       "headline": "محبو هاري بوتر والنقاد يُدلون بآرائهم حول المسلسل التلفزيوني الجديد",
       "source": "BBC عربي",
       "url": "https://www.bbc.com/arabic/articles/ck200eedd6w0o?at_medium=RSS&at_campaign=rss",
       "published": "Fri, 25 Dec 2026 19:51:29 GMT"
+    },
+    {
+      "headline": "الملك تشارلز في خطابه بمناسبة عيد الميلاد: \"يجب ألا تحجب التكنولوجيا نور الإنسانية أبداً\"",
+      "source": "BBC عربي",
+      "url": "https://www.bbc.com/arabic/articles/c6y99ql39z95o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 25 Dec 2026 19:19:49 GMT"
     },
     {
       "headline": "لماذا قد تكون القوى العالمية التي تبدو راسخة أكثر هشاشة مما نعتقد؟",
@@ -220,22 +232,10 @@
       "published": "Fri, 25 Dec 2026 11:28:15 GMT"
     },
     {
-      "headline": "\"لحظات من الأمل والمكاسب\" في عام 2026 - مقال في الغارديان",
-      "source": "BBC عربي",
-      "url": "https://www.bbc.com/arabic/articles/c62ll9llg4kvo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 25 Dec 2026 11:57:50 GMT"
-    },
-    {
       "headline": "تحليل: ما الذي تكشفه خطابات عبد الملك الحوثي عن تحول لغته تجاه السعودية؟",
       "source": "BBC عربي",
       "url": "https://www.bbc.com/arabic/articles/ck1llgz9zg7no?at_medium=RSS&at_campaign=rss",
       "published": "Fri, 25 Dec 2026 09:50:28 GMT"
-    },
-    {
-      "headline": "المغارة التي يُعتقد أنها مكان ميلاد المسيح تخضع لأول ترميم منذ 600 عام",
-      "source": "BBC عربي",
-      "url": "https://www.bbc.com/arabic/articles/cmn001p4j0xjo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 25 Dec 2026 01:09:33 GMT"
     },
     {
       "headline": "هل يقترب مجلس اللوردات البريطاني من نهايته؟",
@@ -274,6 +274,72 @@
       "published": "Thu, 24 Dec 2026 17:08:40 GMT"
     },
     {
+      "headline": "القهوة قبل النوم.. ما الذي يحدث في دماغك ليلا؟",
+      "source": "Sky News Arabia",
+      "url": "https://www.skynewsarabia.com/technology/1913752-%D8%A7%D9%84%D9%82%D9%87%D9%88%D8%A9-%D8%A7%D9%84%D9%86%D9%88%D9%85-%D8%A7%D9%84%D8%B0%D9%8A-%D9%8A%D8%AD%D8%AF%D8%AB-%D8%AF%D9%85%D8%A7%D8%BA%D9%83-%D9%84%D9%8A%D9%84%D8%A7",
+      "published": "Sat, 26 Dec 2026 05:25:04 GMT"
+    },
+    {
+      "headline": "حصاد 2026.. 10 أحداث من حرب إيران إلى سباق القمر",
+      "source": "Sky News Arabia",
+      "url": "https://www.skynewsarabia.com/varieties/1911879-%D8%AD%D8%B5%D8%A7%D8%AF-2026-10-%D8%A3%D8%AD%D8%AF%D8%A7%D8%AB-%D8%AD%D8%B1%D8%A8-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%B3%D8%A8%D8%A7%D9%82-%D8%A7%D9%84%D9%82%D9%85%D8%B1",
+      "published": "Sat, 26 Dec 2026 05:22:48 GMT"
+    },
+    {
+      "headline": "في منتجع والده.. قاعدة خاصة تحيط ببارون ترامب",
+      "source": "Sky News Arabia",
+      "url": "https://www.skynewsarabia.com/varieties/1913748-%D9%85%D9%86%D8%AA%D8%AC%D8%B9-%D9%88%D8%A7%D9%84%D8%AF%D9%87-%D9%82%D8%A7%D8%B9%D8%AF%D8%A9-%D8%AE%D8%A7%D8%B5%D8%A9-%D8%AA%D8%AD%D9%8A%D8%B7-%D8%A8%D8%A8%D8%A7%D8%B1%D9%88%D9%86-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8",
+      "published": "Sat, 26 Dec 2026 05:17:16 GMT"
+    },
+    {
+      "headline": "فائق بلقية.. أمير تطارده حكاية أغنى لاعب في العالم",
+      "source": "Sky News Arabia",
+      "url": "https://www.skynewsarabia.com/sport/1913749-%D9%81%D8%A7%D8%A6%D9%82-%D8%A8%D9%84%D9%82%D9%8A%D8%A9-%D8%A3%D9%85%D9%8A%D8%B1-%D8%AA%D8%B7%D8%A7%D8%B1%D8%AF%D9%87-%D8%AD%D9%83%D8%A7%D9%8A%D8%A9-%D8%A3%D8%BA%D9%86%D9%89-%D9%84%D8%A7%D8%B9%D8%A8-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85",
+      "published": "Sat, 26 Dec 2026 05:13:05 GMT"
+    },
+    {
+      "headline": "حريق يلتهم دارا للمسنين في البرازيل.. 13 قتيلا و7 مصابين",
+      "source": "Sky News Arabia",
+      "url": "https://www.skynewsarabia.com/world/1913743-%D8%AD%D8%B1%D9%8A%D9%82-%D9%8A%D9%84%D8%AA%D9%87%D9%85-%D8%AF%D8%A7%D8%B1%D8%A7-%D9%84%D9%84%D9%85%D8%B3%D9%86%D9%8A%D9%86-%D8%A7%D9%84%D8%A8%D8%B1%D8%A7%D8%B2%D9%8A%D9%84-13-%D9%82%D8%AA%D9%8A%D9%84%D8%A7-%D9%887-%D9%85%D8%B5%D8%A7%D8%A8%D9%8A%D9%86",
+      "published": "Sat, 26 Dec 2026 05:10:43 GMT"
+    },
+    {
+      "headline": "زاهي حواس يرد على اتهامات احتكار علم المصريات",
+      "source": "Sky News Arabia",
+      "url": "https://www.skynewsarabia.com/varieties/1913745-%D8%B2%D8%A7%D9%87%D9%8A-%D8%AD%D9%88%D8%A7%D8%B3-%D9%8A%D8%B1%D8%AF-%D8%A7%D8%AA%D9%87%D8%A7%D9%85%D8%A7%D8%AA-%D8%A7%D8%AD%D8%AA%D9%83%D8%A7%D8%B1-%D8%B9%D9%84%D9%85-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A7%D8%AA",
+      "published": "Sat, 26 Dec 2026 04:19:13 GMT"
+    },
+    {
+      "headline": "عراقجي: لا مفاوضات جادة مع أميركا لوقف إطلاق النار",
+      "source": "Sky News Arabia",
+      "url": "https://www.skynewsarabia.com/world/1913741-%D8%B9%D8%B1%D8%A7%D9%82%D8%AC%D9%8A-%D9%85%D9%81%D8%A7%D9%88%D8%B6%D8%A7%D8%AA-%D8%AC%D8%A7%D8%AF%D8%A9-%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D8%A7-%D9%84%D9%88%D9%82%D9%81-%D8%A5%D8%B7%D9%84%D8%A7%D9%82-%D8%A7%D9%84%D9%86%D8%A7%D8%B1",
+      "published": "Sat, 26 Dec 2026 03:11:50 GMT"
+    },
+    {
+      "headline": "آيزنكوت يكشف عن منتدى إسرائيلي أميركي بشأن حرب إيران",
+      "source": "Sky News Arabia",
+      "url": "https://www.skynewsarabia.com/world/1913737-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%8A%D9%83%D8%B4%D9%81-%D9%85%D9%86%D8%AA%D8%AF%D9%89-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A-%D8%A8%D8%B4%D8%A3%D9%86-%D8%AD%D8%B1%D8%A8-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86",
+      "published": "Sat, 26 Dec 2026 02:45:46 GMT"
+    },
+    {
+      "headline": "فنلندا تشتبه في انتهاك روسي جديد لأجوائها مساء عيد الميلاد",
+      "source": "Sky News Arabia",
+      "url": "https://www.skynewsarabia.com/world/1913735-%D9%81%D9%86%D9%84%D9%86%D8%AF%D8%A7-%D8%AA%D8%B4%D8%AA%D8%A8%D9%87-%D8%A7%D9%86%D8%AA%D9%87%D8%A7%D9%83-%D8%B1%D9%88%D8%B3%D9%8A-%D8%AC%D8%AF%D9%8A%D8%AF-%D9%84%D8%A3%D8%AC%D9%88%D8%A7%D8%A6%D9%87%D8%A7-%D9%85%D8%B3%D8%A7%D8%A1-%D8%B9%D9%8A%D8%AF-%D8%A7%D9%84%D9%85%D9%8A%D9%84%D8%A7%D8%AF",
+      "published": "Sat, 26 Dec 2026 01:25:23 GMT"
+    },
+    {
+      "headline": "الزيدي: وقعنا شهادة وفاة السلاح خارج الدولة في العراق",
+      "source": "Sky News Arabia",
+      "url": "https://www.skynewsarabia.com/middle-east/1913733-%D8%A7%D9%84%D8%B2%D9%8A%D8%AF%D9%8A-%D9%88%D9%82%D8%B9%D9%86%D8%A7-%D8%B4%D9%87%D8%A7%D8%AF%D8%A9-%D9%88%D9%81%D8%A7%D8%A9-%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D8%AD-%D8%AE%D8%A7%D8%B1%D8%AC-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82",
+      "published": "Sat, 26 Dec 2026 00:36:50 GMT"
+    },
+    {
+      "headline": "آيزنكوت يعلن عزمه عقد اجتماعات دورية مع نتنياهو",
+      "source": "Sky News Arabia",
+      "url": "https://www.skynewsarabia.com/world/1913731-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%8A%D8%B9%D9%84%D9%86-%D8%B9%D8%B2%D9%85%D9%87-%D8%B9%D9%82%D8%AF-%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D8%A7%D8%AA-%D8%AF%D9%88%D8%B1%D9%8A%D8%A9-%D9%86%D8%AA%D9%86%D9%8A%D8%A7%D9%87%D9%88",
+      "published": "Fri, 25 Dec 2026 23:50:44 GMT"
+    },
+    {
       "headline": "انفجارات في كييف مع انتهاء هدنة عيد الميلاد",
       "source": "Sky News Arabia",
       "url": "https://www.skynewsarabia.com/world/1913729-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1%D8%A7%D8%AA-%D9%83%D9%8A%D9%8A%D9%81-%D8%A7%D9%86%D8%AA%D9%87%D8%A7%D8%A1-%D9%87%D8%AF%D9%86%D8%A9-%D8%B9%D9%8A%D8%AF-%D8%A7%D9%84%D9%85%D9%8A%D9%84%D8%A7%D8%AF",
@@ -296,72 +362,6 @@
       "source": "Sky News Arabia",
       "url": "https://www.skynewsarabia.com/middle-east/1913725-%D8%A7%D9%84%D8%AF%D8%B9%D9%85-%D8%A7%D9%84%D8%B3%D8%B1%D9%8A%D8%B9-%D9%8A%D8%B9%D9%84%D9%86-%D8%A7%D9%84%D8%B3%D9%8A%D8%B7%D8%B1%D8%A9-%D8%A7%D9%84%D9%82%D9%84%D8%A7%D8%A8%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D8%AA%D8%B5%D8%B9%D9%8A%D8%AF-%D9%8A%D8%AA%D8%B3%D8%B9",
       "published": "Fri, 25 Dec 2026 20:29:19 GMT"
-    },
-    {
-      "headline": "حلويات ووجبات دسمة.. كيف تحمي صحتك خلال الكريسماس؟",
-      "source": "Sky News Arabia",
-      "url": "https://www.skynewsarabia.com/technology/1913721-%D8%AD%D9%84%D9%88%D9%8A%D8%A7%D8%AA-%D9%88%D9%88%D8%AC%D8%A8%D8%A7%D8%AA-%D8%AF%D8%B3%D9%85%D8%A9-%D8%AA%D8%AD%D9%85%D9%8A-%D8%B5%D8%AD%D8%AA%D9%83-%D8%A7%D9%84%D9%83%D8%B1%D9%8A%D8%B3%D9%85%D8%A7%D8%B3",
-      "published": "Fri, 25 Dec 2026 20:03:45 GMT"
-    },
-    {
-      "headline": "قيود التدريب تثير استياء مستخدمين لمنصة \"كلود\".. ماذا يحدث؟",
-      "source": "Sky News Arabia",
-      "url": "https://www.skynewsarabia.com/technology/1913723-%D9%82%D9%8A%D9%88%D8%AF-%D8%A7%D9%84%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8-%D8%AA%D8%AB%D9%8A%D8%B1-%D8%A7%D8%B3%D8%AA%D9%8A%D8%A7%D8%A1-%D9%85%D8%B3%D8%AA%D8%AE%D8%AF%D9%85%D9%8A%D9%86-%D9%84%D9%85%D9%86%D8%B5%D8%A9-%D9%83%D9%84%D9%88%D8%AF-%D9%8A%D8%AD%D8%AF%D8%AB",
-      "published": "Fri, 25 Dec 2026 19:59:10 GMT"
-    },
-    {
-      "headline": "الدلافين وأسود البحر.. لماذا تستعين بها أميركا بمهام عسكرية؟",
-      "source": "Sky News Arabia",
-      "url": "https://www.skynewsarabia.com/world/1913712-%D8%A7%D9%84%D8%AF%D9%84%D8%A7%D9%81%D9%8A%D9%86-%D9%88%D8%A3%D8%B3%D9%88%D8%AF-%D8%A7%D9%84%D8%A8%D8%AD%D8%B1-%D9%84%D9%85%D8%A7%D8%B0%D8%A7-%D8%AA%D8%B3%D8%AA%D8%B9%D9%8A%D9%86-%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D8%A7-%D8%A8%D9%85%D9%87%D8%A7%D9%85-%D8%B9%D8%B3%D9%83%D8%B1%D9%8A%D8%A9",
-      "published": "Fri, 25 Dec 2026 19:50:55 GMT"
-    },
-    {
-      "headline": "فيديو.. تصرف \"غريب\" من لاعب في الدوري العراقي",
-      "source": "Sky News Arabia",
-      "url": "https://www.skynewsarabia.com/sport/1913720-%D9%81%D9%8A%D8%AF%D9%8A%D9%88-%D8%AA%D8%B5%D8%B1%D9%81-%D8%BA%D8%B1%D9%8A%D8%A8-%D9%84%D8%A7%D8%B9%D8%A8-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82%D9%8A",
-      "published": "Fri, 25 Dec 2026 19:35:20 GMT"
-    },
-    {
-      "headline": "سوريا.. توقيف نائب وزير الدفاع السابق في عهد الأسد ونجله",
-      "source": "Sky News Arabia",
-      "url": "https://www.skynewsarabia.com/middle-east/1913715-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D8%AA%D9%88%D9%82%D9%8A%D9%81-%D9%86%D8%A7%D8%A6%D8%A8-%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%AF%D9%81%D8%A7%D8%B9-%D8%A7%D9%84%D8%B3%D8%A7%D8%A8%D9%82-%D8%B9%D9%87%D8%AF-%D8%A7%D9%84%D8%A3%D8%B3%D8%AF-%D9%88%D9%86%D8%AC%D9%84%D9%87",
-      "published": "Fri, 25 Dec 2026 19:24:49 GMT"
-    },
-    {
-      "headline": "اضطراب ضربات القلب.. دراسة تكشف طريقة فعالة للحد منه",
-      "source": "Sky News Arabia",
-      "url": "https://www.skynewsarabia.com/technology/1913716-%D8%A7%D8%B6%D8%B7%D8%B1%D8%A7%D8%A8-%D8%B6%D8%B1%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D9%82%D9%84%D8%A8-%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9-%D8%AA%D9%83%D8%B4%D9%81-%D8%B7%D8%B1%D9%8A%D9%82%D8%A9-%D9%81%D8%B9%D8%A7%D9%84%D8%A9-%D9%84%D9%84%D8%AD%D8%AF-%D9%85%D9%86%D9%87",
-      "published": "Fri, 25 Dec 2026 19:15:20 GMT"
-    },
-    {
-      "headline": "الإمارات تدين استهداف الكويت بطائرات مسيرة قادمة من العراق",
-      "source": "Sky News Arabia",
-      "url": "https://www.skynewsarabia.com/middle-east/1913713-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D8%AA%D8%AF%D9%8A%D9%86-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D8%A7%D9%81-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA-%D8%A8%D8%B7%D8%A7%D8%A6%D8%B1%D8%A7%D8%AA-%D9%85%D8%B3%D9%8A%D8%B1%D8%A9-%D9%82%D8%A7%D8%AF%D9%85%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82",
-      "published": "Fri, 25 Dec 2026 19:04:45 GMT"
-    },
-    {
-      "headline": "البربرين لخفض سكر الدم.. ماذا يقول خبراء في مصر؟",
-      "source": "Sky News Arabia",
-      "url": "https://www.skynewsarabia.com/technology/1913688-%D8%A7%D9%84%D8%A8%D8%B1%D8%A8%D8%B1%D9%8A%D9%86-%D9%84%D8%AE%D9%81%D8%B6-%D8%B3%D9%83%D8%B1-%D8%A7%D9%84%D8%AF%D9%85-%D9%8A%D9%82%D9%88%D9%84-%D8%AE%D8%A8%D8%B1%D8%A7%D8%A1-%D9%85%D8%B5%D8%B1",
-      "published": "Fri, 25 Dec 2026 18:59:55 GMT"
-    },
-    {
-      "headline": "مصدر: لقاء بين الحية وكوشنير تناول تنفيذ خطة السلام في غزة",
-      "source": "Sky News Arabia",
-      "url": "https://www.skynewsarabia.com/middle-east/1913710-%D9%85%D8%B5%D8%AF%D8%B1-%D9%84%D9%82%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D9%8A%D8%A9-%D9%88%D9%83%D9%88%D8%B4%D9%86%D9%8A%D8%B1-%D8%AA%D9%86%D8%A7%D9%88%D9%84-%D8%AA%D9%86%D9%81%D9%8A%D8%B0-%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85-%D8%BA%D8%B2%D8%A9",
-      "published": "Fri, 25 Dec 2026 18:11:12 GMT"
-    },
-    {
-      "headline": "غارات إسرائيلية جديدة على بلدات جنوبي لبنان",
-      "source": "Sky News Arabia",
-      "url": "https://www.skynewsarabia.com/middle-east/1913637-%D8%BA%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D8%A8%D9%84%D8%AF%D8%A7%D8%AA-%D8%AC%D9%86%D9%88%D8%A8%D9%8A-%D9%84%D8%A8%D9%86%D8%A7%D9%86",
-      "published": "Fri, 25 Dec 2026 17:59:36 GMT"
-    },
-    {
-      "headline": "كوريا الجنوبية.. تصادم ناقلتين يتسبب بتسرب نفطي",
-      "source": "Sky News Arabia",
-      "url": "https://www.skynewsarabia.com/world/1913705-%D9%83%D9%88%D8%B1%D9%8A%D8%A7-%D8%A7%D9%84%D8%AC%D9%86%D9%88%D8%A8%D9%8A%D8%A9-%D8%AA%D8%B5%D8%A7%D8%AF%D9%85-%D9%86%D8%A7%D9%82%D9%84%D8%AA%D9%8A%D9%86-%D9%8A%D8%AA%D8%B3%D8%A8%D8%A8-%D8%A8%D8%AA%D8%B3%D8%B1%D8%A8-%D9%86%D9%81%D8%B7%D9%8A",
-      "published": "Fri, 25 Dec 2026 17:50:40 GMT"
     }
   ]
 }
