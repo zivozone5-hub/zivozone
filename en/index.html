@@ -21,8 +21,9 @@
      page on the site (stories, academy, rooms — everything that loads dist/app.bundle.js, i.e.
      everywhere) behaves the same way as this literal tag, without needing this exact tag duplicated by
      hand across 100+ individually-authored HTML files. -->
+<meta name="google-adsense-account" content="ca-pub-3509511160414409">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3509511160414409" crossorigin="anonymous"></script>
-<meta charset="utf-8">
+<meta charset="utf-8"><!--zv-harden--><meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; form-action 'self'"><meta name="referrer" content="strict-origin-when-cross-origin"><script>try{if(top!==self&&top.location.hostname!==location.hostname)throw 0}catch(e){document.documentElement.style.display='none'}</script><!--/zv-harden-->
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="description" content="ZIVOZONE — a digital world of games, challenges, sport and intelligence, with the ZIVO economy and player progress.">
 <meta name="theme-color" content="#05060b">
@@ -30,11 +31,6 @@
 <link rel="canonical" href="https://zivozone.com/en/">
 <link rel="alternate" hreflang="ar" href="https://zivozone.com/">
 <link rel="alternate" hreflang="en" href="https://zivozone.com/en/">
-<link rel="alternate" hreflang="zh" href="https://zivozone.com/zh/">
-<link rel="alternate" hreflang="hi" href="https://zivozone.com/hi/">
-<link rel="alternate" hreflang="es" href="https://zivozone.com/es/">
-<link rel="alternate" hreflang="fr" href="https://zivozone.com/fr/">
-<link rel="alternate" hreflang="fa" href="https://zivozone.com/fa/">
 <link rel="alternate" hreflang="x-default" href="https://zivozone.com/">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta property="og:type" content="website">
@@ -43,12 +39,12 @@
 <meta property="og:description" content="ZIVOZONE — games, challenges, sport and digital experiences with XP and ZIVO in one platform.">
 <meta property="og:site_name" content="ZIVOZONE">
 <meta name="twitter:card" content="summary_large_image">
-<meta property="og:image" content="https://zivozone.com/assets/og-image.png">
+<meta property="og:image" content="https://zivozone.com/assets/og-image.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="ZIVOZONE">
 <meta property="og:locale" content="en_US">
-<meta name="twitter:image" content="https://zivozone.com/assets/og-image.png">
+<meta name="twitter:image" content="https://zivozone.com/assets/og-image.jpg">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"ZIVOZONE","url":"https://zivozone.com/","inLanguage":["ar","en","zh","hi","es","fr","fa"],"description":"ZIVOZONE — games, challenges, sport and rooms in one place."}</script>
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="assets/icons/zivo-192.png" type="image/png">
@@ -72,7 +68,7 @@
      actual font file when some rendered text needs it), but it trims this stylesheet request and
      keeps the family list honest about what's really used. -->
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Noto+Sans+SC:wght@400;700;900&family=Noto+Sans+Devanagari:wght@400;700;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="dist/styles/index.css?v=1230.138">
+<link rel="stylesheet" href="dist/styles/index.css?v=1230.280">
 
 
 
@@ -96,62 +92,105 @@
 
 
 <script>(function(){function r(){var e=document.getElementById("app-loader");if(e){e.classList.add("zivo-loader-released");e.classList.add("hidden");}}setTimeout(r,3500);window.addEventListener("load",r);window.addEventListener("error",r,{once:true});})();</script>
-<link rel="stylesheet" href="dist/styles/core.css?v=1230.138">
-<link rel="stylesheet" href="dist/styles/player-hub.css?v=1230.138">
+<link rel="stylesheet" href="dist/styles/core.css?v=1230.280">
+<link rel="stylesheet" href="dist/styles/player-hub.css?v=1230.280">
 <!-- V1230.83 — forensic-case.css, puzzle-room.css, beauty-room.css, horror-room.css,
      football-room.css and rooms.css used to load eagerly here (~290KB combined) on EVERY visit,
      even for visitors who never open a single room. Each one is now injected on demand by
      core/modules/runtime/room-loader.js (and challenges.js's loadForensicCore() for the forensic
      case specifically) at the exact moment its room's JS is lazy-loaded — same trigger, same click,
      just CSS alongside it instead of upfront. See room-loader.js's header for the full design. --></head>
-<body>
+<body class="zivo-home">
 <noscript><div style="padding:24px;text-align:center;color:#fff;background:#05060b">ZIVOZONE يحتاج إلى تفعيل JavaScript. / ZIVOZONE requires JavaScript.</div></noscript>
 <div id="app-loader" class="loader"><div class="loader-logo">Z</div><strong>ZIVOZONE</strong><span data-i18n="loader">Preparing your world...</span></div>
+<!-- V1230.169 — left-sidebar nav + restructured header shell (structure-only phase: see the
+     module header comment in core/modules/runtime/app-shell.js's sidebar block for the full design.
+     Every pre-existing control below (audio-toggle, firebase-status, both language selects,
+     pwa-install-btn, zivo-profile-chip, login-btn, main-nav + its data-player-home link) keeps its
+     original id/class/data-action so no existing JS wiring breaks; .main-nav is now sidebar-duty-
+     redundant and hidden via CSS (desktop) while the sidebar covers wide screens, kept in the DOM
+     purely so #language-select-nav remains a real, functional element for app-shell.js's language
+     sync. The sidebar itself (#zivo-sidebar) is new: 9 items, each a data-sidebar action handled by
+     app-shell.js's delegated click listener, mapped to the closest real existing destination (no new
+     pages/sections were invented for this pass) — see that listener for the exact mapping. -->
+<nav id="zivo-sidebar" class="zivo-sidebar" aria-label="Open main menu" data-i18n-aria-label="sidebarMenuAria">
+  <a class="zivo-sidebar-brand" href="/" aria-label="ZIVOZONE"><span class="brand-mark">Z</span><span class="zivo-sidebar-brand-name">ZIVOZONE</span></a>
+  <div class="zivo-sidebar-items">
+    <div class="zsb-group" data-i18n="navMine">My account</div>
+    <button type="button" class="zivo-sidebar-item" data-sidebar="profile"><span class="zsb-icon" aria-hidden="true"><img class="zsb-img" src="/assets/icons-zivo/premium.webp" alt="" width="40" height="40" decoding="async" loading="lazy"></span><span class="zsb-label" data-i18n="sidebarProfile">Profile</span></button>
+    <button type="button" class="zivo-sidebar-item" data-sidebar="rewards"><span class="zsb-icon" aria-hidden="true"><img class="zsb-img" src="/assets/icons-zivo/gift2.webp" alt="" width="40" height="40" decoding="async" loading="lazy"></span><span class="zsb-label" data-i18n="sidebarRewards">Rewards</span></button>
+    <button type="button" class="zivo-sidebar-item" data-sidebar="share" data-share-site><span class="zsb-icon zsb-emoji" aria-hidden="true">📤</span><span class="zsb-label" data-i18n="shareSiteLabel">Share the site</span></button>
+    <button type="button" class="zivo-sidebar-item" data-sidebar="settings"><span class="zsb-icon" aria-hidden="true"><img class="zsb-img" src="/assets/icons-zivo/settings.webp" alt="" width="40" height="40" decoding="async" loading="lazy"></span><span class="zsb-label" data-i18n="sidebarSettings">Settings</span></button>
+  </div>
+</nav>
+<!-- V1230.172 — one faint, fixed, sitewide watermark of ZIVO behind every page (see
+     .zivo-watermark in index.css for why it never competes with real content). -->
+<div class="zivo-watermark" aria-hidden="true"></div>
+<div id="zivo-sidebar-backdrop" class="zivo-sidebar-backdrop" hidden></div>
 <header class="topbar">
+  <button id="zivo-sidebar-toggle" type="button" class="zivo-sidebar-toggle" aria-label="Open main menu" aria-expanded="false" data-i18n-aria-label="sidebarMenuAria"><span></span><span></span><span></span></button>
   <a class="brand" href="/" aria-label="ZIVOZONE"><span class="brand-mark">Z</span><span class="brand-name">ZIVOZONE</span></a>
-  <button id="zivo-nav-toggle" type="button" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  <button id="zivo-nav-toggle" type="button" aria-label="Menu" aria-expanded="false" hidden><span></span><span></span><span></span></button>
+  <div class="zivo-header-search">
+    <span class="zivo-header-search-icon" aria-hidden="true">🔍</span>
+    <input type="search" id="zivo-header-search-input" class="zivo-header-search-input" data-i18n-placeholder="headerSearchPlaceholder" placeholder="Search ZIVOZONE..." aria-label="Search ZIVOZONE..." data-i18n-aria-label="headerSearchPlaceholder">
+  </div>
   <nav class="main-nav" aria-label="main navigation">
-    <a href="/" data-i18n="home">Home</a><a href="#challenges" data-i18n="challenges">Challenges</a>
-    <a href="#ai" data-i18n="ai">ZIVO AI</a>
-    <a href="#identity" data-i18n="identity">Who Am I?</a>
-    <a href="#sports" data-i18n="sports">Sports</a>
-    <a href="#player-home" data-player-home data-i18n="playerJourney">Player journey</a>
     <label class="sr-only" for="language-select-nav">Language</label>
     <select id="language-select-nav" class="nav-language-select" aria-label="Language">
       <option value="ar">العربية</option>
       <option value="en">English</option>
-      <option value="zh">中文</option>
-      <option value="hi">हिन्दी</option>
-      <option value="es">Español</option>
-      <option value="fr">Français</option>
-      <option value="fa">فارسی</option>
     </select>
   </nav>
-  <div class="top-actions"><button id="audio-toggle" class="icon-btn" type="button" aria-label="Sound">🔊</button><span id="firebase-status" class="firebase-status" title="Firebase">●</span>
+  <div class="top-actions">
+    <button id="zivo-notif-btn" class="icon-btn zivo-notif-btn" type="button" aria-label="Notifications" data-i18n-aria-label="notificationsAria">🔔<span id="zivo-notif-dot" class="zivo-notif-dot" hidden></span></button>
+    <button id="audio-toggle" class="icon-btn" type="button" aria-label="Sound">🔊</button><span id="firebase-status" class="firebase-status" title="Firebase">●</span>
     <label class="sr-only" for="language-select">Language</label>
     <select id="language-select" aria-label="Language">
       <option value="ar">العربية</option>
       <option value="en">English</option>
-      <option value="zh">中文</option>
-      <option value="hi">हिन्दी</option>
-      <option value="es">Español</option>
-      <option value="fr">Français</option>
-      <option value="fa">فارسی</option>
     </select>
-    <button id="pwa-install-btn" class="btn btn-ghost" type="button" data-i18n="installApp" data-i18n-aria-label="Install the ZIVOZONE app on your device" hidden>⬇️ Install app</button>
+    <button id="pwa-install-btn" class="btn btn-ghost" type="button" data-i18n="installApp" data-i18n-aria-label="installAppAria" hidden aria-label="Install the ZIVOZONE app on your device">⬇️ Install app</button>
     <!-- V1230.116 — professional top-bar identity for a logged-in player: avatar + "Hi, {name} ✨"
          greeting, replacing the old plan of squeezing "👤 Name" into #login-btn's 100-125px-wide
          button (see index.css's #login-btn media-query history). #login-btn itself is untouched and
          still used as-is for guests and for the admin account; this chip is shown only in between
          (populated/toggled by app-shell.js's profile(), reusing the same live player name it already
-         read for #login-btn). data-action="login" reuses the existing account-route click wiring. -->
+         read for #login-btn). data-action="login" reuses the existing account-route click wiring.
+         V1230.169 — chip body now also carries a level/XP/coins meta row (.zprof-meta), filled by
+         app-shell.js's profile() from the same Player/economy state it already reads; purely visual,
+         no new state. -->
     <button id="zivo-profile-chip" class="zivo-profile-chip" type="button" data-action="login" hidden>
       <span class="zprof-avatar" id="zivo-profile-avatar">Z</span>
-      <span class="zprof-text"><small class="zprof-greet" id="zivo-profile-greet">أهلاً،</small><b class="zprof-name" id="zivo-profile-name">ZIVO Player</b></span>
+      <span class="zprof-text">
+        <small class="zprof-greet" id="zivo-profile-greet">أهلاً،</small><b class="zprof-name" id="zivo-profile-name">ZIVO Player</b>
+        <span class="zprof-meta"><b class="zprof-level" id="zivo-profile-level">Lv 1</b><span class="zprof-xpbar"><i class="zprof-xpfill" id="zivo-profile-xpfill" style="width:0%"></i></span></span>
+      </span>
     </button>
     <button id="login-btn" class="btn btn-primary" data-i18n="login">🔐 Create account / Sign in</button>
   </div>
 </header>
+<!-- V1230.169 — minimal settings panel for the sidebar's "⚙️ الإعدادات" item. These controls are
+     NEW elements (distinct ids) wired by app-shell.js to call the exact same changeLanguage()/audio
+     toggle logic the header's own controls already use, rather than moving those real header
+     elements out of the header — so both stay in sync and nothing in the existing header wiring is
+     touched. Reuses the .z101-overlay/.z101-modal classes already defined for economy.js's wallet
+     and earn-ZIVO panels, for a consistent look with zero new CSS needed for the modal shell itself. -->
+<div id="zivo-settings-modal" class="z101-overlay" aria-hidden="true">
+  <div class="z101-modal zivo-settings-card" role="dialog" aria-label="Settings" data-i18n-aria-label="settingsModalTitle">
+    <button type="button" class="z101-modal-close" aria-label="Close">×</button>
+    <h2 data-i18n="settingsModalTitle">Settings</h2>
+    <div class="zsp-row">
+      <label for="zivo-settings-lang" data-i18n="settingsLanguageLabel">Language</label>
+      <select id="zivo-settings-lang" aria-label="Language">
+        <option value="ar">العربية</option>
+        <option value="en">English</option>
+      </select>
+    </div>
+    <button type="button" id="zivo-settings-audio" class="btn btn-ghost zsp-toggle-btn"><span id="zivo-settings-audio-icon">🔊</span> <span data-i18n="settingsSoundLabel">Sound</span></button>
+    <button type="button" id="zivo-settings-install" class="btn btn-ghost zsp-toggle-btn" data-i18n="installApp" hidden>⬇️ Install app</button>
+  </div>
+</div>
 <main>
 
 
@@ -182,63 +221,138 @@
 
 
 
-<section id="home" class="hero section">
-  <div class="hero-copy">
-    <span class="eyebrow" data-i18n="heroEyebrow">DIGITAL WORLD • ZIVOZONE</span>
-    <h1><span class="hero-brand">ZIVOZONE</span><br><span data-i18n="heroTitle">Your world starts here</span></h1>
-    <p data-i18n="heroText">Games, challenges, intelligence, horror, science, sports and self-discovery in one digital world.</p>
-    <div class="hero-actions"><button class="btn btn-primary btn-lg" data-action="scroll-challenges" data-i18n="play">🚀 Start playing</button><button class="btn btn-ghost btn-lg" data-action="open-identity" data-i18n="discover">🧠 Discover yourself</button></div>
-    <div class="hero-stats"><div><b>7</b><span data-i18n="languages">Languages</span></div><div><b>10+</b><span data-i18n="modes">Game modes</span></div><div><b>100+</b><span data-i18n="challengesCount">Challenges</span></div></div>
+<section id="home" class="zivo-landing" aria-label="ZIVOZONE">
+  <!-- V1230.235 — the opening banner IS the home page: the owner's key-art with exactly two doors, one per world. The art's baked "ادخل" button
+       sits under the two real buttons, which are opaque and larger than it, so nothing of it shows. -->
+  <!-- V1230.242 - the first screen follows the owner's key-art exactly: clean art plate + real, live buttons on top (settings, balance, wallet,
+       two world cards, six-item bottom bar). Desktop keeps the 16:9 composition; portrait phones get a stacked layout of the same pieces.
+       Nothing was removed: everything without a button in the art stays one tap away under «المزيد» (the ZIVOZONE world). -->
+  <div class="zh-bg" aria-hidden="true"></div>
+  <div class="zh-stage">
+    <picture><source media="(max-aspect-ratio: 11/10)" srcset="/assets/home/home-hero-m.webp"><img class="zh-plate" src="/assets/home/home-plate.webp" alt="" width="1672" height="941" decoding="async" fetchpriority="high"></picture>
+    <h1 class="zivo-sr">ZIVOZONE</h1>
+    <button type="button" class="zh-gear" data-sidebar="settings" aria-label="Settings" data-i18n-aria-label="sidebarSettings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.4 13a7.6 7.6 0 0 0 0-2l2.1-1.6a.5.5 0 0 0 .1-.6l-2-3.5a.5.5 0 0 0-.6-.2l-2.5 1a7.4 7.4 0 0 0-1.7-1l-.4-2.6a.5.5 0 0 0-.5-.4h-4a.5.5 0 0 0-.5.4l-.4 2.6a7.4 7.4 0 0 0-1.7 1l-2.5-1a.5.5 0 0 0-.6.2l-2 3.5a.5.5 0 0 0 .1.6L4.6 11a7.6 7.6 0 0 0 0 2l-2.1 1.6a.5.5 0 0 0-.1.6l2 3.5c.1.2.4.3.6.2l2.5-1c.5.4 1.1.7 1.7 1l.4 2.6c0 .2.2.4.5.4h4c.3 0 .5-.2.5-.4l.4-2.6c.6-.3 1.200-.6 1.700-1l2.500 1c.2.1.5 0 .6-.2l2-3.500a.5.5 0 0 0-.1-.6zM12 15.500A3.500 3.500 0 1 1 12 8.500a3.500 3.500 0 0 1 0 7z"/></svg></button>
+    <div class="zh-bal zh-hex" role="status"><img src="/assets/brand/zivo-coin-96.png" alt="" width="34" height="34"><span class="zh-bt"><small data-i18n="zhBalance">Your balance</small><b data-zh-bal>0</b></span></div>
+    <button type="button" class="zh-wal zh-hex" data-sidebar="economy"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7a3 3 0 0 1 3-3h11v3H6a1 1 0 0 0 0 2h13a2 2 0 0 1 2 2v7a3 3 0 0 1-3 3H6a3 3 0 0 1-3-3zm14 6a1.200 1.200 0 1 0 0 2.400 1.200 1.200 0 0 0 0-2.400z"/></svg><span class="zh-wt" data-i18n="zhWallet">Wallet</span><b class="zh-wb" data-zh-bal>0</b></button>
+    <button type="button" class="zh-card zh-fb zh-hex" data-football-hub data-world-enter><span class="zh-art"><img src="/assets/home/card-ball.webp" alt="" width="132" height="146" loading="eager" decoding="async"></span><span class="zh-ctx"><b data-i18n="zhFb">Football with Raef</b><small data-i18n="zhFbSub">Find your position in football</small><i class="zh-go"><span data-i18n="zhStart">Start now</span><em aria-hidden="true"></em></i></span></button>
+    <button type="button" class="zh-card zh-ps zh-hex" data-action="open-identity"><span class="zh-art"><img src="/assets/home/card-brain.webp" alt="" width="155" height="155" loading="eager" decoding="async"></span><span class="zh-ctx"><b data-i18n="zhPers">Discover your personality</b><small data-i18n="zhPersSub">Explore your inner world</small><i class="zh-go"><span data-i18n="zhStart">Start now</span><em aria-hidden="true"></em></i></span></button>
+    <button type="button" class="zh-sf" data-startfit><span class="zh-sf-i" aria-hidden="true">🔥</span><span class="zh-sf-t"><b data-i18n="zhStartFit">Start your fitness in 7 days</b><small data-i18n="zhStartFitSub">No sign-up, no equipment</small></span></button>
+    <button type="button" class="zh-sf zh-mt" data-match-room aria-label="Enter the Matchstick Challenge" data-i18n-aria-label="sigMatchAria"><span class="zh-sf-i" aria-hidden="true">🔥</span><span class="zh-sf-t"><b data-i18n="sigMatchTitle">Matchstick Challenge</b><small data-i18n="zhMatchSub">Move one stick to fix the equation</small></span></button>
+    <button type="button" class="zh-sf zh-mt zh-fm" data-lineups-room aria-label="Enter the Formations Room" data-i18n-aria-label="sigLineAria"><span class="zh-sf-i" aria-hidden="true">📋</span><span class="zh-sf-t"><b data-i18n="sigLineTitle">Formations Room</b><small data-i18n="zhLineSub">4-4-2, 4-3-3 and every formation, explained and animated</small></span></button>
+    <div class="zh-side"><div id="zl-quick" class="zl-quick"></div><div class="zl-auth" id="zl-auth"></div></div>
+    <nav class="zh-nav" aria-label="ZIVOZONE">
+      <button type="button" class="zh-ni" data-sidebar="rewards"><img src="/assets/home/ni-ach.webp" alt="" width="60" height="47"><span data-i18n="zhNavAch">Your achievements</span></button>
+      <button type="button" class="zh-ni" data-sidebar="profile"><img src="/assets/home/ni-stat.webp" alt="" width="60" height="47"><span data-i18n="zhNavStats">Your stats</span></button>
+      <button type="button" class="zh-ni" data-sidebar="fitness"><img src="/assets/home/ni-fit.webp" alt="" width="60" height="47"><span data-i18n="zhNavFit">Fitness</span></button>
+      <button type="button" class="zh-ni zh-home" aria-current="page" data-zh-home><i class="zh-hb"><svg viewBox="0 0 24 24" aria-hidden="true"><defs><linearGradient id="zhg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe27a"/><stop offset="1" stop-color="#f59e0b"/></linearGradient></defs><path fill="url(#zhg)" d="M12 2.800 2.500 11.200a.8.8 0 0 0 .5 1.400H5V20a1 1 0 0 0 1 1h4v-6h4v6h4a1 1 0 0 0 1-1v-7.400h2a.8.8 0 0 0 .5-1.400z"/></svg></i><span data-i18n="zhNavHome">Home</span></button>
+      <button type="button" class="zh-ni" data-sidebar="positions"><img src="/assets/home/ni-pos.webp" alt="" width="60" height="47"><span data-i18n="zhNavPos">Positions guide &amp; diagnosis</span></button>
+      <button type="button" class="zh-ni" data-world="zivo" data-world-enter><img src="/assets/home/ni-more.webp" alt="" width="60" height="47"><span data-i18n="zhNavMore">More</span></button>
+    </nav>
   </div>
-  <div class="hero-orb-wrap"><div class="hero-orb"><span>Z</span></div><span class="float-tag t1">IQ</span><span class="float-tag t2">AI</span><span class="float-tag t3">HORROR</span><span class="float-tag t4">SPORT</span></div>
+  <div class="zl-panel">
+    <nav class="zl-links" aria-label="ZIVOZONE">
+      <a href="/about/" data-i18n="lnAbout">About us</a><a href="/contact/" data-i18n="lnContact">Contact us</a><a href="/terms/" data-i18n="lnTerms">Terms of use</a><a href="/privacy/" data-i18n="lnPrivacy">Privacy policy</a><a href="/cookies/" data-i18n="lnCookies">Cookie policy</a><a href="/disclaimer/" data-i18n="lnDisclaimer">Disclaimer</a>
+    </nav>
+  </div>
+  <button type="button" hidden data-action="open-football-position" aria-hidden="true" tabindex="-1"></button>
+  <button type="button" hidden data-fitness aria-hidden="true" tabindex="-1"></button>
+  <button type="button" hidden data-positions aria-hidden="true" tabindex="-1"></button>
+  <button type="button" hidden data-football-room aria-hidden="true" tabindex="-1"></button>
+  <button type="button" hidden data-pitch-arena aria-hidden="true" tabindex="-1"></button>
+  <button type="button" hidden data-challenge="football" aria-hidden="true" tabindex="-1"></button>
+  <button type="button" hidden data-challenge="football_intelligence" aria-hidden="true" tabindex="-1"></button>
+</section>
+<section id="world-zivo" class="section zw-page" aria-label="ZIVOZONE Variety World" data-i18n-aria-label="gateZvTitle">
+  <header class="zw-head"><span class="zw-logo" aria-hidden="true">Z</span><div><h2 data-i18n="gateZvTitle">ZIVOZONE Variety World</h2><p data-i18n="zwSub2">Everything in ZIVOZONE sits in six sections. Pick one to open its page.</p></div></header>
+  <div class="zw-group"><h3 class="zw-gh"><span aria-hidden="true">🏆</span> <span data-i18n="zwG1">Contest and wallet</span></h3><div id="zw-wallet-slot" class="zw-wallet"></div><div class="zw-grid"><button type="button" class="zw-tile" style="--c:#fbbf24" data-action="scroll-contest" id="zivo-contest-gate-btn"><span class="zw-ico" aria-hidden="true">🏆</span><span class="zw-txt"><b data-i18n="contestGateCta">Enter &amp; Join</b><small data-i18n="bnContestSub">Compete with friends and win prizes</small></span><i class="zw-go" aria-hidden="true">‹</i></button><button type="button" class="zw-tile" style="--c:#38bdf8" data-go="#challenges-page"><span class="zw-ico" aria-hidden="true">🎯</span><span class="zw-txt"><b data-i18n="challengeTitle">Challenge Center</b><small data-i18n="zwChalD">Logic, memory, speed and culture challenges with growing levels.</small></span><i class="zw-go" aria-hidden="true">‹</i></button></div></div><div class="zw-group"><h3 class="zw-gh"><span aria-hidden="true">🎮</span> <span data-i18n="zwG2">Games and challenges</span></h3><div class="zw-grid"><button type="button" class="zw-tile" style="--c:#22c55e" data-arcade><span class="zw-ico" aria-hidden="true">🕹️</span><span class="zw-txt"><b data-i18n="arcTitle">Arcade</b><small data-i18n="arcTag">6 skill games, 50 levels each. The first 10 are free without an account; from level 11 you sign in and earn ZIVO.</small></span><i class="zw-go" aria-hidden="true">‹</i></button><button type="button" class="zw-tile" style="--c:#a855f7" data-mind-battle><span class="zw-ico" aria-hidden="true">⚔️</span><span class="zw-txt"><b data-i18n="mbTitle">Mind Battle</b><small data-i18n="mbCardDesc">Type a correct but rare answer to score big. 7 questions, 10 seconds each.</small></span><i class="zw-go" aria-hidden="true">‹</i></button><button type="button" class="zw-tile" style="--c:#facc15" data-thinking-room><span class="zw-ico" aria-hidden="true">💡</span><span class="zw-txt"><b data-i18n="sigThinkTitle">Thinking Room</b><small data-i18n="sigThinkDesc">500+ riddles with hidden answers and logic challenges.</small></span><i class="zw-go" aria-hidden="true">‹</i></button><button type="button" class="zw-tile" style="--c:#2f7bff" data-puzzle-room><span class="zw-ico" aria-hidden="true">🧩</span><span class="zw-txt"><b data-i18n="sigPuzzleTitle">Puzzle Room</b><small data-i18n="sigPuzzleDesc">A sequential room combining memory, logic, the maze, the cipher, the clues and the final vault.</small></span><i class="zw-go" aria-hidden="true">‹</i></button></div></div><div class="zw-group"><h3 class="zw-gh"><span aria-hidden="true">🕯️</span> <span data-i18n="zwG3">Mystery and thrill</span></h3><div class="zw-grid"><button type="button" class="zw-tile" style="--c:#ef4444" data-horror-room><span class="zw-ico" aria-hidden="true">🕯️</span><span class="zw-txt"><b data-i18n="sigDarkTitle">Dark Room</b><small data-i18n="sigDarkDesc">A full-screen cinematic experience. Tap anywhere to enter instantly.</small></span><i class="zw-go" aria-hidden="true">‹</i></button><button type="button" class="zw-tile" style="--c:#38bdf8" data-challenge="forensic"><span class="zw-ico" aria-hidden="true">🔬</span><span class="zw-txt"><b data-i18n="sigForensicTitle">Forensic Lab</b><small data-i18n="sigForensicDesc">Step into the case scene, examine the evidence, connect the timeline and facts, and build your own conclusion.</small></span><i class="zw-go" aria-hidden="true">‹</i></button></div></div><div class="zw-group"><h3 class="zw-gh"><span aria-hidden="true">📖</span> <span data-i18n="zwG4">Stories and knowledge</span></h3><div class="zw-grid"><button type="button" class="zw-tile" style="--c:#f59e0b" data-zivo-story-room><span class="zw-ico" aria-hidden="true">📖</span><span class="zw-txt"><b data-i18n="sigStoryTitle">Story Room</b><small data-i18n="sigStoryDesc">A variety of original stories: horror, mystery, crime, sci-fi and puzzles. Pick a tale and step into its world.</small></span><i class="zw-go" aria-hidden="true">‹</i></button><button type="button" class="zw-tile" style="--c:#34d399" data-zivo-health-room><span class="zw-ico" aria-hidden="true">🩺</span><span class="zw-txt"><b data-i18n="sigHealthTitle">Your Whole Health</b><small data-i18n="sigHealthDesc">Independent doors for health, fitness, food, sleep, weight, mental wellbeing and more.</small></span><i class="zw-go" aria-hidden="true">‹</i></button><button type="button" class="zw-tile" style="--c:#818cf8" data-zivo-room="time"><span class="zw-ico" aria-hidden="true">⏳</span><span class="zw-txt"><b data-i18n="sigTimeTitle">Beyond Time</b><small data-i18n="sigTimeDesc">From the secrets of the past to the shifts of the present — documented evidence and &quot;Fact or Illusion?&quot; questions reveal the gap between what we actually know and what we assume.</small></span><i class="zw-go" aria-hidden="true">‹</i></button><button type="button" class="zw-tile" style="--c:#f472b6" data-beauty-room><span class="zw-ico" aria-hidden="true">✨</span><span class="zw-txt"><b data-i18n="sigBeautyTitle">Beauty Room</b><small data-i18n="sigBeautyDesc">Refined care for skin, body and hair, simple recipes, daily habits and accessory looks.</small></span><i class="zw-go" aria-hidden="true">‹</i></button></div></div><div class="zw-group"><h3 class="zw-gh"><span aria-hidden="true">🧬</span> <span data-i18n="zwG5">Discover yourself</span></h3><div class="zw-grid"><button type="button" class="zw-tile" style="--c:#c084fc" data-action="open-identity"><span class="zw-ico" aria-hidden="true">🧠</span><span class="zw-txt"><b data-i18n="identityStart">Discover Your Personality</b><small data-i18n="bnIdentitySub">Know yourself better for a smarter ZIVOZONE journey</small></span><i class="zw-go" aria-hidden="true">‹</i></button><button type="button" class="zw-tile" style="--c:#22d3ee" data-go="#ai-page"><span class="zw-ico" aria-hidden="true">🤖</span><span class="zw-txt"><b data-i18n="aiTitle">ZIVO Smart Assistant</b><small data-i18n="zwAiD">Ask ZIVO for an answer, an idea or quick help.</small></span><i class="zw-go" aria-hidden="true">‹</i></button><button type="button" class="zw-tile" style="--c:#fbbf24" data-tips><span class="zw-ico" aria-hidden="true">💡</span><span class="zw-txt"><b data-i18n="tipsTile">Tips</b><small data-i18n="tipsTileSub">A free tip every day and premium levels</small></span><i class="zw-go" aria-hidden="true">‹</i></button></div></div>
+  <div class="zw-group"><h3 class="zw-gh"><span aria-hidden="true">👤</span> <span data-i18n="zwG6">My account and settings</span></h3><div class="zw-grid"><button type="button" class="zw-tile" style="--c:#38bdf8" data-sidebar="profile"><span class="zw-ico" aria-hidden="true">👤</span><span class="zw-txt"><b data-i18n="zwProfile">My profile and journey</b><small data-i18n="zwProfileD">Your level, points and progress</small></span><i class="zw-go" aria-hidden="true">‹</i></button><button type="button" class="zw-tile" style="--c:#f472b6" data-sidebar="rewards"><span class="zw-ico" aria-hidden="true">🎁</span><span class="zw-txt"><b data-i18n="sidebarRewards">Rewards</b><small data-i18n="zwRewardsD">Your achievements and prizes</small></span><i class="zw-go" aria-hidden="true">‹</i></button><button type="button" class="zw-tile" style="--c:#34d399" data-proxy="#zivo-header-mining"><span class="zw-ico" aria-hidden="true">⛏️</span><span class="zw-txt"><b data-i18n="zwMine">Daily mining</b><small data-i18n="zwMineD">Collect ZIVO once a day</small></span><i class="zw-go" aria-hidden="true">‹</i></button><button type="button" class="zw-tile" style="--c:#fb923c" data-proxy="#zivo-header-invite"><span class="zw-ico" aria-hidden="true">👋</span><span class="zw-txt"><b data-i18n="inviteChipLabel">Invite</b><small data-i18n="zwInviteD">Share the site and earn</small></span><i class="zw-go" aria-hidden="true">‹</i></button><button type="button" class="zw-tile" style="--c:#facc15" data-proxy="#zivo-notif-btn"><span class="zw-ico" aria-hidden="true">🔔</span><span class="zw-txt"><b data-i18n="zwNotif">Notifications</b><small data-i18n="zwNotifD">What is new for you</small></span><i class="zw-go" aria-hidden="true">‹</i></button><button type="button" class="zw-tile" style="--c:#a78bfa" data-proxy="#audio-toggle"><span class="zw-ico" aria-hidden="true">🔊</span><span class="zw-txt"><b data-i18n="zwSound">Sound</b><small data-i18n="zwSoundD">Turn effects on or off</small></span><i class="zw-go" aria-hidden="true">‹</i></button><button type="button" class="zw-tile" style="--c:#94a3b8" data-sidebar="settings"><span class="zw-ico" aria-hidden="true">⚙️</span><span class="zw-txt"><b data-i18n="sidebarSettings">Settings</b><small data-i18n="zwSetD">Language, privacy and sound</small></span><i class="zw-go" aria-hidden="true">‹</i></button><button type="button" class="zw-tile" style="--c:#2dd4bf" data-sidebar="share" data-share-site><span class="zw-ico" aria-hidden="true">📤</span><span class="zw-txt"><b data-i18n="shareSiteLabel">Share the site</b><small data-i18n="zwShareD">Send ZIVOZONE to your friends</small></span><i class="zw-go" aria-hidden="true">‹</i></button></div></div>
 </section>
 
 
 
-<section class="zivo-newsbar" aria-label="أخبار ZIVOZONE" data-news-core="1229">
-  <div class="zivo-newsbar-head"><span class="zivo-newsbar-live">عاجل</span><span class="zivo-newsbar-brand">ZIVOZONE</span></div>
-  <div class="zivo-newsbar-window"><div class="zivo-newsbar-track" id="zivoNewsTicker"><span class="zivo-ticker-item"><span class="zivo-ticker-tag general">ZIVOZONE</span><span class="zivo-ticker-headline">جاري تحميل الأخبار...</span></span></div></div>
+
+
+
+<section class="section zivo-contest-section" aria-label="ZIVOZONE contest" data-i18n-aria-label="contestSectionAria" id="zivo-contest">
+  <button type="button" class="fullpage-back-btn" data-action="close-fullpage" data-i18n="backToHome">⟵ Back to home</button>
+  <div class="contest-gate-wrap">
+    <button type="button" class="zivo-banner zb-gold" id="zivo-contest-gate-btn" data-action="scroll-contest" data-i18n-aria-label="contestGateAria" aria-label="Open the ZIVOZONE contest page and join"><span class="zb-art" aria-hidden="true"></span><span class="zb-ico"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M14 6h20v10c0 6-4 11-10 11S14 22 14 16z"/><path d="M14 10H7c0 7 3 10 8 11M34 10h7c0 7-3 10-8 11"/><path d="M24 27v8M16 42h16M18 35h12v7H18z"/></svg></span><span class="zb-txt"><b data-i18n="contestGateCta">Enter &amp; Join</b><small data-i18n="bnContestSub">Compete with friends and win prizes</small></span><span class="zb-go" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></span></button>
+  </div>
+  <div class="zivo-contest-banner">
+    <div class="zivo-contest-glow" aria-hidden="true"></div>
+    <div class="zivo-contest-top">
+      <span class="zivo-contest-live"><i></i><span data-i18n="contestLiveLabel">Contest is live now</span></span>
+      <span class="zivo-contest-sponsor" data-i18n="contestSponsorLine">Sponsored by Girona Jordan Football Academy 🤝</span>
+    </div>
+    <div class="zivo-contest-main">
+      <div class="zivo-contest-copy">
+        <h3 data-i18n="contestTitle">🏆 ZIVOZONE Contest</h3>
+        <p data-i18n="contestSubtitle">Sign up, play, and rack up the most points — be the #1 on the leaderboard!</p>
+        <ol class="zivo-contest-steps">
+          <li><span>1</span><p data-i18n="contestStep1">Create a free account</p></li>
+          <li><span>2</span><p data-i18n="contestStep2">Play any challenge or game</p></li>
+          <li><span>3</span><p data-i18n="contestStep3">Top the board with the most XP</p></li>
+        </ol>
+        <button type="button" class="zivo-contest-cta" id="zivo-contest-cta" data-i18n="contestCta">🚀 Sign up &amp; play now</button>
+        <button type="button" class="zivo-contest-share" data-share-contest data-i18n="shareContestBtn">Share the contest 🔗</button>
+        <p class="zivo-contest-prize" data-i18n="contestPrizeNote">The prize will be announced later by the sponsoring academy 🎁</p>
+      </div>
+      <div class="zivo-contest-countdown" role="timer" aria-label="Time left until the contest ends" data-i18n-aria-label="contestCountdownAria">
+        <div class="zivo-contest-cd-box"><b id="zivo-cd-d">00</b><span data-i18n="contestDaysLabel">days</span></div>
+        <div class="zivo-contest-cd-box"><b id="zivo-cd-h">00</b><span data-i18n="contestHoursLabel">hrs</span></div>
+        <div class="zivo-contest-cd-box"><b id="zivo-cd-m">00</b><span data-i18n="contestMinsLabel">min</span></div>
+        <div class="zivo-contest-cd-box"><b id="zivo-cd-s">00</b><span data-i18n="contestSecsLabel">sec</span></div>
+      </div>
+    </div>
+    <div class="zivo-contest-podium-wrap">
+      <h4 data-i18n="contestTop10Label">Current leaders</h4>
+      <div id="contest-podium" class="zivo-contest-podium"></div>
+      <div id="contest-rest-list" class="zivo-contest-rest"></div>
+    </div>
+  </div>
 </section>
+
 
 <section class="zivo-signature-zone" id="zivo-rooms-hub" aria-label="Signature ZIVOZONE Experiences" data-i18n-aria-label="sigTitle">
   <div class="zivo-signature-head"><div><span class="eyebrow">ZIVOZONE SIGNATURE</span><h2 data-i18n="sigTitle">Signature ZIVOZONE Experiences</h2><p data-i18n="sigDesc">One section, every signature ZIVOZONE room — each with its own character.</p></div><span class="zivo-signature-live">● <span data-i18n="sigLive">Live entry</span></span></div>
   <div class="zivo-signature-grid">
-    <article class="zivo-signature-card flagship pitch-arena" data-pitch-arena tabindex="0" role="button" aria-label="Enter The Living Pitch" data-i18n-aria-label="sigPitchArenaAria">
-      <div class="zivo-signature-media" style="background:radial-gradient(circle,#0e3b22,#06130c);display:grid;place-items:center;font-size:84px">⚽</div>
-      <div class="zivo-signature-copy"><span data-i18n="sigPitchArenaKicker">00 // FLAGSHIP GAME</span><h3>⚽ <span data-i18n="sigPitchArenaTitle">The Living Pitch</span></h3><p data-i18n="sigPitchArenaDesc">A physics arcade game: pull back, aim, and bank the ball off the course into the goal. Two chapters are live now, 18 levels in all.</p><b><span data-i18n="sigPitchArenaCta">Enter The Living Pitch</span> ↗</b></div>
+    <article class="zivo-signature-card mindbattle zbanner" data-mind-battle tabindex="0" role="button" aria-label="Enter Mind Battle" data-i18n-aria-label="mbCardAria">
+      <div class="zivo-signature-media"><img class="zbanner-img" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="assets/banners/mind-battle.webp" alt="" width="800" height="297" loading="lazy" decoding="async"></div><div class="zivo-signature-copy"><span data-i18n="mbRoomBadge">MIND BATTLE</span><h3>🧠 <span data-i18n="mbTitle">Mind Battle</span></h3><p data-i18n="mbCardDesc">Type a correct but rare answer to score big. 7 questions, 10 seconds each.</p><b><span data-i18n="mbCardCta">Enter the battle</span> ↗</b></div>
     </article>
-    <article class="zivo-signature-card dark" data-horror-room tabindex="0" role="button" aria-label="Enter the Dark Room" data-i18n-aria-label="sigDarkAria">
-      <div class="zivo-signature-media"><img src="assets/challenge-posters/horror.svg" alt="" loading="eager"><span class="zivo-signature-overlay"></span><span class="zivo-signature-status">FULL SCREEN</span></div>
-      <div class="zivo-signature-copy"><span>01 // PSYCHOLOGICAL EXPERIENCE</span><h3>🌑 <span data-i18n="sigDarkTitle">Dark Room</span></h3><p data-i18n="sigDarkDesc">A full-screen cinematic experience. Tap anywhere to enter instantly.</p><b><span data-i18n="sigDarkCta">Enter the room</span> ↗</b><a href="/rooms/dark-room" class="zivo-seo-link" onclick="event.stopPropagation()" data-i18n="sigDetails">Room details</a></div>
+    <article class="zivo-signature-card dark zbanner" data-horror-room tabindex="0" role="button" aria-label="Enter the Dark Room" data-i18n-aria-label="sigDarkAria">
+      <div class="zivo-signature-media"><img class="zbanner-img" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="assets/banners/dark-room.webp" alt="" width="604" height="224" loading="lazy" decoding="async"></div><div class="zivo-signature-copy"><span>01 // PSYCHOLOGICAL EXPERIENCE</span><h3>🌑 <span data-i18n="sigDarkTitle">Dark Room</span></h3><p data-i18n="sigDarkDesc">A full-screen cinematic experience. Tap anywhere to enter instantly.</p><b><span data-i18n="sigDarkCta">Enter the room</span> ↗</b><a href="/rooms/dark-room" class="zivo-seo-link" onclick="event.stopPropagation()" data-i18n="sigDetails">Room details</a></div>
     </article>
-    <article class="zivo-signature-card puzzle-room" data-puzzle-room tabindex="0" role="button" aria-label="Enter the Puzzle Room" data-i18n-aria-label="sigPuzzleAria">
-      <div class="zivo-signature-media"><div style="height:100%;display:grid;place-items:center;background:radial-gradient(circle,#19334a,#070b12);font-size:80px">🧩</div><span class="zivo-signature-overlay"></span><span class="zivo-signature-status" data-i18n="sigPuzzleStatus">10 stages</span></div>
-      <div class="zivo-signature-copy"><span>02 // PUZZLE EXPERIENCE</span><h3>🧩 <span data-i18n="sigPuzzleTitle">Puzzle Room</span></h3><p data-i18n="sigPuzzleDesc">A sequential room combining memory, logic, the maze, the cipher, the clues and the final vault.</p><b><span data-i18n="sigPuzzleCta">Enter the Puzzle Room</span> ↗</b><a href="/rooms/puzzle-room" class="zivo-seo-link" onclick="event.stopPropagation()" data-i18n="sigDetails">Room details</a></div>
+    <article class="zivo-signature-card puzzle-room zbanner" data-puzzle-room tabindex="0" role="button" aria-label="Enter the Puzzle Room" data-i18n-aria-label="sigPuzzleAria">
+      <div class="zivo-signature-media"><img class="zbanner-img" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="assets/banners/puzzle-room.webp" alt="" width="603" height="224" loading="lazy" decoding="async"></div><div class="zivo-signature-copy"><span>02 // PUZZLE EXPERIENCE</span><h3>🧩 <span data-i18n="sigPuzzleTitle">Puzzle Room</span></h3><p data-i18n="sigPuzzleDesc">A sequential room combining memory, logic, the maze, the cipher, the clues and the final vault.</p><b><span data-i18n="sigPuzzleCta">Enter the Puzzle Room</span> ↗</b><a href="/rooms/puzzle-room" class="zivo-seo-link" onclick="event.stopPropagation()" data-i18n="sigDetails">Room details</a></div>
     </article>
-    <article class="zivo-signature-card room-card-story" data-zivo-story-room tabindex="0" role="button" aria-label="Enter the Story Room" data-i18n-aria-label="sigStoryAria"><div class="zivo-signature-media" style="background:radial-gradient(circle,#4b1f5d,#07040d);display:grid;place-items:center;font-size:78px">📖</div><div class="zivo-signature-copy"><span>03 // CINEMATIC STORIES</span><h3>📖 <span data-i18n="sigStoryTitle">Story Room</span></h3><p data-i18n="sigStoryDesc">A variety of original stories: horror, mystery, crime, sci-fi and puzzles. Pick a tale and step into its world.</p><b><span data-i18n="sigStoryCta">Enter the Story Room</span> ↗</b><a href="/stories" class="zivo-seo-link" onclick="event.stopPropagation()" data-i18n="sigDetails">Room details</a></div></article>
-    <article class="zivo-signature-card room-card-health" data-zivo-health-room tabindex="0" role="button" aria-label="Enter the Health Room" data-i18n-aria-label="sigHealthAria"><div class="zivo-signature-media" style="background:radial-gradient(circle,#0d5948,#06100e);display:grid;place-items:center;font-size:78px">❤</div><div class="zivo-signature-copy"><span>04 // HEALTH EXPERIENCE</span><h3>❤ <span data-i18n="sigHealthTitle">Your Whole Health</span></h3><p data-i18n="sigHealthDesc">Independent doors for health, fitness, food, sleep, weight, mental wellbeing and more.</p><b><span data-i18n="sigHealthCta">Enter the Health Room</span> ↗</b><a href="/rooms/health-world" class="zivo-seo-link" onclick="event.stopPropagation()" data-i18n="sigDetails">Room details</a></div></article>
-    <article class="zivo-signature-card beauty" data-beauty-room tabindex="0" role="button" aria-label="Enter the Beauty Room" data-i18n-aria-label="sigBeautyAria">
-      <div class="zivo-signature-media beauty-cinematic-poster"><div class="beauty-poster-symbol">✦</div><span class="zivo-signature-overlay"></span><span class="zivo-signature-status">BEAUTY & CARE</span></div>
-      <div class="zivo-signature-copy"><span>05 // BEAUTY EXPERIENCE</span><h3>✦ <span data-i18n="sigBeautyTitle">Beauty Room</span></h3><p data-i18n="sigBeautyDesc">Refined care for skin, body and hair, simple recipes, daily habits and accessory looks.</p><b><span data-i18n="sigBeautyCta">Enter the Beauty Room</span> ↗</b><a href="/rooms/beauty-room" class="zivo-seo-link" onclick="event.stopPropagation()" data-i18n="sigDetails">Room details</a></div>
+    <article class="zivo-signature-card lineups-room zbanner" data-lineups-room tabindex="0" role="button" aria-label="Enter the Formations Room" data-i18n-aria-label="sigLineAria">
+      <div class="zivo-signature-media"><img class="zbanner-img" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="assets/banners/lineups-room.webp" alt="" width="604" height="224" loading="lazy" decoding="async"></div><div class="zivo-signature-copy"><h3>📋 <span data-i18n="sigLineTitle">Formations Room</span></h3><p data-i18n="sigLineDesc">Every football formation: shape, movement, strengths and weaknesses, plus a comparison tool and a tool that picks the best fit.</p><b data-i18n="sigLineCta">Enter the room</b></div>
     </article>
-    <article class="zivo-signature-card forensic" data-challenge="forensic" tabindex="0" role="button" aria-label="Enter the Forensic Lab" data-i18n-aria-label="sigForensicAria">
-      <div class="zivo-signature-media forensic-cinematic-poster"><img src="assets/forensic-cinema/entry.svg" alt="" loading="eager"><span class="zivo-signature-overlay"></span><span class="zivo-signature-status" data-i18n="sigForensicStatus">Case scene</span></div>
-      <div class="zivo-signature-copy"><span data-i18n="sigForensicKicker">06 // INVESTIGATION EXPERIENCE</span><h3>🕵️ <span data-i18n="sigForensicTitle">Forensic Lab</span></h3><p data-i18n="sigForensicDesc">Step into the case scene, examine the evidence, connect the timeline and facts, and build your own conclusion.</p><b><span data-i18n="sigForensicCta">Start the investigation</span> ↗</b><a href="/rooms/forensic-lab" class="zivo-seo-link" onclick="event.stopPropagation()" data-i18n="sigDetails">Room details</a></div>
+    <article class="zivo-signature-card match-room zbanner" data-match-room tabindex="0" role="button" aria-label="Enter the Matchstick Challenge" data-i18n-aria-label="sigMatchAria">
+      <div class="zivo-signature-media"><img class="zbanner-img" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="assets/banners/match-room.webp" alt="" width="604" height="224" loading="lazy" decoding="async"></div><div class="zivo-signature-copy"><h3>🔥 <span data-i18n="sigMatchTitle">Matchstick Challenge</span></h3><p data-i18n="sigMatchDesc">Move one stick to fix the equation. Puzzles with stars and a new puzzle every day.</p><b><span data-i18n="sigMatchCta">Start playing</span> ↗</b></div>
     </article>
-    <article class="zivo-signature-card football" data-football-room tabindex="0" role="button" aria-label="Enter the Decision Pitch" data-i18n-aria-label="sigFootballAria">
-      <div class="zivo-signature-media" style="background:radial-gradient(circle,#0e3b22,#06130c);display:grid;place-items:center;font-size:78px">⚽</div>
-      <div class="zivo-signature-copy"><span data-i18n="sigFootballKicker">07 // Tactics Experience</span><h3>⚽ <span data-i18n="sigFootballTitle">The Decision Pitch</span></h3><p data-i18n="sigFootballDesc">Read the pitch like a real coach: an open man, a defender closing the lane, a switch of flanks — 50 levels of rising difficulty.</p><b><span data-i18n="sigFootballCta">Enter the Decision Pitch</span> ↗</b><a href="/rooms/football-pitch" class="zivo-seo-link" onclick="event.stopPropagation()" data-i18n="sigDetails">Room details</a></div>
+    <article class="zivo-signature-card room-card-story zbanner" data-zivo-story-room tabindex="0" role="button" aria-label="Enter the Story Room" data-i18n-aria-label="sigStoryAria"><div class="zivo-signature-media"><img class="zbanner-img" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="assets/banners/story-room.webp" alt="" width="604" height="218" loading="lazy" decoding="async"></div><div class="zivo-signature-copy"><span>03 // CINEMATIC STORIES</span><h3>📖 <span data-i18n="sigStoryTitle">Story Room</span></h3><p data-i18n="sigStoryDesc">A variety of original stories: horror, mystery, crime, sci-fi and puzzles. Pick a tale and step into its world.</p><b><span data-i18n="sigStoryCta">Enter the Story Room</span> ↗</b><a href="/stories" class="zivo-seo-link" onclick="event.stopPropagation()" data-i18n="sigDetails">Room details</a></div></article>
+    <article class="zivo-signature-card thinking zbanner" data-thinking-room tabindex="0" role="button" aria-label="Enter the Thinking Room" data-i18n-aria-label="sigThinkAria">
+      <div class="zivo-signature-media"><img class="zbanner-img" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="assets/banners/thinking-room.webp" alt="" width="603" height="218" loading="lazy" decoding="async"></div>
+      <div class="zivo-signature-copy"><h3 data-i18n="sigThinkTitle">Thinking Room</h3><p data-i18n="sigThinkDesc">500+ riddles with hidden answers and logic challenges.</p></div>
     </article>
-    <article class="zivo-signature-card time" data-zivo-room="time" tabindex="0" role="button" aria-label="Enter the Beyond Time room" data-i18n-aria-label="sigTimeAria">
-      <div class="zivo-signature-media" style="background:radial-gradient(circle,#1b2f5c,#070b18);display:grid;place-items:center;font-size:78px">🕰</div>
-      <div class="zivo-signature-copy"><span data-i18n="sigTimeKicker">08 // TIME EXPERIENCE</span><h3>🕰 <span data-i18n="sigTimeTitle">Beyond Time</span></h3><p data-i18n="sigTimeDesc">From the secrets of the past to the shifts of the present — documented evidence and &quot;Fact or Illusion?&quot; questions reveal the gap between what we actually know and what we assume.</p><b><span data-i18n="sigTimeCta">Enter the room</span> ↗</b></div>
+    <article class="zivo-signature-card beauty zbanner" data-beauty-room tabindex="0" role="button" aria-label="Enter the Beauty Room" data-i18n-aria-label="sigBeautyAria">
+      <div class="zivo-signature-media"><img class="zbanner-img" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="assets/banners/beauty-room.webp" alt="" width="604" height="216" loading="lazy" decoding="async"></div><div class="zivo-signature-copy"><span>05 // BEAUTY EXPERIENCE</span><h3>✦ <span data-i18n="sigBeautyTitle">Beauty Room</span></h3><p data-i18n="sigBeautyDesc">Refined care for skin, body and hair, simple recipes, daily habits and accessory looks.</p><b><span data-i18n="sigBeautyCta">Enter the Beauty Room</span> ↗</b><a href="/rooms/beauty-room" class="zivo-seo-link" onclick="event.stopPropagation()" data-i18n="sigDetails">Room details</a></div>
+    </article>
+    <article class="zivo-signature-card room-card-health zbanner" data-zivo-health-room tabindex="0" role="button" aria-label="Enter the Health Room" data-i18n-aria-label="sigHealthAria"><div class="zivo-signature-media"><img class="zbanner-img" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="assets/banners/health-room.webp" alt="" width="603" height="216" loading="lazy" decoding="async"></div><div class="zivo-signature-copy"><span>04 // HEALTH EXPERIENCE</span><h3>❤ <span data-i18n="sigHealthTitle">Your Whole Health</span></h3><p data-i18n="sigHealthDesc">Independent doors for health, fitness, food, sleep, weight, mental wellbeing and more.</p><b><span data-i18n="sigHealthCta">Enter the Health Room</span> ↗</b><a href="/rooms/health-world" class="zivo-seo-link" onclick="event.stopPropagation()" data-i18n="sigDetails">Room details</a></div></article>
+    <article class="zivo-signature-card time zbanner" data-zivo-room="time" tabindex="0" role="button" aria-label="Enter the Beyond Time room" data-i18n-aria-label="sigTimeAria">
+      <div class="zivo-signature-media"><img class="zbanner-img" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="assets/banners/beyond-time.webp" alt="" width="604" height="228" loading="lazy" decoding="async"></div><div class="zivo-signature-copy"><span data-i18n="sigTimeKicker">08 // TIME EXPERIENCE</span><h3>🕰 <span data-i18n="sigTimeTitle">Beyond Time</span></h3><p data-i18n="sigTimeDesc">From the secrets of the past to the shifts of the present — documented evidence and &quot;Fact or Illusion?&quot; questions reveal the gap between what we actually know and what we assume.</p><b><span data-i18n="sigTimeCta">Enter the room</span> ↗</b></div>
+    </article>
+    <article class="zivo-signature-card forensic zbanner" data-challenge="forensic" tabindex="0" role="button" aria-label="Enter the Forensic Lab" data-i18n-aria-label="sigForensicAria">
+      <div class="zivo-signature-media"><img class="zbanner-img" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="assets/banners/forensic-lab.webp" alt="" width="603" height="228" loading="lazy" decoding="async"></div><div class="zivo-signature-copy"><span data-i18n="sigForensicKicker">06 // INVESTIGATION EXPERIENCE</span><h3>🕵️ <span data-i18n="sigForensicTitle">Forensic Lab</span></h3><p data-i18n="sigForensicDesc">Step into the case scene, examine the evidence, connect the timeline and facts, and build your own conclusion.</p><b><span data-i18n="sigForensicCta">Start the investigation</span> ↗</b><a href="/rooms/forensic-lab" class="zivo-seo-link" onclick="event.stopPropagation()" data-i18n="sigDetails">Room details</a></div>
     </article>
   </div>
 </section>
 
 <section id="challenges" class="section alt challenge-center-section">
+  <button type="button" class="fullpage-back-btn" data-action="close-fullpage" data-i18n="backToHome">⟵ Back to home</button>
   <div class="section-heading challenge-center-heading">
-    <div><span class="eyebrow" data-i18n="challengeEyebrow">CHALLENGE CENTER</span><h2 data-i18n="challengeTitle">Challenge Center</h2><p class="muted" data-i18n="challengeText">Every challenge starts easy, then raises the pressure until the final questions.</p></div>
+    <div><span class="eyebrow" data-i18n="challengeEyebrow">CHALLENGE CENTER</span><h2 data-i18n="challengeTitle">Challenge Center</h2><p class="muted" data-i18n="challengeText">Every challenge starts easy, then raises the pressure until the final questions.</p><p class="zt-tagline" data-i18n="ztTagline">Discover a complete system of challenges that sharpen your thinking and knowledge</p></div>
     <div class="challenge-center-meta"><span id="player-level-chip" class="level-chip">Level 1</span><span class="challenge-live-chip">● LIVE CHALLENGE ENGINE</span></div>
   </div>
   <!-- V1230.118 — player-selectable difficulty chip (challenges.js): opens a picker (سهل/متوسط/صعب)
@@ -255,7 +369,7 @@
       <div class="ad-slot" data-ad-slot="left-2"><span class="ad-badge" data-i18n="ad">Ad</span><strong>ZIVO Partner</strong></div>
     </aside>
     <div class="challenge-main">
-      <div class="challenge-toolbar"><span class="muted" data-i18n="challengeToolbar">تحديات متنوعة: منطق، ذاكرة، رياضيات، علوم، كرة قدم، سرعة، واستراتيجية. • 20 ثانية لكل سؤال.</span></div>
+      <div class="challenge-toolbar"><span class="muted" data-i18n="challengeToolbar">Mixed challenges: logic, memory, math, science, football, speed and strategy. • 20 seconds per question.</span></div>
       <div id="challenge-list" class="challenge-list"></div>
     </div>
     <aside class="ad-column ad-right" aria-label="Future advertising area">
@@ -263,37 +377,29 @@
       <div class="ad-slot" data-ad-slot="right-2"><span class="ad-badge" data-i18n="ad">Ad</span><strong>ZIVO Partner</strong></div>
     </aside>
   </div>
+  <div class="zt-pillars" aria-hidden="false"><span><b>🚀</b><i data-i18n="ztPillar1">Learn smart</i></span><span><b>🏆</b><i data-i18n="ztPillar2">Reach your goals</i></span><span><b>⚡</b><i data-i18n="ztPillar3">Grow your skills</i></span></div>
   <div class="ad-slot ad-bottom" data-ad-slot="bottom"><span class="ad-badge" data-i18n="ad">Ad</span><strong data-i18n="adTitle">Your advertising space</strong><button class="btn btn-small btn-ghost" data-action="ads-control">⚙️</button></div>
 </section>
-<section id="identity" class="section"><div class="identity-panel"><div><span class="eyebrow" data-i18n="identityEyebrow">WHO AM I?</span><h2 data-i18n="identityTitle">Discover your ZIVOZONE profile</h2><p data-i18n="identityText">A fun preference test, not a psychological diagnosis.</p></div><button class="btn btn-primary btn-lg" data-action="open-identity" data-i18n="identityStart">Start test</button></div></section>
-<section id="ai" class="section alt"><div class="section-heading"><div><span class="eyebrow" data-i18n="aiEyebrow">ZIVO AI</span><h2 data-i18n="aiTitle">ZIVO Smart Assistant</h2></div></div><div class="ai-panel"><div id="ai-messages" class="ai-messages"><div class="ai-message bot" data-i18n="aiWelcome">Welcome 🤖 Ask me about your level, games, challenges or sports.</div></div><form id="ai-form" class="ai-form"><input id="ai-input" maxlength="1000" required data-i18n-placeholder="Type your question..." placeholder="اكتب سؤالك..."><button class="btn btn-primary" type="submit" data-i18n="send">Send</button></form><small class="muted" data-i18n="aiNote">ZIVO AI is local right now and can be connected to a secure AI backend.</small></div></section>
-<section id="sports" class="section"><div class="section-heading"><div><span class="eyebrow" data-i18n="sportsEyebrow">SPORTS NEWS &amp; DATA</span><h2 data-i18n="sportsTitle">Global Sports</h2><p class="muted" data-i18n="sportsIntro">Matches, events and direct links to sports news sources.</p></div><button class="btn btn-ghost" data-action="refresh-sports" data-i18n="refresh">🔄 Refresh</button></div><div class="subheading"><h3 data-i18n="newsSources">News sources</h3></div><div id="news-list" class="sports-grid"></div><div class="subheading jordan-heading"><h3 data-i18n="jordanFootballNews">🇯🇴 Jordanian Football</h3><span class="live-badge" data-i18n="officialLive">Official + live sources</span></div><div id="jordan-news-list" class="sports-grid"></div><div class="subheading mc-heading"><div><h3 data-i18n="fixtureCenter">⚽ Match Center</h3><p>النتائج والمواعيد والمباريات المباشرة والبطولات في مكان واحد.</p></div><span class="live-badge">مباشر · مركز المباريات</span></div><div id="fixture-list" class="match-center-host"></div></section>
+<section id="ai" class="section alt"><div class="section-heading"><div><span class="eyebrow" data-i18n="aiEyebrow">ZIVO AI</span><h2 data-i18n="aiTitle">ZIVO Smart Assistant</h2></div></div><div class="ai-panel"><div id="ai-messages" class="ai-messages"><div class="ai-message bot" data-i18n="aiWelcome">Welcome 🤖 Ask me about your level, games, challenges or sports.</div></div><form id="ai-form" class="ai-form"><input id="ai-input" maxlength="1000" required data-i18n-placeholder="aiPlaceholder" placeholder="Type your question..."><button class="btn btn-primary" type="submit" data-i18n="send">Send</button></form><small class="muted" data-i18n="aiNote">Ask ZIVO AI about your level, challenges or sports — up to 10 free messages a day.</small></div></section>
 
 </main>
-<nav class="mobile-nav" aria-label="Mobile navigation">
-  <a href="#home" data-mobile-nav="home">⌂<span data-i18n="home">Home</span></a>
-  <a href="#challenges" data-mobile-nav="challenges">⚡<span data-i18n="challenges">Challenges</span></a>
-  <a href="#ai" data-mobile-nav="ai">🤖<span>ZIVO AI</span></a>
-  <a href="#sports" data-mobile-nav="sports">⚽<span data-i18n="sports">Sports</span></a>
-  <a href="#player-home" data-mobile-nav="player-home" data-player-home>👤<span data-i18n="playerJourney">Player journey</span></a>
-</nav>
 </div>
-<footer class="footer"><strong>ZIVOZONE</strong><span id="footer-tagline" data-i18n="footerTagline">Built for the next generation.</span><a class="zivo-footer-link" href="/#zivo-rooms-hub" data-i18n="footerRoomsLinks">Explore all rooms &amp; challenges</a><a class="zivo-footer-link" href="/rooms/daily-challenge" data-i18n="footerDailyChallenge">Today&#039;s Challenge</a><a class="zivo-footer-link" href="/academy/" data-i18n="footerAcademy">ZIVOZONE Academy</a><a class="zivo-footer-link" href="/terms/" data-i18n="footerTerms">Terms of Use</a><a class="zivo-footer-link" href="/privacy/" data-i18n="footerPrivacy">Privacy Policy</a><button id="zivo-consent-footer" class="zivo-footer-link" type="button" data-i18n="footerConsent">Privacy settings</button><small class="zivo-footer-rights" data-i18n="footerRights">© 2026 ZIVOZONE. All rights reserved. Copying or republishing this site&#039;s content or code without written permission is prohibited.</small></footer>
+<footer class="footer"><strong>ZIVOZONE</strong><span id="footer-tagline" data-i18n="footerTagline">Built for the next generation.</span><a class="zivo-footer-link" href="/#zivo-rooms-hub" data-i18n="footerRoomsLinks">Explore all rooms &amp; challenges</a><a class="zivo-footer-link" href="/rooms/daily-challenge" data-i18n="footerDailyChallenge">Today&#039;s Challenge</a><a class="zivo-footer-link" href="/academy/" data-i18n="footerAcademy">ZIVOZONE Academy</a><a class="zivo-footer-link" href="/lineups/" data-i18n="footerLineups">Formations guide</a><a class="zivo-footer-link" href="/about/" data-i18n="footerAbout">About us</a><a class="zivo-footer-link" href="/contact/" data-i18n="footerContact">Contact us</a><a class="zivo-footer-link" href="/terms/" data-i18n="footerTerms">Terms of Use</a><a class="zivo-footer-link" href="/privacy/" data-i18n="footerPrivacy">Privacy Policy</a><button type="button" class="zivo-footer-link" data-share-site data-i18n="shareSiteLabel">Share the site</button><button id="zivo-consent-footer" class="zivo-footer-link" type="button" data-i18n="footerConsent">Privacy settings</button><small class="zivo-footer-rights" data-i18n="footerRights">© 2026 ZIVOZONE. All rights reserved. Copying or republishing this site&#039;s content or code without written permission is prohibited.</small></footer>
 <div id="modal-root" class="modal-root" aria-hidden="true"></div><div id="toast-container" class="toast-container" aria-live="polite"></div>
 <script>
 window.ZIVOZONE_FIREBASE_CONFIG={apiKey:'AIzaSyCHTz-ENxa930vgzKcHaH7Ybcax2R_024s',authDomain:'zivozone-fc6ed.firebaseapp.com',projectId:'zivozone-fc6ed',storageBucket:'zivozone-fc6ed.firebasestorage.app',messagingSenderId:'169366383094',appId:'1:169366383094:web:5875e8d24b1c543e4a7fd7',measurementId:'G-ZXW8LP39JY'};
 /* Optional secure backends. Leave blank until a server endpoint is deployed. */
-window.ZIVOZONE_API={aiEndpoint:'',sportsNewsEndpoint:'',aiCallable:'zivoAI',sportsCallable:'getSportsBroadcast'};
 window.ZIVOZONE_GAME_RULES={questionSeconds:30,version:'V62-clean-engine'};
 // IMPORTANT: raw reCAPTCHA Enterprise SITE KEY only (no <script> tag).
 window.ZIVOZONE_SECURITY={appCheckSiteKey:'6LcDYbctAAAAAHJP_2BRgSXi3cnq1iKxCNTH1zBW'};
+/* Tips payments: fill both to switch on paid tips. paypalClientId = your PayPal app CLIENT ID (public). api = your payment worker address (https). Leave empty = paid cards show 'soon', nothing can be charged. */
+window.ZIVOZONE_TIPS=window.ZIVOZONE_TIPS||{paypalClientId:'',api:''};
 window.ZIVOZONE_AI_CONFIG={model:'gemini-3.5-flash-lite',dailyLimit:10};
 </script>
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-check-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
-<script type="module" src="zivo-ai.js?v=1230.138"></script>
 
 
 
@@ -316,7 +422,9 @@ window.ZIVOZONE_AI_CONFIG={model:'gemini-3.5-flash-lite',dailyLimit:10};
   setTimeout(release,1800);
 })();
 </script>
-<script src="dist/app.bundle.js?v=1230.138"></script>
+<script>/* V1230.206 - room banners below the first screen load only when scrolled near (saves ~300KB for visitors who do not scroll) */(function(){var im=[].slice.call(document.querySelectorAll('img[data-src]'));function ld(i){var s=i.getAttribute('data-src');if(s){i.src=s;i.removeAttribute('data-src')}}if(!('IntersectionObserver'in window)){im.forEach(ld);return}var o=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){ld(e.target);o.unobserve(e.target)}})},{rootMargin:'250px 0px'});im.forEach(function(i){o.observe(i)})})();</script>
+<script data-bundle-loader>(function(){var V='?v=1230.280',K='zivozone_language_v1',L=['ar','en'],l;try{l=localStorage.getItem(K)}catch(e){}if(L.indexOf(l)<0){l='en';try{var p=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||''];for(var i=0;i<p.length;i++){var b=String(p[i]||'').toLowerCase().split('-')[0];if(L.indexOf(b)>-1){l=b;break}}}catch(e){}}var F=0;try{F=sessionStorage.getItem('zivo_full')==='1'}catch(e){}window.__zivoFullBundle=function(){try{if(!F){sessionStorage.setItem('zivo_full','1');location.reload()}}catch(e){}};document.write('<script src="/dist/app.'+(F?'bundle':l)+'.js'+V+'" onerror="__zivoFullBundle()"><\/script>')})();</script>
+
 
 
 

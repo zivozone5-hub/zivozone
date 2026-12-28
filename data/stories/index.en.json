@@ -1,1 +1,162 @@
-[{"id":"tale-01","n":1,"title":"Echo of the Stands","genre":"horror / mystery","blurb":"Salma had worked at the old city stadium for eleven years, and she knew its sounds the way a mother knows her child's cry: the creak of the east gate when the wind rose, the click of the wooden seats as the night grew cold…","words":616},{"id":"tale-02","n":2,"title":"The Cup That Was Never Stolen","genre":"detective / wit","blurb":"Inspector Nader arrived at the Dawn Sports Club museum at nine in the morning to find three people in front of the entrance, staring at the ground as if awaiting a death sentence.","words":620},{"id":"tale-03","n":3,"title":"A Message From the Next Hour","genre":"science fiction / mystery","blurb":"At Weather Station Nine, atop a mountain people climbed only out of necessity, Lina had lived alone for three months with a wind gauge, a radio set, and a grey cat that hated noise.","words":630},{"id":"tale-04","n":4,"title":"The House That Keeps Voices","genre":"quiet horror / family","blurb":"Nabil's family moved into the old stone house on the outskirts of Salt at the end of summer.","words":549},{"id":"tale-05","n":5,"title":"The Last Bus to Amman","genre":"suspense / drama","blurb":"The bus left Aqaba after sunset carrying five passengers and a driver. Halfway down the desert road, at the kilometer marker with no sign and no house nearby, the engine gave a long sigh and died…","words":549},{"id":"tale-06","n":6,"title":"The Three Doors in Rain Village","genre":"puzzle / wit","blurb":"In the village of \"Rain,\" no rain had fallen for three years. The wells had dried up one after another, except for one ancient well underground, said to have been hidden by the ancestors behind one of three doors…","words":530},{"id":"tale-07","n":7,"title":"The Eightieth Minute","genre":"suspense / sports","blurb":"Referee Karim found the envelope inside his locker two and a half hours before the final. There was no name on it. It was plain and white, but heavier than it should have been.","words":939},{"id":"tale-08","n":8,"title":"Room Number Seven","genre":"psychological thriller / puzzle","blurb":"The invitation reached each of them the same way: a small black card with the number seven in silver, and beneath it a single line: \"The old neighborhood team. Thursday evening.","words":847},{"id":"tale-09","n":9,"title":"The Shepherd and the Ghoul's Question","genre":"folk tale / adventure","blurb":"It is told that a young shepherd named Salem was herding his sheep near an abandoned well on the edge of the desert when he noticed the flock suddenly stop grazing and raise their heads toward the north.","words":732},{"id":"tale-10","n":10,"title":"Three Voice Messages","genre":"investigation / suspense","blurb":"Yusuf, eleven years old, vanished from his grandmother's house at three in the afternoon and never came back.","words":755},{"id":"tale-11","n":11,"title":"The Water Chamber","genre":"adventure / suspense","blurb":"Dr. Noor had been excavating for three weeks when she noticed that the rock wall in front of her gave off a hollow echo whenever she knocked on it.","words":683},{"id":"tale-12","n":12,"title":"The Twelfth Player","genre":"psychological horror / mystery","blurb":"It was the summer before we started middle school, and the whole neighborhood was our pitch.","words":778}]
+[
+ {
+  "id": "tale-01",
+  "n": 1,
+  "title": "Echo of the Stands",
+  "genre": "horror / mystery",
+  "blurb": "Salma had worked at the old city stadium for eleven years, and she knew its sounds the way a mother knows her child's cry: the creak of the east gate when the wind rose, the click of the wooden seats as the night grew cold…",
+  "words": 616
+ },
+ {
+  "id": "tale-02",
+  "n": 2,
+  "title": "The Cup That Was Never Stolen",
+  "genre": "detective / wit",
+  "blurb": "Inspector Nader arrived at the Dawn Sports Club museum at nine in the morning to find three people in front of the entrance, staring at the ground as if awaiting a death sentence.",
+  "words": 620
+ },
+ {
+  "id": "tale-03",
+  "n": 3,
+  "title": "A Message From the Next Hour",
+  "genre": "science fiction / mystery",
+  "blurb": "At Weather Station Nine, atop a mountain people climbed only out of necessity, Lina had lived alone for three months with a wind gauge, a radio set, and a grey cat that hated noise.",
+  "words": 630
+ },
+ {
+  "id": "tale-04",
+  "n": 4,
+  "title": "The House That Keeps Voices",
+  "genre": "quiet horror / family",
+  "blurb": "Nabil's family moved into the old stone house on the outskirts of Salt at the end of summer.",
+  "words": 549
+ },
+ {
+  "id": "tale-05",
+  "n": 5,
+  "title": "The Last Bus to Amman",
+  "genre": "suspense / drama",
+  "blurb": "The bus left Aqaba after sunset carrying five passengers and a driver. Halfway down the desert road, at the kilometer marker with no sign and no house nearby, the engine gave a long sigh and died…",
+  "words": 549
+ },
+ {
+  "id": "tale-06",
+  "n": 6,
+  "title": "The Three Doors in Rain Village",
+  "genre": "puzzle / wit",
+  "blurb": "In the village of \"Rain,\" no rain had fallen for three years. The wells had dried up one after another, except for one ancient well underground, said to have been hidden by the ancestors behind one of three doors…",
+  "words": 530
+ },
+ {
+  "id": "tale-07",
+  "n": 7,
+  "title": "The Eightieth Minute",
+  "genre": "suspense / sports",
+  "blurb": "Referee Karim found the envelope inside his locker two and a half hours before the final. There was no name on it. It was plain and white, but heavier than it should have been.",
+  "words": 939
+ },
+ {
+  "id": "tale-08",
+  "n": 8,
+  "title": "Room Number Seven",
+  "genre": "psychological thriller / puzzle",
+  "blurb": "The invitation reached each of them the same way: a small black card with the number seven in silver, and beneath it a single line: \"The old neighborhood team. Thursday evening.",
+  "words": 847
+ },
+ {
+  "id": "tale-09",
+  "n": 9,
+  "title": "The Shepherd and the Ghoul's Question",
+  "genre": "folk tale / adventure",
+  "blurb": "It is told that a young shepherd named Salem was herding his sheep near an abandoned well on the edge of the desert when he noticed the flock suddenly stop grazing and raise their heads toward the north.",
+  "words": 732
+ },
+ {
+  "id": "tale-10",
+  "n": 10,
+  "title": "Three Voice Messages",
+  "genre": "investigation / suspense",
+  "blurb": "Yusuf, eleven years old, vanished from his grandmother's house at three in the afternoon and never came back.",
+  "words": 755
+ },
+ {
+  "id": "tale-11",
+  "n": 11,
+  "title": "The Water Chamber",
+  "genre": "adventure / suspense",
+  "blurb": "Dr. Noor had been excavating for three weeks when she noticed that the rock wall in front of her gave off a hollow echo whenever she knocked on it.",
+  "words": 683
+ },
+ {
+  "id": "tale-12",
+  "n": 12,
+  "title": "The Twelfth Player",
+  "genre": "psychological horror / mystery",
+  "blurb": "It was the summer before we started middle school, and the whole neighborhood was our pitch.",
+  "words": 778
+ },
+ {
+  "id": "tale-13",
+  "n": 13,
+  "title": "The Worn-Out Boots",
+  "genre": "sports drama / inspiration",
+  "blurb": "Sami kept his sports shoes in a cloth bag and wiped the mud off after every match as if wiping a friend's face. The shoes were old, handed down from a cousin, and there was a small hole at the toe where pebbles crept in whenever he ran.",
+  "words": 622
+ },
+ {
+  "id": "tale-14",
+  "n": 14,
+  "title": "The Young Referee's Whistle",
+  "genre": "moral story / family",
+  "blurb": "In the neighborhood's last match before the tournament, the referee did not show up. The boys looked at each other, then at Yaser, the youngest of them, and said: \"You do not love playing that much, so you be the referee.\"",
+  "words": 546
+ },
+ {
+  "id": "tale-15",
+  "n": 15,
+  "title": "The Night Before the Final",
+  "genre": "sports drama / mental",
+  "blurb": "Laith did not sleep that night. The final was tomorrow, and he kept imagining the crowds, the cameras and a penalty that might fall to him. Every time he closed his eyes he saw the ball fly over the bar.",
+  "words": 559
+ },
+ {
+  "id": "tale-16",
+  "n": 16,
+  "title": "The Last Room at the End of the Hall",
+  "genre": "mystery / school",
+  "blurb": "In the neighborhood's old school there is a room at the end of the upper hall, its door a faded green and locked for years. Students said that anyone who put an ear to it could hear someone turning pages. Majed never believed that, for he held that every mystery has a simple explanation.",
+  "words": 586
+ },
+ {
+  "id": "tale-17",
+  "n": 17,
+  "title": "The Train That Never Arrived",
+  "genre": "psychological mystery / journey",
+  "blurb": "Yusuf arrived at the small village station half an hour before midnight, a ticket to the city in his hand. The platform was empty except for a trembling lamp and an old man on a wooden bench, an old coat wrapped around his shoulders. Yusuf sat beside him and asked: \"Is the train late?\"",
+  "words": 565
+ },
+ {
+  "id": "tale-18",
+  "n": 18,
+  "title": "The Goalkeeper on the Rainy Night",
+  "genre": "sports / mystery",
+  "blurb": "The old neighborhood pitch closed at dusk, but Ziad, the first team's goalkeeper, came back every night before the tournament to train alone. That night the rain fell heavily, and the floodlights painted yellow patches on the soaked grass. Ziad tightened his gloves and told himself: \"Just a quarter of an hour.\"",
+  "words": 555
+ },
+ {
+  "id": "tale-19",
+  "n": 19,
+  "title": "A Message in a Sea Bottle",
+  "genre": "adventure / hope",
+  "blurb": "Layla loved walking the shore in the early morning when the waves were calm and the sand cool. That day she spotted something glinting among the rocks: an old bottle sealed with a cork, a rolled paper inside. She sat on a rock and opened it carefully.",
+  "words": 566
+ },
+ {
+  "id": "tale-20",
+  "n": 20,
+  "title": "The Whispering Library",
+  "genre": "gentle mystery / reading",
+  "blurb": "In a corner of the old city stands a small library called \"The Light Bookshop\", and tales say its books whisper to anyone who enters alone. Salman did not believe it, for he was twelve and disliked reading, but his mother asked him to borrow a book for a school project.",
+  "words": 560
+ }
+]
