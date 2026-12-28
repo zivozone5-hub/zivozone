@@ -26,7 +26,7 @@ for path in re.findall(r"<loc>https://zivozone\.com(/[^<]*)</loc>", (ROOT / "sit
 for page in ("index.html", "en/index.html"):
     html = re.sub(r"<!--.*?-->", "", (ROOT / page).read_text("utf8"), flags=re.S)
     for path in re.findall(r'(?:src|href)="/?((?:assets|dist)/[\w./-]+)', html):
-        if Path(path).suffix:
+        if re.search(r"\.\w+$", path):  # skips the runtime-built 'dist/app.' prefix
             need(path, page)
 
 versions = set()
