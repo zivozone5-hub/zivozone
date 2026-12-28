@@ -42,7 +42,7 @@ if len(versions) != 1:
 for path in ("dist/i18n/ar.js", "dist/i18n/en.js", "assets/og-image.jpg", "sw.js", "404.html", "ads.txt"):
     need(path, "required")
 ignored = json.loads((ROOT / "firebase.json").read_text("utf8"))["hosting"]["ignore"]
-for private in (".git/**", ".github/**", "core/**", "docs/**", "functions/**", "scripts/**", "firestore.rules"):
+for private in (".git/**", "**/gha-creds-*.json", ".github/**", "core/**", "docs/**", "functions/**", "scripts/**", "firestore.rules"):
     if private not in ignored:
         errors.append(f"firebase.json would publish {private}")
 

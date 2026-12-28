@@ -3,6 +3,7 @@
     "public": ".",
     "ignore": [
       ".git/**",
+      "**/gha-creds-*.json",
       "firebase.json",
       ".firebaserc",
       "firestore.rules",
