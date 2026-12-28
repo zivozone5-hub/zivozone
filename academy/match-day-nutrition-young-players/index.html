@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<!-- V1230.91 — firebase.json rewrites /challenges/**, /stories and /health(/**) straight to THIS
+     file (SPA fallback, no per-route prerendered copy), so the browser's address bar still shows the
+     deeper path (e.g. /challenges/football) while this exact HTML is served. Every local asset below
+     is a RELATIVE path (dist/app.bundle.js, not /dist/app.bundle.js), so without a <base>, the browser
+     resolves them against that deeper path instead of the site root — e.g. /challenges/dist/
+     app.bundle.js, which 404s, which breaks the whole app before it can even boot. The per-language
+     homepages and prerendered story/room pages already learned this the hard way and each carry their
+     own <base href="/">; this file is the one actual destination of those SPA-fallback rewrites and
+     was the one page still missing it, silently breaking every "share your score"-style deep link
+     (V1230.16) and the new "challenge a friend" duel links (V1230.91) for anyone who didn't already
+     have the site loaded. Harmless at the real root "/" itself — same resolution either way there. -->
+<base href="/">
+<!-- V1230.115 — Google AdSense site-verification tag. Pasted exactly as Google's own "Connect your
+     site" dashboard instructs (unconditional, every page), per the explicit choice to prioritize fast
+     AdSense verification over this site's usual GDPR-style consent gate for ad loading — see ads.js's
+     matching V1230.115 note, which removes that same gate from its own dynamic loader so every other
+     page on the site (stories, academy, rooms — everything that loads dist/app.bundle.js, i.e.
+     everywhere) behaves the same way as this literal tag, without needing this exact tag duplicated by
+     hand across 100+ individually-authored HTML files. -->
+<meta name="google-adsense-account" content="ca-pub-3509511160414409">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3509511160414409" crossorigin="anonymous"></script>
+<meta charset="utf-8"><!--zv-harden--><meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; form-action 'self'"><meta name="referrer" content="strict-origin-when-cross-origin"><script>try{if(top!==self&&top.location.hostname!==location.hostname)throw 0}catch(e){document.documentElement.style.display='none'}</script><!--/zv-harden-->
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="إرشادات عامة وبسيطة لتغذية اللاعب الناشئ قبل المباراة وأثناءها وبعدها، مع الماء والنوم وأخطاء شائعة يجب تجنبها.">
+<meta name="theme-color" content="#05060b">
+<title>تغذية اللاعب الناشئ في يوم المباراة: ماذا يأكل ومتى؟ | ZIVOZONE</title>
+<link rel="canonical" href="https://zivozone.com/academy/match-day-nutrition-young-players/">
+<link rel="alternate" hreflang="ar" href="https://zivozone.com/academy/match-day-nutrition-young-players/">
+<link rel="alternate" hreflang="en" href="https://zivozone.com/academy/match-day-nutrition-young-players/en/">
+<link rel="alternate" hreflang="x-default" href="https://zivozone.com/academy/match-day-nutrition-young-players/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://zivozone.com/academy/match-day-nutrition-young-players/">
+<meta property="og:title" content="تغذية اللاعب الناشئ في يوم المباراة: ماذا يأكل ومتى؟">
+<meta property="og:description" content="إرشادات عامة وبسيطة لتغذية اللاعب الناشئ قبل المباراة وأثناءها وبعدها، مع الماء والنوم وأخطاء شائعة يجب تجنبها.">
+<meta property="og:site_name" content="ZIVOZONE">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:image" content="https://zivozone.com/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="ZIVOZONE">
+<meta property="og:locale" content="ar_AR">
+<meta name="twitter:image" content="https://zivozone.com/assets/og-image.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"ZIVOZONE","url":"https://zivozone.com/","inLanguage":["ar","en","zh","hi","es","fr","fa"],"description":"ZIVOZONE — games, challenges, sport and rooms in one place."}</script>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="assets/icons/zivo-192.png" type="image/png">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="assets/icons/zivo-192.png">
+<!-- V1230.64 — manifest.webmanifest already says display:"standalone" (full screen once installed),
+     but that property is an Android/Chrome thing; iOS Safari ignores the Web App Manifest entirely
+     for "Add to Home Screen" and needs its own proprietary tags instead, which this site never had.
+     Without apple-mobile-web-app-capable, an iPhone opens every page — even one launched from the
+     home-screen icon — inside ordinary Safari chrome (address bar, tab bar), never full screen. -->
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="ZIVOZONE">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!-- V1230.86 — dropped weight 500 from all three families: grepped every .css file in core/styles/
+     for font-weight usage and none use 500 (only 400 implicit, plus 600/700/800/900). Requesting a
+     weight no CSS rule ever selects doesn't cost bytes by itself (browsers only fetch a weight's
+     actual font file when some rendered text needs it), but it trims this stylesheet request and
+     keeps the family list honest about what's really used. -->
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Noto+Sans+SC:wght@400;700;900&family=Noto+Sans+Devanagari:wght@400;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="dist/styles/index.css?v=1230.276">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script>(function(){function r(){var e=document.getElementById("app-loader");if(e){e.classList.add("zivo-loader-released");e.classList.add("hidden");}}setTimeout(r,3500);window.addEventListener("load",r);window.addEventListener("error",r,{once:true});})();</script>
+<link rel="stylesheet" href="dist/styles/core.css?v=1230.276">
+<link rel="stylesheet" href="dist/styles/player-hub.css?v=1230.276">
+<!-- V1230.83 — forensic-case.css, puzzle-room.css, beauty-room.css, horror-room.css,
+     football-room.css and rooms.css used to load eagerly here (~290KB combined) on EVERY visit,
+     even for visitors who never open a single room. Each one is now injected on demand by
+     core/modules/runtime/room-loader.js (and challenges.js's loadForensicCore() for the forensic
+     case specifically) at the exact moment its room's JS is lazy-loaded — same trigger, same click,
+     just CSS alongside it instead of upfront. See room-loader.js's header for the full design. --><style>body.zivo-seo-route>main>#zivo-seo-story{display:block;max-width:900px;margin:110px auto 60px;padding:28px}body.zivo-seo-route>main>#zivo-academy-index{display:block;max-width:900px;margin:110px auto 60px;padding:28px}.zivo-academy-list{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:14px}.zivo-academy-list a{display:block;padding:16px 18px;border:1px solid rgba(255,255,255,.1);border-radius:14px;color:inherit;text-decoration:none}.zivo-academy-list a:hover{border-color:rgba(72,166,255,.4)}.zivo-academy-list small{display:block;color:#8b93a7;margin-top:4px}</style><script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"تغذية اللاعب الناشئ في يوم المباراة: ماذا يأكل ومتى؟","name":"تغذية اللاعب الناشئ في يوم المباراة: ماذا يأكل ومتى؟","description":"إرشادات عامة وبسيطة لتغذية اللاعب الناشئ قبل المباراة وأثناءها وبعدها، مع الماء والنوم وأخطاء شائعة يجب تجنبها.","url":"https://zivozone.com/academy/match-day-nutrition-young-players/","image":"https://zivozone.com/assets/og-image.png","wordCount":365,"author":{"@type":"Organization","name":"ZIVOZONE"},"publisher":{"@type":"Organization","name":"ZIVOZONE"},"inLanguage":"ar"}</script></head>
+<body class="zivo-home">
+<noscript><div style="padding:24px;text-align:center;color:#fff;background:#05060b">ZIVOZONE يحتاج إلى تفعيل JavaScript. / ZIVOZONE requires JavaScript.</div></noscript>
+<div id="app-loader" class="loader"><div class="loader-logo">Z</div><strong>ZIVOZONE</strong><span data-i18n="loader">جاري تجهيز عالمك...</span></div>
+<!-- V1230.169 — left-sidebar nav + restructured header shell (structure-only phase: see the
+     module header comment in core/modules/runtime/app-shell.js's sidebar block for the full design.
+     Every pre-existing control below (audio-toggle, firebase-status, both language selects,
+     pwa-install-btn, zivo-profile-chip, login-btn, main-nav + its data-player-home link) keeps its
+     original id/class/data-action so no existing JS wiring breaks; .main-nav is now sidebar-duty-
+     redundant and hidden via CSS (desktop) while the sidebar covers wide screens, kept in the DOM
+     purely so #language-select-nav remains a real, functional element for app-shell.js's language
+     sync. The sidebar itself (#zivo-sidebar) is new: 9 items, each a data-sidebar action handled by
+     app-shell.js's delegated click listener, mapped to the closest real existing destination (no new
+     pages/sections were invented for this pass) — see that listener for the exact mapping. -->
+<nav id="zivo-sidebar" class="zivo-sidebar" aria-label="القائمة الرئيسية" data-i18n-aria-label="sidebarMenuAria">
+  <a class="zivo-sidebar-brand" href="/" aria-label="ZIVOZONE"><span class="brand-mark">Z</span><span class="zivo-sidebar-brand-name">ZIVOZONE</span></a>
+  <div class="zivo-sidebar-items">
+    <div class="zsb-group" data-i18n="navMine">حسابي ومكافآتي</div>
+    <button type="button" class="zivo-sidebar-item" data-sidebar="profile"><span class="zsb-icon" aria-hidden="true"><img class="zsb-img" src="/assets/icons-zivo/premium.webp" alt="" width="40" height="40" decoding="async" loading="lazy"></span><span class="zsb-label" data-i18n="sidebarProfile">الملف الشخصي</span></button>
+    <button type="button" class="zivo-sidebar-item" data-sidebar="rewards"><span class="zsb-icon" aria-hidden="true"><img class="zsb-img" src="/assets/icons-zivo/gift2.webp" alt="" width="40" height="40" decoding="async" loading="lazy"></span><span class="zsb-label" data-i18n="sidebarRewards">المكافآت</span></button>
+    <button type="button" class="zivo-sidebar-item" data-sidebar="share" data-share-site><span class="zsb-icon zsb-emoji" aria-hidden="true">📤</span><span class="zsb-label" data-i18n="shareSiteLabel">شارك الموقع</span></button>
+    <button type="button" class="zivo-sidebar-item" data-sidebar="settings"><span class="zsb-icon" aria-hidden="true"><img class="zsb-img" src="/assets/icons-zivo/settings.webp" alt="" width="40" height="40" decoding="async" loading="lazy"></span><span class="zsb-label" data-i18n="sidebarSettings">الإعدادات</span></button>
+  </div>
+</nav>
+<!-- V1230.172 — one faint, fixed, sitewide watermark of ZIVO behind every page (see
+     .zivo-watermark in index.css for why it never competes with real content). -->
+<div class="zivo-watermark" aria-hidden="true"></div>
+<div id="zivo-sidebar-backdrop" class="zivo-sidebar-backdrop" hidden></div>
+<header class="topbar">
+  <button id="zivo-sidebar-toggle" type="button" class="zivo-sidebar-toggle" aria-label="Menu" aria-expanded="false" data-i18n-aria-label="sidebarMenuAria"><span></span><span></span><span></span></button>
+  <a class="brand" href="/" aria-label="ZIVOZONE"><span class="brand-mark">Z</span><span class="brand-name">ZIVOZONE</span></a>
+  <button id="zivo-nav-toggle" type="button" aria-label="Menu" aria-expanded="false" hidden><span></span><span></span><span></span></button>
+  <div class="zivo-header-search">
+    <span class="zivo-header-search-icon" aria-hidden="true">🔍</span>
+    <input type="search" id="zivo-header-search-input" class="zivo-header-search-input" data-i18n-placeholder="headerSearchPlaceholder" placeholder="بحث في ZIVOZONE..." aria-label="بحث" data-i18n-aria-label="headerSearchPlaceholder">
+  </div>
+  <nav class="main-nav" aria-label="main navigation">
+    <label class="sr-only" for="language-select-nav">Language</label>
+    <select id="language-select-nav" class="nav-language-select" aria-label="Language">
+      <option value="ar">العربية</option>
+      <option value="en">English</option>
+    </select>
+  </nav>
+  <div class="top-actions">
+    <button id="zivo-notif-btn" class="icon-btn zivo-notif-btn" type="button" aria-label="Notifications" data-i18n-aria-label="notificationsAria">🔔<span id="zivo-notif-dot" class="zivo-notif-dot" hidden></span></button>
+    <button id="audio-toggle" class="icon-btn" type="button" aria-label="Sound">🔊</button><span id="firebase-status" class="firebase-status" title="Firebase">●</span>
+    <label class="sr-only" for="language-select">Language</label>
+    <select id="language-select" aria-label="Language">
+      <option value="ar">العربية</option>
+      <option value="en">English</option>
+    </select>
+    <button id="pwa-install-btn" class="btn btn-ghost" type="button" data-i18n="installApp" data-i18n-aria-label="installAppAria" hidden>⬇️ ثبّت التطبيق</button>
+    <!-- V1230.116 — professional top-bar identity for a logged-in player: avatar + "Hi, {name} ✨"
+         greeting, replacing the old plan of squeezing "👤 Name" into #login-btn's 100-125px-wide
+         button (see index.css's #login-btn media-query history). #login-btn itself is untouched and
+         still used as-is for guests and for the admin account; this chip is shown only in between
+         (populated/toggled by app-shell.js's profile(), reusing the same live player name it already
+         read for #login-btn). data-action="login" reuses the existing account-route click wiring.
+         V1230.169 — chip body now also carries a level/XP/coins meta row (.zprof-meta), filled by
+         app-shell.js's profile() from the same Player/economy state it already reads; purely visual,
+         no new state. -->
+    <button id="zivo-profile-chip" class="zivo-profile-chip" type="button" data-action="login" hidden>
+      <span class="zprof-avatar" id="zivo-profile-avatar">Z</span>
+      <span class="zprof-text">
+        <small class="zprof-greet" id="zivo-profile-greet">أهلاً،</small><b class="zprof-name" id="zivo-profile-name">ZIVO Player</b>
+        <span class="zprof-meta"><b class="zprof-level" id="zivo-profile-level">Lv 1</b><span class="zprof-xpbar"><i class="zprof-xpfill" id="zivo-profile-xpfill" style="width:0%"></i></span></span>
+      </span>
+    </button>
+    <button id="login-btn" class="btn btn-primary" data-i18n="login">🔐 إنشاء حساب / دخول</button>
+  </div>
+</header>
+<!-- V1230.169 — minimal settings panel for the sidebar's "⚙️ الإعدادات" item. These controls are
+     NEW elements (distinct ids) wired by app-shell.js to call the exact same changeLanguage()/audio
+     toggle logic the header's own controls already use, rather than moving those real header
+     elements out of the header — so both stay in sync and nothing in the existing header wiring is
+     touched. Reuses the .z101-overlay/.z101-modal classes already defined for economy.js's wallet
+     and earn-ZIVO panels, for a consistent look with zero new CSS needed for the modal shell itself. -->
+<div id="zivo-settings-modal" class="z101-overlay" aria-hidden="true">
+  <div class="z101-modal zivo-settings-card" role="dialog" aria-label="الإعدادات" data-i18n-aria-label="settingsModalTitle">
+    <button type="button" class="z101-modal-close" aria-label="Close">×</button>
+    <h2 data-i18n="settingsModalTitle">الإعدادات</h2>
+    <div class="zsp-row">
+      <label for="zivo-settings-lang" data-i18n="settingsLanguageLabel">اللغة</label>
+      <select id="zivo-settings-lang" aria-label="Language">
+        <option value="ar">العربية</option>
+        <option value="en">English</option>
+      </select>
+    </div>
+    <button type="button" id="zivo-settings-audio" class="btn btn-ghost zsp-toggle-btn"><span id="zivo-settings-audio-icon">🔊</span> <span data-i18n="settingsSoundLabel">الصوت</span></button>
+    <button type="button" id="zivo-settings-install" class="btn btn-ghost zsp-toggle-btn" data-i18n="installApp" hidden>⬇️ ثبّت التطبيق</button>
+  </div>
+</div>
+<main>
+<article id="zivo-seo-story" class="zivo-seo-story" itemscope itemtype="https://schema.org/Article"><header><span class="eyebrow">ZIVOZONE ACADEMY</span><h1 itemprop="headline">تغذية اللاعب الناشئ في يوم المباراة: ماذا يأكل ومتى؟</h1><p class="muted" itemprop="description">إرشادات عامة وبسيطة لتغذية اللاعب الناشئ قبل المباراة وأثناءها وبعدها، مع الماء والنوم وأخطاء شائعة يجب تجنبها.</p></header><section itemprop="articleBody"><h2>ملاحظة قبل البدء</h2>
+<p>هذا المقال إرشادات عامة للتثقيف، ولا يغني عن استشارة الطبيب أو أخصائي التغذية، خصوصاً إذا كان اللاعب يعاني حساسية غذائية أو مرضاً أو يتناول دواء.</p>
+<h2>الفكرة الأساسية</h2>
+<p>الجسم يحتاج إلى طاقة ليلعب وإلى سوائل ليعمل بكفاءة. الكربوهيدرات (النشويات) هي المصدر الرئيسي للطاقة في كرة القدم، والبروتين يساعد في إصلاح العضلات بعد الجهد، والماء ينظّم حرارة الجسم. لا توجد وجبة سحرية، لكن الأسبوع المتوازن هو الأساس، ويوم المباراة هو فقط تتويج له.</p>
+<h2>قبل المباراة بثلاث إلى أربع ساعات</h2>
+<p>وجبة متكاملة تعتمد على الكربوهيدرات وفيها قدر معتدل من البروتين وقليل من الدهون. أمثلة: أرز مع دجاج وخضار مطهوة، أو معكرونة بصلصة طماطم خفيفة، أو خبز مع بيض وفاكهة. الدهون والأطعمة الثقيلة تبطئ الهضم، فيحس اللاعب بثقل في المعدة أثناء الجري.</p>
+<h2>قبل المباراة بساعة تقريباً</h2>
+<p>وجبة خفيفة إذا شعر اللاعب بالجوع، مثل موزة أو تمر أو شريحة خبز. لا ينبغي تجربة طعام جديد في يوم المباراة، فقد لا يناسب معدة اللاعب.</p>
+<h2>الماء والسوائل</h2>
+<p>• <strong>ابدأ المباراة وأنت مرتوٍ</strong> بشرب الماء بانتظام خلال اليوم، وليس دفعة واحدة قبل اللعب مباشرة.</p>
+<p>• <strong>أثناء المباراة</strong> يُشرب الماء في فترات التوقف، ومن الأفضل تنظيم استراحات للشرب في الجو الحار.</p>
+<p>• <strong>لون البول</strong> مؤشر بسيط: اللون الفاتح غالباً دليل ترطيب جيد، والغامق قد يعني أن الجسم بحاجة لمزيد من الماء.</p>
+<p>• <strong>المشروبات الغازية والمنبهات</strong> ليست خياراً مناسباً للناشئين قبل اللعب.</p>
+<h2>بعد المباراة</h2>
+<p>خلال ساعة أو ساعتين بعد المباراة يحتاج الجسم إلى وجبة فيها كربوهيدرات وبروتين: مثل ساندويتش دجاج، أو لبن مع نشويات، أو أرز مع لحم وخضار. وهذه الوجبة تساعد على تعويض الطاقة وإصلاح العضلات.</p>
+<h2>النوم</h2>
+<p>النوم الكافي جزء مهم من التعافي، ويحتاج الناشئون إلى ساعات نوم أكثر من الكبار. وليلة قبل المباراة تحتاج إلى نوم مبكر وهادئ قدر الإمكان.</p>
+<h2>أخطاء شائعة</h2>
+<p>• <strong>اللعب على معدة فارغة</strong> بسبب إهمال وجبة قبل المباراة.</p>
+<p>• <strong>وجبة ثقيلة قبل اللعب مباشرة</strong> تسبب ثقلاً أو غثياناً.</p>
+<p>• <strong>تجربة طعام جديد</strong> في يوم مهم.</p>
+<p>• <strong>إهمال الماء</strong> حتى يشعر اللاعب بالعطش الشديد.</p>
+<p>• <strong>الاعتماد على الحلويات</strong> للطاقة، فارتفاع السكر السريع يعقبه هبوط.</p>
+<h2>نصيحة للأهل والمدرب</h2>
+<p>اجعل الطعام الصحي عادة طوال الأسبوع وليس يوم المباراة فقط، وشجّع اللاعب على حمل زجاجة ماء خاصة به. وإذا لاحظت تعباً غير معتاد أو دواراً أو ألماً، أوقف اللاعب واستشر المختص.</p></section><p><a class="btn btn-primary" href="/academy">كل مقالات الأكاديمية</a> &nbsp; <a class="btn" href="/">العودة إلى ZIVOZONE</a></p></article>
+</main>
+</div>
+<footer class="footer"><strong>ZIVOZONE</strong><span id="footer-tagline" data-i18n="footerTagline">Built for the next generation.</span><a class="zivo-footer-link" href="/#zivo-rooms-hub" data-i18n="footerRoomsLinks">استكشف كل الغرف والتحديات</a><a class="zivo-footer-link" href="/rooms/daily-challenge" data-i18n="footerDailyChallenge">تحدي اليوم</a><a class="zivo-footer-link" href="/academy/" data-i18n="footerAcademy">أكاديمية ZIVOZONE</a><a class="zivo-footer-link" href="/lineups/" data-i18n="footerLineups">دليل التشكيلات</a><a class="zivo-footer-link" href="/about/" data-i18n="footerAbout">من نحن</a><a class="zivo-footer-link" href="/contact/" data-i18n="footerContact">اتصل بنا</a><a class="zivo-footer-link" href="/terms/" data-i18n="footerTerms">الشروط والاستخدام</a><a class="zivo-footer-link" href="/privacy/" data-i18n="footerPrivacy">سياسة الخصوصية</a><button type="button" class="zivo-footer-link" data-share-site data-i18n="shareSiteLabel">شارك الموقع</button><button id="zivo-consent-footer" class="zivo-footer-link" type="button" data-i18n="footerConsent">إعدادات الخصوصية</button><small class="zivo-footer-rights" data-i18n="footerRights">© 2026 ZIVOZONE. جميع الحقوق محفوظة.</small></footer>
+<div id="modal-root" class="modal-root" aria-hidden="true"></div><div id="toast-container" class="toast-container" aria-live="polite"></div>
+<script>
+window.ZIVOZONE_FIREBASE_CONFIG={apiKey:'AIzaSyCHTz-ENxa930vgzKcHaH7Ybcax2R_024s',authDomain:'zivozone-fc6ed.firebaseapp.com',projectId:'zivozone-fc6ed',storageBucket:'zivozone-fc6ed.firebasestorage.app',messagingSenderId:'169366383094',appId:'1:169366383094:web:5875e8d24b1c543e4a7fd7',measurementId:'G-ZXW8LP39JY'};
+/* Optional secure backends. Leave blank until a server endpoint is deployed. */
+window.ZIVOZONE_GAME_RULES={questionSeconds:30,version:'V62-clean-engine'};
+// IMPORTANT: raw reCAPTCHA Enterprise SITE KEY only (no <script> tag).
+window.ZIVOZONE_SECURITY={appCheckSiteKey:'6LcDYbctAAAAAHJP_2BRgSXi3cnq1iKxCNTH1zBW'};
+/* Tips payments: fill both to switch on paid tips. paypalClientId = your PayPal app CLIENT ID (public). api = your payment worker address (https). Leave empty = paid cards show 'soon', nothing can be charged. */
+window.ZIVOZONE_TIPS=window.ZIVOZONE_TIPS||{paypalClientId:'',api:''};
+window.ZIVOZONE_AI_CONFIG={model:'gemini-3.5-flash-lite',dailyLimit:10};
+</script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-check-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+
+
+
+
+<script>
+/* ZIVOZONE V47 — runtime guard */
+(function(){
+  function release(){
+    var el=document.getElementById('app-loader');
+    if(el) el.classList.add('hidden');
+  }
+  window.addEventListener('error',function(e){
+    console.error('ZIVOZONE runtime error:',e.error||e.message);
+    release();
+  });
+  window.addEventListener('unhandledrejection',function(e){
+    console.error('ZIVOZONE promise error:',e.reason);
+    release();
+  });
+  setTimeout(release,1800);
+})();
+</script>
+<script>/* V1230.206 - room banners below the first screen load only when scrolled near (saves ~300KB for visitors who do not scroll) */(function(){var im=[].slice.call(document.querySelectorAll('img[data-src]'));function ld(i){var s=i.getAttribute('data-src');if(s){i.src=s;i.removeAttribute('data-src')}}if(!('IntersectionObserver'in window)){im.forEach(ld);return}var o=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){ld(e.target);o.unobserve(e.target)}})},{rootMargin:'250px 0px'});im.forEach(function(i){o.observe(i)})})();</script>
+<script data-bundle-loader>(function(){var V='?v=1230.276',K='zivozone_language_v1',L=['ar','en'],l;try{l=localStorage.getItem(K)}catch(e){}if(L.indexOf(l)<0){l='en';try{var p=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||''];for(var i=0;i<p.length;i++){var b=String(p[i]||'').toLowerCase().split('-')[0];if(L.indexOf(b)>-1){l=b;break}}}catch(e){}}var F=0;try{F=sessionStorage.getItem('zivo_full')==='1'}catch(e){}window.__zivoFullBundle=function(){try{if(!F){sessionStorage.setItem('zivo_full','1');location.reload()}}catch(e){}};document.write('<script src="/dist/app.'+(F?'bundle':l)+'.js'+V+'" onerror="__zivoFullBundle()"><\/script>')})();</script>
+
+
+
+
+<script>if("serviceWorker" in navigator){window.addEventListener("load",()=>navigator.serviceWorker.register("/sw.js",{scope:"/"}).catch(e=>console.warn("ZIVOZONE SW:",e)));}</script>
+
+
+
+
+
+</body>
+</html>

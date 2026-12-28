@@ -1,0 +1,63 @@
+name: ZIVOZONE — نشر الموقع
+
+# يدوي فقط: Actions ← نشر الموقع ← Run workflow.
+# preview = رابط تجريبي مؤقت لا يراه الزوار، live = zivozone.com.
+# ينشر ملفات الموقع فقط، ولا يلمس قواعد Firestore أو بيانات المستخدمين.
+on:
+  workflow_dispatch:
+    inputs:
+      target:
+        description: 'preview = تجربة ، live = الموقع الحقيقي'
+        type: choice
+        options: [preview, live]
+        default: preview
+
+permissions:
+  contents: read
+
+concurrency:
+  group: zivozone-deploy
+  cancel-in-progress: false
+
+env:
+  PROJECT: zivozone-fc6ed
+  TOOLS: firebase-tools@16.0.1
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: فحص الملفات الأساسية قبل النشر
+        run: python3 scripts/check_deploy.py
+
+      - name: تجهيز مفتاح Firebase
+        env:
+          KEY: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+        run: |
+          if [ -z "$KEY" ]; then
+            echo '::error::لم تتم إضافة FIREBASE_SERVICE_ACCOUNT في إعدادات GitHub بعد.'
+            exit 1
+          fi
+          printf '%s' "$KEY" > "$RUNNER_TEMP/key.json"
+          echo "GOOGLE_APPLICATION_CREDENTIALS=$RUNNER_TEMP/key.json" >> "$GITHUB_ENV"
+
+      - name: نشر نسخة تجريبية
+        if: inputs.target == 'preview'
+        run: npx --yes "$TOOLS" hosting:channel:deploy preview --expires 7d --no-authorized-domains --project "$PROJECT" --non-interactive
+
+      - name: نشر الموقع الحقيقي
+        if: inputs.target == 'live'
+        run: npx --yes "$TOOLS" deploy --only hosting --project "$PROJECT" --non-interactive
+
+      - name: حذف المفتاح
+        if: always()
+        run: rm -f "$RUNNER_TEMP/key.json"

@@ -1,25 +1,150 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620" fill="none">
-<defs>
- <radialGradient id="bg"><stop stop-color="#1d62ff" stop-opacity=".5"/><stop offset="1" stop-color="#07111f" stop-opacity="0"/></radialGradient>
- <linearGradient id="shirt" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#70d9ff"/><stop offset=".45" stop-color="#1f68ff"/><stop offset="1" stop-color="#10245f"/></linearGradient>
- <linearGradient id="skin" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f4c49a"/><stop offset="1" stop-color="#8b4e35"/></linearGradient>
- <filter id="glow"><feGaussianBlur stdDeviation="18" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-</defs>
-<ellipse cx="470" cy="310" rx="420" ry="300" fill="url(#bg)"/>
-<g filter="url(#glow)" opacity=".95">
- <circle cx="690" cy="455" r="68" fill="#f8fbff" stroke="#55cfff" stroke-width="7"/>
- <path d="M690 410l17 25 30 4-22 22 5 31-30-14-29 14 5-31-22-22 30-4 16-25z" fill="#0b1835"/>
-</g>
-<!-- stylised footballer silhouette -->
-<path d="M414 123c-31-8-61 8-72 37-12 31 4 65 35 75 33 11 67-7 77-40 9-31-8-63-40-72z" fill="url(#skin)"/>
-<path d="M350 145c9-42 58-62 92-35 19 15 29 36 23 57-17-16-39-24-65-20-18 3-34 9-50-2z" fill="#07101f"/>
-<path d="M344 221c36-18 91-15 128 10l-2 151c-39 24-89 24-130-1z" fill="url(#shirt)"/>
-<path d="M344 236l-83 76c-13 12-14 31-2 44 12 13 31 15 44 4l89-70z" fill="url(#skin)"/>
-<path d="M470 241l88 55c15 9 20 29 11 44-10 16-31 21-47 12l-96-57z" fill="url(#skin)"/>
-<path d="M355 372l-25 139c-4 23 12 43 35 46 23 3 44-13 47-36l17-128z" fill="url(#skin)"/>
-<path d="M458 373l22 129c4 24 26 40 49 35 23-5 37-27 32-50l-31-135z" fill="url(#skin)"/>
-<path d="M315 536l96 0c11 0 19 9 17 20-3 16-17 27-33 27H297c-16 0-25-18-14-30 8-11 19-17 32-17z" fill="#081328" stroke="#54d8ff" stroke-width="5"/>
-<path d="M488 512l80 21c12 3 20 14 17 26-3 15-18 24-33 20l-85-23z" fill="#081328" stroke="#54d8ff" stroke-width="5"/>
-<path d="M352 250c18 21 43 34 72 39" stroke="#a8edff" stroke-width="7" opacity=".55"/>
-<path d="M481 257c-11 27-14 54-10 83" stroke="#a8edff" stroke-width="7" opacity=".55"/>
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- ZIVOZONE V1230.170 — "ZIVO", the site's original hero mascot. 100% hand-authored vector art
+     (no raster/AI-generated image, no reference to any existing copyrighted character) in
+     ZIVOZONE's own palette (cyan/violet/gold/bg tokens, core/styles/index.css). Reused as
+     a background/key-art image on the splash screen and the homepage hero — see index.html. -->
+<svg viewBox="0 0 900 1100" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="ZIVO, ZIVOZONE's hero character">
+  <defs>
+    <radialGradient id="zhBgGlow" cx="58%" cy="34%" r="68%">
+      <stop offset="0%" stop-color="#201545"/>
+      <stop offset="45%" stop-color="#0a0d1f"/>
+      <stop offset="100%" stop-color="#05060b"/>
+    </radialGradient>
+    <linearGradient id="zhHairGrad" x1="20%" y1="100%" x2="90%" y2="0%">
+      <stop offset="0%" stop-color="#7c3cff"/>
+      <stop offset="100%" stop-color="#2ddcff"/>
+    </linearGradient>
+    <linearGradient id="zhCapeGrad" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#35e4ff" stop-opacity="0.95"/>
+      <stop offset="55%" stop-color="#7c3cff" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#241351" stop-opacity="0.1"/>
+    </linearGradient>
+    <linearGradient id="zhSuitGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1a1f3b"/>
+      <stop offset="100%" stop-color="#0a0c18"/>
+    </linearGradient>
+    <linearGradient id="zhSuitGradDark" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#121630"/>
+      <stop offset="100%" stop-color="#07080f"/>
+    </linearGradient>
+    <radialGradient id="zhOrbGrad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="35%" stop-color="#8af3ff"/>
+      <stop offset="100%" stop-color="#2ddcff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="zhGroundGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#7c3cff" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#7c3cff" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="zhSoftBlur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="16"/>
+    </filter>
+    <filter id="zhSmallBlur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="5"/>
+    </filter>
+  </defs>
+
+  <rect x="0" y="0" width="900" height="1100" fill="url(#zhBgGlow)" opacity="0"/>
+  <circle cx="470" cy="360" r="340" fill="url(#zhBgGlow)" opacity="0.45"/>
+
+  <ellipse cx="520" cy="1010" rx="270" ry="42" fill="url(#zhGroundGlow)" filter="url(#zhSoftBlur)"/>
+  <ellipse cx="520" cy="1010" rx="180" ry="14" fill="#2ddcff" opacity="0.4" filter="url(#zhSmallBlur)"/>
+
+  <path d="M470,330
+           C 400,345 290,390 200,480
+           C 120,560 75,660 55,780
+           C 140,710 210,650 270,610
+           C 235,700 225,790 250,880
+           C 310,770 365,690 420,650
+           C 395,540 420,420 470,330 Z"
+        fill="url(#zhCapeGrad)" opacity="0.92"/>
+  <path d="M520,320
+           C 470,370 420,460 410,560
+           C 460,500 520,460 580,440
+           C 540,400 520,360 520,320 Z"
+        fill="#9af0ff" opacity="0.22"/>
+  <path d="M250,560 C 190,620 140,700 110,790 C 160,750 210,710 255,685 Z"
+        fill="#1c1040" opacity="0.5"/>
+
+  <polygon points="450,560 485,558 460,650 410,700 340,760 300,750 365,670 405,590"
+           fill="url(#zhSuitGradDark)" stroke="#05060b" stroke-width="3"/>
+  <polygon points="340,760 410,702 418,735 350,795 305,780"
+           fill="#171b33" stroke="#05060b" stroke-width="3"/>
+  <polygon points="460,650 485,558 493,560 468,652" fill="#2ddcff" opacity="0.5"/>
+
+  <polygon points="520,555 572,560 605,700 595,880 545,886 555,710 500,575"
+           fill="url(#zhSuitGrad)" stroke="#05060b" stroke-width="3"/>
+  <polygon points="535,880 600,878 622,915 525,928 520,898"
+           fill="#ffd84a" stroke="#05060b" stroke-width="3"/>
+  <polygon points="572,560 605,700 613,698 580,558" fill="#2ddcff" opacity="0.6"/>
+  <polygon points="520,555 500,575 540,600 560,575" fill="#0d1026"/>
+
+  <path d="M435,535 L555,530 L578,575 L560,595 L430,598 L412,572 Z"
+        fill="#101325" stroke="#05060b" stroke-width="3"/>
+  <polygon points="478,545 532,543 527,568 482,570" fill="#ffd84a"/>
+
+  <path d="M398,320 L562,315 L588,410 L572,540 L408,546 L388,412 Z"
+        fill="url(#zhSuitGrad)" stroke="#05060b" stroke-width="3"/>
+  <path d="M443,365 L520,362 L465,415 L524,413 L525,436 L443,439 L500,386 L445,388 Z"
+        fill="#ffd84a"/>
+  <path d="M403,335 L400,515" stroke="#2ddcff" stroke-width="4" opacity="0.6"/>
+  <path d="M562,330 L570,520" stroke="#2ddcff" stroke-width="4" opacity="0.6"/>
+
+  <polygon points="388,305 452,295 460,345 394,352" fill="#1c2140" stroke="#05060b" stroke-width="3"/>
+  <polygon points="508,295 572,305 568,352 502,345" fill="#1c2140" stroke="#05060b" stroke-width="3"/>
+  <polygon points="391,308 449,299 453,318 395,325" fill="#ffd84a" opacity="0.9"/>
+  <polygon points="511,299 569,308 567,325 507,318" fill="#ffd84a" opacity="0.9"/>
+
+  <polygon points="410,330 350,320 280,345 225,390 215,430 255,415 310,370 418,345"
+           fill="url(#zhSuitGradDark)" stroke="#05060b" stroke-width="3"/>
+  <path d="M190,385 L245,375 L260,415 L235,448 L190,440 L172,410 Z"
+        fill="#171b33" stroke="#05060b" stroke-width="3"/>
+  <circle cx="215" cy="412" r="10" fill="#2ddcff" opacity="0.7" filter="url(#zhSmallBlur)"/>
+
+  <polygon points="548,330 615,345 700,375 770,405 768,435 690,415 600,390 540,358"
+           fill="url(#zhSuitGrad)" stroke="#05060b" stroke-width="3"/>
+  <ellipse cx="792" cy="425" rx="36" ry="30" fill="#171b33" stroke="#05060b" stroke-width="3"/>
+  <polygon points="612,352 695,382 690,394 608,366" fill="#2ddcff" opacity="0.55"/>
+
+  <circle cx="818" cy="395" r="74" fill="url(#zhOrbGrad)" filter="url(#zhSoftBlur)"/>
+  <circle cx="818" cy="395" r="27" fill="#eafcff"/>
+  <circle cx="818" cy="395" r="14" fill="#2ddcff"/>
+  <path d="M858,355 l15,-19 M870,398 l23,-3 M852,438 l17,17 M786,358 l-11,-17 M800,330 l-6,-20"
+        stroke="#8af3ff" stroke-width="4" stroke-linecap="round" opacity="0.85"/>
+
+  <path d="M458,290 L502,286 L506,320 L456,322 Z" fill="#121630"/>
+
+  <path d="M432,215 C428,175 450,140 470,128
+           C 478,118 522,116 532,128
+           C 556,142 576,178 570,220
+           C 568,252 554,276 528,288
+           L 470,290 C 446,278 433,250 432,215 Z"
+        fill="#151b34" stroke="#05060b" stroke-width="3"/>
+  <polygon points="478,120 500,70 522,120 500,135" fill="#1c2240" stroke="#05060b" stroke-width="2"/>
+  <polygon points="486,118 500,85 514,118 500,128" fill="#ffd84a" opacity="0.85"/>
+  <polygon points="470,290 528,288 512,308 486,308" fill="#181d38"/>
+
+  <path d="M440,207 C440,190 466,180 500,180 C538,180 562,192 562,208
+           C562,223 534,234 500,234 C466,234 440,222 440,207 Z"
+        fill="#05060b"/>
+  <path d="M453,206 C453,198 472,193 500,193 C531,193 549,199 549,206
+           C549,215 528,222 500,222 C472,222 453,214 453,206 Z"
+        fill="#2ddcff" opacity="0.92" filter="url(#zhSmallBlur)"/>
+  <rect x="462" y="200" width="76" height="7" fill="#eafcff" opacity="0.95"/>
+
+  <polygon points="430,222 404,234 412,252 435,240" fill="#ffd84a"/>
+  <polygon points="572,222 598,234 590,252 567,240" fill="#ffd84a"/>
+
+  <path d="M478,120 C 460,75 418,55 375,62 C 405,78 425,100 435,135 Z" fill="url(#zhHairGrad)"/>
+  <path d="M500,112 C 495,55 520,10 565,-5 C 538,30 525,72 518,120 Z" fill="url(#zhHairGrad)"/>
+  <path d="M525,122 C 548,70 598,48 642,58 C 605,75 580,98 565,135 Z" fill="url(#zhHairGrad)"/>
+  <path d="M548,140 C 585,112 635,112 660,140 C 625,135 595,145 572,165 Z" fill="url(#zhHairGrad)" opacity="0.9"/>
+
+  <g opacity="0.8" stroke="#9af0ff" stroke-width="3" stroke-linecap="round">
+    <path d="M330,480 l10,-14"/>
+    <path d="M360,600 l14,-8"/>
+    <path d="M650,520 l-6,-16"/>
+    <path d="M320,400 l16,4"/>
+    <path d="M700,330 l10,10"/>
+  </g>
 </svg>

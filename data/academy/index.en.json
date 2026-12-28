@@ -1,10 +1,66 @@
 [
-  {
-    "id": "first-touch-basics",
-    "n": 1,
-    "title": "First Touch Basics for Young Players",
-    "category": "Football Coaching",
-    "blurb": "The first touch is the difference between a player who owns time on the ball and one who's always chasing it. Five simple drills for any small space to build this skill from scratch.",
-    "words": 0
-  }
+ {
+  "id": "first-touch-basics",
+  "n": 1,
+  "title": "First Touch Basics for Young Players",
+  "category": "Football Coaching",
+  "blurb": "The first touch is the difference between a player who owns time on the ball and one who's always chasing it. Five simple drills for any small space to build this skill from scratch.",
+  "words": 0
+ },
+ {
+  "id": "football-positions-guide",
+  "n": 2,
+  "title": "Football Positions Explained: The Role of Every Player on the Pitch",
+  "category": "Football Coaching",
+  "blurb": "From goalkeeper to striker: what each position does, which qualities it demands, and how to find the one that suits you.",
+  "words": 619
+ },
+ {
+  "id": "warm-up-before-training",
+  "n": 3,
+  "title": "Warming Up Before Training and Matches: A 15-Minute Routine",
+  "category": "Fitness and Preparation",
+  "blurb": "Why we warm up, five simple stages of a practical routine for youth and amateur players, and the mistakes many people make.",
+  "words": 463
+ },
+ {
+  "id": "offside-rule-explained",
+  "n": 4,
+  "title": "The Offside Rule in Plain Words: When Is a Player Offside?",
+  "category": "Laws of the Game",
+  "blurb": "A simple explanation of offside with clear examples: the offside position, the offence, and the situations where offside never applies.",
+  "words": 516
+ },
+ {
+  "id": "youth-training-week-plan",
+  "n": 5,
+  "title": "How Should a Coach Plan a Training Week for a Youth Team?",
+  "category": "Football Coaching",
+  "blurb": "A practical weekly plan for a youth coach: how to distribute sessions, what each session contains and how to respect rest and the match.",
+  "words": 528
+ },
+ {
+  "id": "match-day-nutrition-young-players",
+  "n": 6,
+  "title": "Match-Day Nutrition for Young Players: What to Eat and When",
+  "category": "Health and Nutrition",
+  "blurb": "Simple general guidance for feeding a young player before, during and after a match, with water, sleep and common mistakes to avoid.",
+  "words": 450
+ },
+ {
+  "id": "football-tactical-terms-glossary",
+  "n": 7,
+  "title": "A Glossary of Football Tactical Terms: From the High Press to the Counter-Attack",
+  "category": "Tactics",
+  "blurb": "A simple explanation of the tactical terms fans hear in match analysis: the high press, the low block, the counter-attack, the space between the lines and more.",
+  "words": 523
+ },
+ {
+  "id": "mental-pressure-in-matches",
+  "n": 8,
+  "title": "Mental Pressure in Matches: How Can a Player Deal With It?",
+  "category": "The Mental Side",
+  "blurb": "What happens to a player under match pressure, and the simple tools used to handle it: breathing, a reset ritual, a small goal and focusing on what can be controlled.",
+  "words": 533
+ }
 ]
