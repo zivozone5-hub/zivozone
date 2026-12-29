@@ -146,23 +146,19 @@
           window.dataLayer.push(arguments);
         };
 
+        // Queue js/config before anything else: an event queued ahead of config is dropped by GA4.
+        window.gtag('js', new Date());
+        window.gtag('config', measurementId, {
+          send_page_view: false,
+          anonymize_ip: true,
+          transport_type: 'beacon'
+        });
+
         const script = document.createElement('script');
         script.async = true;
         script.src =
           `https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(measurementId)}`;
-        script.onload = () => {
-          try {
-            window.gtag('js', new Date());
-            window.gtag('config', measurementId, {
-              send_page_view: false,
-              anonymize_ip: true,
-              transport_type: 'beacon'
-            });
-            resolve(true);
-          } catch (_) {
-            resolve(false);
-          }
-        };
+        script.onload = () => resolve(true);
         script.onerror = () => resolve(false);
         document.head.appendChild(script);
       } catch (_) {

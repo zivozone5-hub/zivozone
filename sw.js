@@ -8,9 +8,9 @@ const LEGAL_ROUTE=/^\/(?:privacy|terms)(?:\/|$)/i;
 const SHELL=[
   '/',
   '/index.html',
-  '/dist/styles/index.css?v=1230.282',
-  '/dist/styles/core.css?v=1230.282',
-  '/dist/styles/player-hub.css?v=1230.282',
+  '/dist/styles/index.css?v=1230.283',
+  '/dist/styles/core.css?v=1230.283',
+  '/dist/styles/player-hub.css?v=1230.283',
   '/assets/icons/zivo-192.png',
   '/assets/icons/zivo-512.png',
   '/manifest.webmanifest'
