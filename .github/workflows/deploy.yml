@@ -23,6 +23,7 @@ concurrency:
 env:
   PROJECT: zivozone-fc6ed
   TOOLS: firebase-tools@16.0.1
+  HAS_KEY: ${{ secrets.FIREBASE_SERVICE_ACCOUNT != '' }}
 
 jobs:
   deploy:
@@ -40,9 +41,16 @@ jobs:
       - name: فحص الملفات الأساسية قبل النشر
         run: python3 scripts/check_deploy.py
 
-      # بدون مفتاح محفوظ: Google تثق بهذا الملف فقط، من فرع main فقط.
-      # تُجهَّز مرة واحدة عبر scripts/setup_deploy_access.sh
-      - name: الدخول إلى Firebase
+      # الطريقة 1: مفتاح محفوظ في أسرار GitHub باسم FIREBASE_SERVICE_ACCOUNT
+      - name: الدخول إلى Firebase بالمفتاح
+        if: env.HAS_KEY == 'true'
+        uses: google-github-actions/auth@v3
+        with:
+          credentials_json: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+
+      # الطريقة 2: بدون مفتاح، بعد تشغيل scripts/setup_deploy_access.sh مرة واحدة
+      - name: الدخول إلى Firebase بدون مفتاح
+        if: env.HAS_KEY != 'true'
         uses: google-github-actions/auth@v3
         with:
           workload_identity_provider: projects/169366383094/locations/global/workloadIdentityPools/github/providers/zivozone
