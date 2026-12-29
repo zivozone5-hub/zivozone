@@ -31,7 +31,8 @@ async function staleWhileRevalidate(request){
 }
 self.addEventListener('fetch',event=>{
   const u=new URL(event.request.url);if(event.request.method!=='GET'||u.origin!==location.origin)return;
-  if(HTML.test(u.pathname)||u.pathname==='/'){event.respondWith(networkFirst(event.request));return}
+  // Pages come from the network first, so returning visitors always get the published version.
+  if(event.request.mode==='navigate'||HTML.test(u.pathname)||u.pathname==='/'){event.respondWith(networkFirst(event.request));return}
   // V1230.86 — every .js/.css URL on this site is version-stamped (?v=<release>) by release.py, so a
   // new release always means a new URL; the OLD url is simply never requested again. That makes
   // no-store+network-first on JS/CSS pure waste: it was forcing a full re-download of the ~1.6MB
