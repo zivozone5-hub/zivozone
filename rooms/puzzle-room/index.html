@@ -96,18 +96,9 @@
      even for visitors who never open a single room. Each one is now injected on demand by
      core/modules/runtime/room-loader.js (and challenges.js's loadForensicCore() for the forensic
      case specifically) at the exact moment its room's JS is lazy-loaded — same trigger, same click,
-     just CSS alongside it instead of upfront. See room-loader.js's header for the full design. --><style>body.zivo-seo-route>main>#zivo-seo-room{display:block;max-width:900px;margin:110px auto 60px;padding:28px}body.zivo-seo-route .zivo-seo-cta{display:inline-block;margin-top:18px}</style><script type="application/ld+json">{"@context":"https://schema.org","@type":"Game","name":"غرفة الألغاز — 9 مراحل منطق حقيقية بوقت محدود","description":"غرفة ألغاز تفاعلية من 9 مراحل حقيقية (مراقبة، تسلسل، ذاكرة، تدوير، شيفرة، متاهة، فرز، منطق، مرحلة نهائية) — كل مرحلة لها آلية لعب مختلفة ووقت محدود وتحقق فوري للنتيجة.","url":"https://zivozone.com/rooms/puzzle-room/","image":"https://zivozone.com/assets/og-image.jpg","genre":"LogicPuzzle","publisher":{"@type":"Organization","name":"ZIVOZONE"},"inLanguage":"ar"}</script></head>
-<body class="zivo-seo-route">
-<div id="zivo-splash" class="zivo-splash" role="dialog" aria-modal="true" aria-label="ZIVOZONE">
-  <!-- V1230.184 — entry banner = the owner's key-art. The stage is sized like background-size:cover so the real
-       (transparent) enter button always sits exactly over the art's baked "ادخل" button; non-Arabic languages get a live label. -->
-  <div class="zivo-splash-stage">
-    <picture><source media="(max-width:700px)" srcset="/assets/arcade/entry-hero-m.webp"><img class="zivo-splash-art" src="/assets/arcade/entry-hero.webp" alt="" width="1600" height="900" decoding="async" fetchpriority="high"></picture>
-    <h1 class="zivo-sr">ZIVOZONE</h1>
-    <button type="button" class="zivo-splash-enter-btn" data-action="enter-site" data-i18n-aria-label="splashEnterAria" aria-label="ادخل الموقع"><span class="zivo-splash-enter-lbl" data-i18n="splashEnter">ادخل</span></button>
-  </div>
-</div>
-<script>(function(){try{if(sessionStorage.getItem('zivo_splash_seen')==='1'){var s=document.getElementById('zivo-splash');if(s)s.style.display='none'}}catch(e){}})();</script>
+     just CSS alongside it instead of upfront. See room-loader.js's header for the full design. --><style>body.zivo-seo-route>main>#zivo-seo-room{display:block;max-width:900px;margin:110px auto 60px;padding:28px}body.zivo-seo-route .zivo-seo-cta{display:inline-block;margin-top:18px}</style><script type="application/ld+json">{"@context":"https://schema.org","@type":"Game","name":"غرفة الألغاز — 9 مراحل منطق حقيقية بوقت محدود","description":"غرفة ألغاز تفاعلية من 9 مراحل حقيقية (مراقبة، تسلسل، ذاكرة، تدوير، شيفرة، متاهة، فرز، منطق، مرحلة نهائية) — كل مرحلة لها آلية لعب مختلفة ووقت محدود وتحقق فوري للنتيجة.","url":"https://zivozone.com/rooms/puzzle-room/","image":"https://zivozone.com/assets/og-image.jpg","genre":"LogicPuzzle","publisher":{"@type":"Organization","name":"ZIVOZONE"},"inLanguage":"ar"}</script><style id="zv-scroll">html,body{height:auto;min-height:100%}body.zivo-seo-route{overflow:visible}</style></head>
+<body class="zivo-seo-route"><script>window.__ZIVO_SKIP_ONBOARDING=true</script>
+
 <noscript><div style="padding:24px;text-align:center;color:#fff;background:#05060b">ZIVOZONE يحتاج إلى تفعيل JavaScript. / ZIVOZONE requires JavaScript.</div></noscript>
 <div id="app-loader" class="loader"><div class="loader-logo">Z</div><strong>ZIVOZONE</strong><span data-i18n="loader">جاري تجهيز عالمك...</span></div>
 <!-- V1230.169 — left-sidebar nav + restructured header shell (structure-only phase: see the
@@ -229,7 +220,19 @@
       <p>تبدأ غرفة الألغاز بمرحلة المراقبة وتنتقل عبر التسلسل والذاكرة والتدوير وفك الشيفرة والمتاهة والفرز والمنطق، وصولًا إلى المرحلة النهائية التي تجمع كل ما تعلمته. كل مرحلة محكومة بمؤقّت حقيقي (⏱) وتُحسب نقاطها ضمن سلسلة إنجاز (🔥) تراكمية.</p>
       <h2>لماذا هذه الغرفة مختلفة</h2>
       <p>لا توجد إجابات محفوظة ولا تلميحات مزيفة — كل لغز له حل منطقي واحد يتحقق منه النظام مباشرة، والنتيجة النهائية (الزمن، المحاولات، أفضل سلسلة) تُسجَّل كتجربة حقيقية داخل حسابك.</p>
-    </section><p><a class="btn" href="/">العودة إلى الصفحة الرئيسية لـ ZIVOZONE</a></p></article>
+    <!--zv-guide--><h2>كيف تفكّر في كل نوع من الألغاز</h2>
+<p>كل مرحلة تختبر مهارة مختلفة، ولهذا لا تنفع طريقة واحدة مع الجميع. هذه خطوات بسيطة تساعدك قبل أن تبدأ:</p>
+<ul><li>المراقبة: امسح المشهد بعينك من جهة إلى أخرى بترتيب ثابت بدل القفز بين النقاط. الترتيب يمنعك من ترك زاوية دون فحص.</li><li>التسلسل: احسب الفرق بين كل عنصر والذي يليه أولاً. إذا لم يظهر نمط، جرّب الفرق بين كل عنصرين متباعدين، فقد يكون هناك تسلسلان متداخلان.</li><li>الذاكرة: قسّم ما تراه إلى مجموعات من ثلاثة أو أربعة عناصر. تذكّر ثلاث مجموعات أسهل من تذكّر تسعة عناصر منفصلة.</li><li>التدوير: اختر علامة مميزة في الشكل وتابع مكانها فقط، ولا تحاول تخيّل الشكل كله وهو يدور.</li><li>الشيفرة: ابحث عن الرمز الأكثر تكراراً، فهو غالباً مفتاح البقية.</li><li>المتاهة: ابدأ من النهاية وارجع نحو البداية. الطرق المسدودة تكون أوضح في الاتجاه المعاكس.</li><li>الفرز: حدّد القاعدة قبل أن تحرّك أول عنصر، ثم اختبرها على عنصرين مختلفين.</li><li>المنطق: اكتب ما تعرف أنه مستحيل أولاً. الاستبعاد أسرع من التخمين.</li></ul>
+<h2>مثال محلول: تسلسل أرقام</h2>
+<p>انظر إلى هذه السلسلة: 2، 6، 12، 20، 30. ما الرقم التالي؟</p>
+<p>الفروق بين الأرقام هي 4، 6، 8، 10، أي أن الفرق يزيد 2 في كل مرة. الفرق التالي إذن 12، والجواب 42. لاحظ أننا لم نخمّن: بحثنا عن القاعدة، ثم تأكدنا أنها تنطبق على كل الأرقام، ثم استعملناها.</p>
+<h2>كيف تتعامل مع الوقت</h2>
+<p>المؤقّت يدفع كثيرين إلى الضغط على أول إجابة تخطر لهم. خذ ثواني قليلة لفهم المطلوب، ثم ابدأ. إذا علقت في فكرة واحدة ولم تتقدم، اتركها وجرّب زاوية ثانية، فالإصرار على طريق خاطئ هو أكثر ما يضيّع الوقت.</p>
+<p>بعد الجولة ارجع إلى المرحلة التي أخطأت فيها واسأل نفسك: هل لم أفهم القاعدة، أم فهمتها واستعجلت؟ لكل سبب علاج مختلف.</p>
+<h2>أسئلة شائعة</h2>
+<p><strong>هل تنفع الغرفة للأطفال؟</strong> نعم، ومن الأفضل أن يلعب الصغار مع أحد الوالدين ويشرحوا بصوت عالٍ لماذا اختاروا الإجابة.</p>
+<p><strong>هل ترفع الألغاز الذكاء؟</strong> التدريب يحسّن أداءك في الألغاز المشابهة، ويعوّدك على الصبر والتفكير المرتب. أما الادعاء بأنها ترفع الذكاء العام فليس مثبتاً بشكل قوي.</p>
+<p><strong>علقت في لغز، ماذا أفعل؟</strong> خذ استراحة قصيرة ثم عد إليه. الابتعاد قليلاً يساعدك على ترك الفكرة الخاطئة التي تمسّكت بها.</p><!--/zv-guide--></section><p><a class="btn" href="/">العودة إلى الصفحة الرئيسية لـ ZIVOZONE</a></p></article>
 </main>
 </div>
 <footer class="footer"><strong>ZIVOZONE</strong><span id="footer-tagline" data-i18n="footerTagline">Built for the next generation.</span><a class="zivo-footer-link" href="/#zivo-rooms-hub" data-i18n="footerRoomsLinks">استكشف كل الغرف والتحديات</a><a class="zivo-footer-link" href="/rooms/daily-challenge/" data-i18n="footerDailyChallenge">تحدي اليوم</a><a class="zivo-footer-link" href="/academy/" data-i18n="footerAcademy">أكاديمية ZIVOZONE</a><a class="zivo-footer-link" href="/terms/" data-i18n="footerTerms">الشروط والاستخدام</a><a class="zivo-footer-link" href="/privacy/" data-i18n="footerPrivacy">سياسة الخصوصية</a><button id="zivo-consent-footer" class="zivo-footer-link" type="button" data-i18n="footerConsent">إعدادات الخصوصية</button><small class="zivo-footer-rights" data-i18n="footerRights">© 2026 ZIVOZONE. جميع الحقوق محفوظة.</small></footer>

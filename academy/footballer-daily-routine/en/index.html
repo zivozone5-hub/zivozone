@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<script>try{localStorage.setItem('zivozone_language_v1','en')}catch(_){}</script>
+<!-- V1230.91 — firebase.json rewrites /challenges/**, /stories and /health(/**) straight to THIS
+     file (SPA fallback, no per-route prerendered copy), so the browser's address bar still shows the
+     deeper path (e.g. /challenges/football) while this exact HTML is served. Every local asset below
+     is a RELATIVE path (dist/app.bundle.js, not /dist/app.bundle.js), so without a <base>, the browser
+     resolves them against that deeper path instead of the site root — e.g. /challenges/dist/
+     app.bundle.js, which 404s, which breaks the whole app before it can even boot. The per-language
+     homepages and prerendered story/room pages already learned this the hard way and each carry their
+     own <base href="/">; this file is the one actual destination of those SPA-fallback rewrites and
+     was the one page still missing it, silently breaking every "share your score"-style deep link
+     (V1230.16) and the new "challenge a friend" duel links (V1230.91) for anyone who didn't already
+     have the site loaded. Harmless at the real root "/" itself — same resolution either way there. -->
+<base href="/">
+<!-- V1230.115 — Google AdSense site-verification tag. Pasted exactly as Google's own "Connect your
+     site" dashboard instructs (unconditional, every page), per the explicit choice to prioritize fast
+     AdSense verification over this site's usual GDPR-style consent gate for ad loading — see ads.js's
+     matching V1230.115 note, which removes that same gate from its own dynamic loader so every other
+     page on the site (stories, academy, rooms — everything that loads dist/app.bundle.js, i.e.
+     everywhere) behaves the same way as this literal tag, without needing this exact tag duplicated by
+     hand across 100+ individually-authored HTML files. -->
+<meta name="google-adsense-account" content="ca-pub-3509511160414409">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3509511160414409" crossorigin="anonymous"></script>
+<meta charset="utf-8"><!--zv-harden--><meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; form-action 'self'"><meta name="referrer" content="strict-origin-when-cross-origin"><script>try{if(top!==self&&top.location.hostname!==location.hostname)throw 0}catch(e){document.documentElement.style.display='none'}</script><!--/zv-harden-->
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="How a player can organise the day around school or work, training, food and rest, with advice for each age.">
+<meta name="theme-color" content="#05060b">
+<title>A footballer's day, from wake-up to bedtime | ZIVOZONE</title>
+<link rel="canonical" href="https://zivozone.com/academy/footballer-daily-routine/en/">
+<link rel="alternate" hreflang="ar" href="https://zivozone.com/academy/footballer-daily-routine/">
+<link rel="alternate" hreflang="en" href="https://zivozone.com/academy/footballer-daily-routine/en/">
+<link rel="alternate" hreflang="x-default" href="https://zivozone.com/academy/footballer-daily-routine/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://zivozone.com/academy/footballer-daily-routine/en/">
+<meta property="og:title" content="A footballer's day, from wake-up to bedtime">
+<meta property="og:description" content="How a player can organise the day around school or work, training, food and rest, with advice for each age.">
+<meta property="og:site_name" content="ZIVOZONE">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:image" content="https://zivozone.com/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="ZIVOZONE">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:image" content="https://zivozone.com/assets/og-image.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"ZIVOZONE","url":"https://zivozone.com/","inLanguage":["ar","en","zh","hi","es","fr","fa"],"description":"ZIVOZONE — games, challenges, sport and rooms in one place."}</script>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="assets/icons/zivo-192.png" type="image/png">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="assets/icons/zivo-192.png">
+<!-- V1230.64 — manifest.webmanifest already says display:"standalone" (full screen once installed),
+     but that property is an Android/Chrome thing; iOS Safari ignores the Web App Manifest entirely
+     for "Add to Home Screen" and needs its own proprietary tags instead, which this site never had.
+     Without apple-mobile-web-app-capable, an iPhone opens every page — even one launched from the
+     home-screen icon — inside ordinary Safari chrome (address bar, tab bar), never full screen. -->
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="ZIVOZONE">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!-- V1230.86 — dropped weight 500 from all three families: grepped every .css file in core/styles/
+     for font-weight usage and none use 500 (only 400 implicit, plus 600/700/800/900). Requesting a
+     weight no CSS rule ever selects doesn't cost bytes by itself (browsers only fetch a weight's
+     actual font file when some rendered text needs it), but it trims this stylesheet request and
+     keeps the family list honest about what's really used. -->
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Noto+Sans+SC:wght@400;700;900&family=Noto+Sans+Devanagari:wght@400;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="dist/styles/index.css?v=1230.276">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script>(function(){function r(){var e=document.getElementById("app-loader");if(e){e.classList.add("zivo-loader-released");e.classList.add("hidden");}}setTimeout(r,3500);window.addEventListener("load",r);window.addEventListener("error",r,{once:true});})();</script>
+<link rel="stylesheet" href="dist/styles/core.css?v=1230.276">
+<link rel="stylesheet" href="dist/styles/player-hub.css?v=1230.276">
+<!-- V1230.83 — forensic-case.css, puzzle-room.css, beauty-room.css, horror-room.css,
+     football-room.css and rooms.css used to load eagerly here (~290KB combined) on EVERY visit,
+     even for visitors who never open a single room. Each one is now injected on demand by
+     core/modules/runtime/room-loader.js (and challenges.js's loadForensicCore() for the forensic
+     case specifically) at the exact moment its room's JS is lazy-loaded — same trigger, same click,
+     just CSS alongside it instead of upfront. See room-loader.js's header for the full design. --><style>body.zivo-seo-route>main>#zivo-seo-story{display:block;max-width:900px;margin:110px auto 60px;padding:28px}body.zivo-seo-route>main>#zivo-academy-index{display:block;max-width:900px;margin:110px auto 60px;padding:28px}.zivo-academy-list{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:14px}.zivo-academy-list a{display:block;padding:16px 18px;border:1px solid rgba(255,255,255,.1);border-radius:14px;color:inherit;text-decoration:none}.zivo-academy-list a:hover{border-color:rgba(72,166,255,.4)}.zivo-academy-list small{display:block;color:#8b93a7;margin-top:4px}</style><script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"A footballer's day, from wake-up to bedtime","name":"A footballer's day, from wake-up to bedtime","description":"How a player can organise the day around school or work, training, food and rest, with advice for each age.","url":"https://zivozone.com/academy/footballer-daily-routine/en/","image":"https://zivozone.com/assets/og-image.png","wordCount":528,"author":{"@type":"Organization","name":"ZIVOZONE"},"publisher":{"@type":"Organization","name":"ZIVOZONE"},"inLanguage":"en"}</script><style id="zv-scroll">html,body{height:auto;min-height:100%}body.zivo-seo-route{overflow:visible}</style></head>
+<body class="zivo-seo-route"><script>window.__ZIVO_SKIP_ONBOARDING=true</script>
+<noscript><div style="padding:24px;text-align:center;color:#fff;background:#05060b">ZIVOZONE يحتاج إلى تفعيل JavaScript. / ZIVOZONE requires JavaScript.</div></noscript>
+<div id="app-loader" class="loader"><div class="loader-logo">Z</div><strong>ZIVOZONE</strong><span data-i18n="loader">Preparing your world...</span></div>
+<!-- V1230.169 — left-sidebar nav + restructured header shell (structure-only phase: see the
+     module header comment in core/modules/runtime/app-shell.js's sidebar block for the full design.
+     Every pre-existing control below (audio-toggle, firebase-status, both language selects,
+     pwa-install-btn, zivo-profile-chip, login-btn, main-nav + its data-player-home link) keeps its
+     original id/class/data-action so no existing JS wiring breaks; .main-nav is now sidebar-duty-
+     redundant and hidden via CSS (desktop) while the sidebar covers wide screens, kept in the DOM
+     purely so #language-select-nav remains a real, functional element for app-shell.js's language
+     sync. The sidebar itself (#zivo-sidebar) is new: 9 items, each a data-sidebar action handled by
+     app-shell.js's delegated click listener, mapped to the closest real existing destination (no new
+     pages/sections were invented for this pass) — see that listener for the exact mapping. -->
+<nav id="zivo-sidebar" class="zivo-sidebar" aria-label="Open main menu" data-i18n-aria-label="sidebarMenuAria">
+  <a class="zivo-sidebar-brand" href="/" aria-label="ZIVOZONE"><span class="brand-mark">Z</span><span class="zivo-sidebar-brand-name">ZIVOZONE</span></a>
+  <div class="zivo-sidebar-items">
+    <div class="zsb-group" data-i18n="navMine">My account</div>
+    <button type="button" class="zivo-sidebar-item" data-sidebar="profile"><span class="zsb-icon" aria-hidden="true"><img class="zsb-img" src="/assets/icons-zivo/premium.webp" alt="" width="40" height="40" decoding="async" loading="lazy"></span><span class="zsb-label" data-i18n="sidebarProfile">Profile</span></button>
+    <button type="button" class="zivo-sidebar-item" data-sidebar="rewards"><span class="zsb-icon" aria-hidden="true"><img class="zsb-img" src="/assets/icons-zivo/gift2.webp" alt="" width="40" height="40" decoding="async" loading="lazy"></span><span class="zsb-label" data-i18n="sidebarRewards">Rewards</span></button>
+    <button type="button" class="zivo-sidebar-item" data-sidebar="share" data-share-site><span class="zsb-icon zsb-emoji" aria-hidden="true">📤</span><span class="zsb-label" data-i18n="shareSiteLabel">Share the site</span></button>
+    <button type="button" class="zivo-sidebar-item" data-sidebar="settings"><span class="zsb-icon" aria-hidden="true"><img class="zsb-img" src="/assets/icons-zivo/settings.webp" alt="" width="40" height="40" decoding="async" loading="lazy"></span><span class="zsb-label" data-i18n="sidebarSettings">Settings</span></button>
+  </div>
+</nav>
+<!-- V1230.172 — one faint, fixed, sitewide watermark of ZIVO behind every page (see
+     .zivo-watermark in index.css for why it never competes with real content). -->
+<div class="zivo-watermark" aria-hidden="true"></div>
+<div id="zivo-sidebar-backdrop" class="zivo-sidebar-backdrop" hidden></div>
+<header class="topbar">
+  <button id="zivo-sidebar-toggle" type="button" class="zivo-sidebar-toggle" aria-label="Open main menu" aria-expanded="false" data-i18n-aria-label="sidebarMenuAria"><span></span><span></span><span></span></button>
+  <a class="brand" href="/" aria-label="ZIVOZONE"><span class="brand-mark">Z</span><span class="brand-name">ZIVOZONE</span></a>
+  <button id="zivo-nav-toggle" type="button" aria-label="Menu" aria-expanded="false" hidden><span></span><span></span><span></span></button>
+  <div class="zivo-header-search">
+    <span class="zivo-header-search-icon" aria-hidden="true">🔍</span>
+    <input type="search" id="zivo-header-search-input" class="zivo-header-search-input" data-i18n-placeholder="headerSearchPlaceholder" placeholder="Search ZIVOZONE..." aria-label="Search ZIVOZONE..." data-i18n-aria-label="headerSearchPlaceholder">
+  </div>
+  <nav class="main-nav" aria-label="main navigation">
+    <label class="sr-only" for="language-select-nav">Language</label>
+    <select id="language-select-nav" class="nav-language-select" aria-label="Language">
+      <option value="ar">العربية</option>
+      <option value="en">English</option>
+    </select>
+  </nav>
+  <div class="top-actions">
+    <button id="zivo-notif-btn" class="icon-btn zivo-notif-btn" type="button" aria-label="Notifications" data-i18n-aria-label="notificationsAria">🔔<span id="zivo-notif-dot" class="zivo-notif-dot" hidden></span></button>
+    <button id="audio-toggle" class="icon-btn" type="button" aria-label="Sound">🔊</button><span id="firebase-status" class="firebase-status" title="Firebase">●</span>
+    <label class="sr-only" for="language-select">Language</label>
+    <select id="language-select" aria-label="Language">
+      <option value="ar">العربية</option>
+      <option value="en">English</option>
+    </select>
+    <button id="pwa-install-btn" class="btn btn-ghost" type="button" data-i18n="installApp" data-i18n-aria-label="installAppAria" hidden aria-label="Install the ZIVOZONE app on your device">⬇️ Install app</button>
+    <!-- V1230.116 — professional top-bar identity for a logged-in player: avatar + "Hi, {name} ✨"
+         greeting, replacing the old plan of squeezing "👤 Name" into #login-btn's 100-125px-wide
+         button (see index.css's #login-btn media-query history). #login-btn itself is untouched and
+         still used as-is for guests and for the admin account; this chip is shown only in between
+         (populated/toggled by app-shell.js's profile(), reusing the same live player name it already
+         read for #login-btn). data-action="login" reuses the existing account-route click wiring.
+         V1230.169 — chip body now also carries a level/XP/coins meta row (.zprof-meta), filled by
+         app-shell.js's profile() from the same Player/economy state it already reads; purely visual,
+         no new state. -->
+    <button id="zivo-profile-chip" class="zivo-profile-chip" type="button" data-action="login" hidden>
+      <span class="zprof-avatar" id="zivo-profile-avatar">Z</span>
+      <span class="zprof-text">
+        <small class="zprof-greet" id="zivo-profile-greet">أهلاً،</small><b class="zprof-name" id="zivo-profile-name">ZIVO Player</b>
+        <span class="zprof-meta"><b class="zprof-level" id="zivo-profile-level">Lv 1</b><span class="zprof-xpbar"><i class="zprof-xpfill" id="zivo-profile-xpfill" style="width:0%"></i></span></span>
+      </span>
+    </button>
+    <button id="login-btn" class="btn btn-primary" data-i18n="login">🔐 Create account / Sign in</button>
+  </div>
+</header>
+<!-- V1230.169 — minimal settings panel for the sidebar's "⚙️ الإعدادات" item. These controls are
+     NEW elements (distinct ids) wired by app-shell.js to call the exact same changeLanguage()/audio
+     toggle logic the header's own controls already use, rather than moving those real header
+     elements out of the header — so both stay in sync and nothing in the existing header wiring is
+     touched. Reuses the .z101-overlay/.z101-modal classes already defined for economy.js's wallet
+     and earn-ZIVO panels, for a consistent look with zero new CSS needed for the modal shell itself. -->
+<div id="zivo-settings-modal" class="z101-overlay" aria-hidden="true">
+  <div class="z101-modal zivo-settings-card" role="dialog" aria-label="Settings" data-i18n-aria-label="settingsModalTitle">
+    <button type="button" class="z101-modal-close" aria-label="Close">×</button>
+    <h2 data-i18n="settingsModalTitle">Settings</h2>
+    <div class="zsp-row">
+      <label for="zivo-settings-lang" data-i18n="settingsLanguageLabel">Language</label>
+      <select id="zivo-settings-lang" aria-label="Language">
+        <option value="ar">العربية</option>
+        <option value="en">English</option>
+      </select>
+    </div>
+    <button type="button" id="zivo-settings-audio" class="btn btn-ghost zsp-toggle-btn"><span id="zivo-settings-audio-icon">🔊</span> <span data-i18n="settingsSoundLabel">Sound</span></button>
+    <button type="button" id="zivo-settings-install" class="btn btn-ghost zsp-toggle-btn" data-i18n="installApp" hidden>⬇️ Install app</button>
+  </div>
+</div>
+<main>
+<article id="zivo-seo-story" class="zivo-seo-story" itemscope itemtype="https://schema.org/Article"><header><span class="eyebrow">ZIVOZONE ACADEMY</span><h1 itemprop="headline">A footballer's day, from wake-up to bedtime</h1><p class="muted" itemprop="description">How a player can organise the day around school or work, training, food and rest, with advice for each age.</p></header><section itemprop="articleBody"><p>This guide is organised by age, because what suits a seven-year-old does not suit a player of thirty. Go to the group you need, or read it all if you are a coach or parent.</p>
+<ul><li><a href="/academy/footballer-daily-routine/en/#b1">Little champions (6–8)</a></li><li><a href="/academy/footballer-daily-routine/en/#b2">Juniors (9–12)</a></li><li><a href="/academy/footballer-daily-routine/en/#b3">Growing teens (13–15)</a></li><li><a href="/academy/footballer-daily-routine/en/#b4">Young performers (16–18)</a></li><li><a href="/academy/footballer-daily-routine/en/#b5">Adult players (21–35)</a></li><li><a href="/academy/footballer-daily-routine/en/#b6">Veterans (36–60)</a></li></ul>
+<h2 id="b1">Little champions: ages 6 to 8</h2><p>Your perfect day is simple: enough sleep, breakfast, school, ball play, dinner with the family and a story before bed.</p>
+<h3>A steady routine feels safe</h3><p>Children feel at ease when things repeat in the same order: wake at about the same time, put on the kit, drink water and pack the bag the night before.</p>
+<h3>Screens and movement</h3><p>About one hour of recreational screen time a day is enough, kept away from meals and the hour before bed. Aim for at least 60 minutes of active play outdoors.</p>
+<h3>Notes for each age</h3><ul><li>At six: about 10 to 11 hours of sleep. Keep bedtime calm: bath, story, dim light.</li><li>At seven: homework starts. 15 minutes of focus then a short movement break.</li><li>At eight: he loves picture schedules. Pin up a colourful chart for training, school and sleep.</li></ul>
+<p><strong>Today: pack your bag the night before and switch screens off an hour before bed.</strong></p>
+<h2 id="b2">Juniors: ages 9 to 12</h2><p>Between school, homework and training a junior needs a simple timetable that puts sleep first, then study, then training, then fun.</p>
+<h3>A simple daily timetable</h3><p>After school: a snack and a short rest, then homework, then training or play, then dinner, shower and bed. Fix screen times in advance so they do not become a fight.</p>
+<h3>Free play before specialising</h3><p>Weekly hours of organised training should not exceed your age in years, and free street play should remain a big part. Take a week or more off every few months.</p>
+<h3>School comes first</h3><p>Active children usually focus better in class. Do not cancel training for study; organise time instead: 25 minutes of study, 5 minutes of rest.</p>
+<h3>Notes for each age</h3><ul><li>At nine: begin teaching him to prepare his own bag and kit, early independence.</li><li>At ten: phones and games increase. Agree screen rules before they turn into a fight.</li><li>At eleven: some change schools. Steady training gives balance during change.</li><li>At twelve: he needs around 9 hours of sleep even if he does not look tired. Keep the bedroom screen-free.</li></ul>
+<p><strong>Today: write the 3 things you do after school in order, then do them.</strong></p>
+<h2 id="b3">Growing teens: ages 13 to 15</h2><p>In these years sleep changes and pressure rises. Your time is your most valuable resource, so split it consciously among sleep, study, training and friends.</p>
+<h3>A weekly plan</h3><p>Pin up a plan: training, match, rest and exam days. Keep one full rest day a week and tell the coach if schoolwork piles up.</p>
+<h3>The phone before bed</h3><p>Light and content delay sleep. Leave the phone outside the room an hour before bed and use a normal alarm clock. It is the strongest free &quot;supplement&quot;.</p>
+<h3>Do not compare</h3><p>What you see on screen is only the highlights. Compare yourself with yourself a month ago, not with the professional or the taller teammate.</p>
+<h3>Notes for each age</h3><ul><li>At thirteen: he drifts later naturally. Move bedtime earlier 15 minutes each week instead of confronting him.</li><li>At fourteen: more prone to fatigue. Encourage him to plan his own week and include a rest day.</li><li>At fifteen: social media swallows hours. Agree a phone-free hour before training and before bed.</li></ul>
+<p><strong>Today: put your phone outside the bedroom an hour before sleeping.</strong></p>
+<h2 id="b4">Young performers: ages 16 to 18</h2><p>With final exams or university plus training you need real time management: short study blocks, fixed training and non-negotiable sleep.</p>
+<h3>Smart study blocks</h3><p>Study 45 to 50 minutes then rest 10. Light exercise before or after study sharpens focus. In big exam weeks, lighten training rather than cancel it.</p>
+<h3>Late nights do not make grades</h3><p>Little sleep weakens memory, mood and recovery. Whoever stays up before an exam loses more than he gains. Sleep 8 hours and review in the morning.</p>
+<h3>Future decisions</h3><p>Trials, pro football and university are big decisions. Sit with your family and coach, write plan A and plan B, and remember study is football&#x27;s safety net, not its enemy.</p>
+<h3>Notes for each age</h3><ul><li>At sixteen: begin a written weekly plan including training, study and leisure.</li><li>At seventeen: exams are a big pressure. Do not stay up late and do not stop walking and light training.</li><li>At eighteen: independence begins. You run your own day, so make sleep, food and training constants.</li></ul>
+<p><strong>Today: build a weekly plan with study and sleep placed before training.</strong></p>
+<h2 id="b5">Adult players: ages 21 to 35</h2><p>Work, study and relationships eat your time. Make training a fixed appointment like any job and plan a &quot;short version&quot; for crowded days.</p>
+<h3>An appointment you keep</h3><p>Put 3 training slots in your calendar. On a crowded day do a 20-minute version (warm-up, squats, run, stretch) rather than skipping everything.</p>
+<h3>Long sitting</h3><p>Breaking up sitting every 30 to 60 minutes with two minutes of movement lowers inertia and back pain and lifts energy. Long sitting harms even people who train.</p>
+<h3>Stress and recovery</h3><p>Stress raises injury risk and slows recovery. Ten minutes of walking, breathing or prayer and reflection ease pressure. Protect a full night of sleep before a match.</p>
+<h3>Notes for each age</h3><ul><li>At twenty-one: university or a first job. Fix the week&#x27;s slots before they scatter.</li><li>At twenty-four: you are building a life. A training slot is like a work appointment: not cancelled.</li><li>At twenty-seven: marriage or engagement changes the schedule. Sometimes train together with your partner.</li><li>At thirty: a first child or new responsibility. Reorder priorities and protect 30 minutes for yourself.</li><li>At thirty-three: nights are short. A short morning session (20 minutes) can be a practical option.</li></ul>
+<p><strong>Today: write 3 training slots in your calendar for this week.</strong></p>
+<h2 id="b6">Veterans: ages 36 to 60</h2><p>Between work, family and health, what counts is regular daily movement, not a heroic effort once a week.</p>
+<h3>Daily movement</h3><p>WHO recommends 150 to 300 minutes of moderate activity a week plus two strength sessions. Brisk walking for 30 minutes five times a week covers the base.</p>
+<h3>Morning and night</h3><p>Start the day with 10 minutes of movement and mobility and end it with 7 to 9 hours of sleep. Keep a steady wake time even on holidays.</p>
+<h3>The weekly match, smartly</h3><p>Do not make the weekly match your only activity. Add walking, mobility and strength through the week, warm up longer and keep the next day light.</p>
+<h3>Notes for each age</h3><ul><li>At thirty-six: start a weekend walking and activity day with the family.</li><li>At thirty-nine: long desk hours: stand and move for two minutes every 45.</li><li>At forty-two: take a yearly health break: medical check and fitness review.</li><li>At forty-five: do not neglect sleep, it lowers blood pressure, improves sugar control and boosts immunity.</li><li>At forty-eight: make walking with friends your regular social appointment.</li><li>At fifty-one: add short morning mobility work to ease joint stiffness.</li><li>At fifty-four: after retiring or easing work, do not leave a gap without movement. Set a daily routine.</li><li>At fifty-seven: play with your grandchildren, one of the loveliest forms of exercise.</li><li>At sixty: your day: walking, strength, laughter and company. That is the recipe for health.</li></ul>
+<p><strong>Today: walk 20 minutes after dinner with a family member.</strong></p>
+<h2>Myth or fact?</h2>
+<h3>Regular late nights train the body to need less sleep</h3><p><strong>Myth.</strong> Sleep need is biologically fixed. Sleeping less only makes you used to feeling tired while focus, recovery and performance suffer.</p>
+<h3>Screens before bed do not affect sleep</h3><p><strong>Myth.</strong> Bright light and stimulating content delay sleep and lower its quality. Keeping screens away an hour before bed helps.</p>
+<h3>Sleeping in at weekends repays all lost sleep</h3><p><strong>Partly true.</strong> It repays part of the debt but shifting times confuses the body clock. A steady sleep and wake time is better.</p>
+<h3>Sport harms studying</h3><p><strong>Myth.</strong> Studies link regular physical activity with better focus and mood and no harm to grades when time is organised well.</p>
+<h3>Sports video games replace physical activity</h3><p><strong>Myth.</strong> The enjoyment is fine but screen play gives none of the heart, bone and muscle benefits of real activity.</p>
+<h3>Evening exercise always ruins sleep</h3><p><strong>Partly true.</strong> Hard exercise near bedtime can delay sleep for some, but moderate evening exercise suits most. Leave at least an hour before bed.</p>
+<h3>Daily training with no breaks is the fastest way to improve</h3><p><strong>Myth.</strong> The body improves while resting. Two rest days a week and longer breaks every few months protect against burnout, especially for the young.</p>
+<h3>A short nap harms a player</h3><p><strong>Myth.</strong> A 20 to 30 minute nap improves alertness and performance for many people, unless it spoils night sleep.</p>
+<h3>Long sitting does not harm someone who trains an hour a day</h3><p><strong>Myth.</strong> Long sitting is an independent risk factor. Break it with short movement every 30 to 60 minutes.</p>
+<h2>Sources</h2><ul dir="ltr"><li>WHO Guidelines on physical activity and sedentary behaviour (2020)</li><li>AASM consensus on paediatric sleep duration (Paruthi et al., 2016)</li><li>American Academy of Pediatrics: Media use and children (family media plan)</li><li>AAP clinical report: Organised sports for children, preadolescents and adolescents (2019)</li></ul><h2>Read next</h2><ul><li><a href="/academy/football-nutrition-by-age/en/">What should a footballer eat? A nutrition guide for every age</a></li><li><a href="/academy/bad-habits-and-football/en/">Habits that harm a footballer and how to drop them</a></li><li><a href="/academy/football-and-friends/en/">Football and friends: company, pressure and bullying</a></li></ul></section><p><a class="btn btn-primary" href="/academy/en/">All Academy articles</a> &nbsp; <a class="btn" href="/">Back to ZIVOZONE</a></p></article>
+</main>
+</div>
+<footer class="footer"><strong>ZIVOZONE</strong><span id="footer-tagline" data-i18n="footerTagline">Built for the next generation.</span><a class="zivo-footer-link" href="/#zivo-rooms-hub" data-i18n="footerRoomsLinks">Explore all rooms &amp; challenges</a><a class="zivo-footer-link" href="/rooms/daily-challenge/" data-i18n="footerDailyChallenge">Today&#039;s Challenge</a><a class="zivo-footer-link" href="/academy/" data-i18n="footerAcademy">ZIVOZONE Academy</a><a class="zivo-footer-link" href="/lineups/" data-i18n="footerLineups">Formations guide</a><a class="zivo-footer-link" href="/about/" data-i18n="footerAbout">About us</a><a class="zivo-footer-link" href="/contact/" data-i18n="footerContact">Contact us</a><a class="zivo-footer-link" href="/terms/" data-i18n="footerTerms">Terms of Use</a><a class="zivo-footer-link" href="/privacy/" data-i18n="footerPrivacy">Privacy Policy</a><button type="button" class="zivo-footer-link" data-share-site data-i18n="shareSiteLabel">Share the site</button><button id="zivo-consent-footer" class="zivo-footer-link" type="button" data-i18n="footerConsent">Privacy settings</button><small class="zivo-footer-rights" data-i18n="footerRights">© 2026 ZIVOZONE. All rights reserved. Copying or republishing this site&#039;s content or code without written permission is prohibited.</small></footer>
+<div id="modal-root" class="modal-root" aria-hidden="true"></div><div id="toast-container" class="toast-container" aria-live="polite"></div>
+<script>
+window.ZIVOZONE_FIREBASE_CONFIG={apiKey:'AIzaSyCHTz-ENxa930vgzKcHaH7Ybcax2R_024s',authDomain:'zivozone-fc6ed.firebaseapp.com',projectId:'zivozone-fc6ed',storageBucket:'zivozone-fc6ed.firebasestorage.app',messagingSenderId:'169366383094',appId:'1:169366383094:web:5875e8d24b1c543e4a7fd7',measurementId:'G-ZXW8LP39JY'};
+/* Optional secure backends. Leave blank until a server endpoint is deployed. */
+window.ZIVOZONE_GAME_RULES={questionSeconds:30,version:'V62-clean-engine'};
+// IMPORTANT: raw reCAPTCHA Enterprise SITE KEY only (no <script> tag).
+window.ZIVOZONE_SECURITY={appCheckSiteKey:'6LcDYbctAAAAAHJP_2BRgSXi3cnq1iKxCNTH1zBW'};
+/* Tips payments: fill both to switch on paid tips. paypalClientId = your PayPal app CLIENT ID (public). api = your payment worker address (https). Leave empty = paid cards show 'soon', nothing can be charged. */
+window.ZIVOZONE_TIPS=window.ZIVOZONE_TIPS||{paypalClientId:'',api:''};
+window.ZIVOZONE_AI_CONFIG={model:'gemini-3.5-flash-lite',dailyLimit:10};
+</script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-check-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+
+
+
+
+<script>
+/* ZIVOZONE V47 — runtime guard */
+(function(){
+  function release(){
+    var el=document.getElementById('app-loader');
+    if(el) el.classList.add('hidden');
+  }
+  window.addEventListener('error',function(e){
+    console.error('ZIVOZONE runtime error:',e.error||e.message);
+    release();
+  });
+  window.addEventListener('unhandledrejection',function(e){
+    console.error('ZIVOZONE promise error:',e.reason);
+    release();
+  });
+  setTimeout(release,1800);
+})();
+</script>
+<script>/* V1230.206 - room banners below the first screen load only when scrolled near (saves ~300KB for visitors who do not scroll) */(function(){var im=[].slice.call(document.querySelectorAll('img[data-src]'));function ld(i){var s=i.getAttribute('data-src');if(s){i.src=s;i.removeAttribute('data-src')}}if(!('IntersectionObserver'in window)){im.forEach(ld);return}var o=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){ld(e.target);o.unobserve(e.target)}})},{rootMargin:'250px 0px'});im.forEach(function(i){o.observe(i)})})();</script>
+<script data-bundle-loader>(function(){var V='?v=1230.276',K='zivozone_language_v1',L=['ar','en'],l;try{l=localStorage.getItem(K)}catch(e){}if(L.indexOf(l)<0){l='en';try{var p=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||''];for(var i=0;i<p.length;i++){var b=String(p[i]||'').toLowerCase().split('-')[0];if(L.indexOf(b)>-1){l=b;break}}}catch(e){}}var F=0;try{F=sessionStorage.getItem('zivo_full')==='1'}catch(e){}window.__zivoFullBundle=function(){try{if(!F){sessionStorage.setItem('zivo_full','1');location.reload()}}catch(e){}};document.write('<script src="/dist/app.'+(F?'bundle':l)+'.js'+V+'" onerror="__zivoFullBundle()"><\/script>')})();</script>
+
+
+
+
+<script>if("serviceWorker" in navigator){window.addEventListener("load",()=>navigator.serviceWorker.register("/sw.js",{scope:"/"}).catch(e=>console.warn("ZIVOZONE SW:",e)));}</script>
+
+
+
+
+
+</body>
+</html>

@@ -96,18 +96,9 @@
      even for visitors who never open a single room. Each one is now injected on demand by
      core/modules/runtime/room-loader.js (and challenges.js's loadForensicCore() for the forensic
      case specifically) at the exact moment its room's JS is lazy-loaded — same trigger, same click,
-     just CSS alongside it instead of upfront. See room-loader.js's header for the full design. --><style>body.zivo-seo-route>main>#zivo-seo-room{display:block;max-width:900px;margin:110px auto 60px;padding:28px}body.zivo-seo-route .zivo-seo-cta{display:inline-block;margin-top:18px}</style><script type="application/ld+json">{"@context":"https://schema.org","@type":"Game","name":"المختبر الجنائي — ابنِ القضية من الأدلة، لا من التخمين","description":"تحدي تحقيق جنائي تفاعلي: مسرح جريمة، غرفة أدلة، خط زمني، وغرفة استنتاج — المطلوب ربط القرائن وبناء الرواية من الأدلة الفعلية لا تخمين المتهم.","url":"https://zivozone.com/rooms/forensic-lab/","image":"https://zivozone.com/assets/og-image.jpg","genre":"MysteryGame","publisher":{"@type":"Organization","name":"ZIVOZONE"},"inLanguage":"ar"}</script></head>
-<body class="zivo-seo-route">
-<div id="zivo-splash" class="zivo-splash" role="dialog" aria-modal="true" aria-label="ZIVOZONE">
-  <!-- V1230.184 — entry banner = the owner's key-art. The stage is sized like background-size:cover so the real
-       (transparent) enter button always sits exactly over the art's baked "ادخل" button; non-Arabic languages get a live label. -->
-  <div class="zivo-splash-stage">
-    <picture><source media="(max-width:700px)" srcset="/assets/arcade/entry-hero-m.webp"><img class="zivo-splash-art" src="/assets/arcade/entry-hero.webp" alt="" width="1600" height="900" decoding="async" fetchpriority="high"></picture>
-    <h1 class="zivo-sr">ZIVOZONE</h1>
-    <button type="button" class="zivo-splash-enter-btn" data-action="enter-site" data-i18n-aria-label="splashEnterAria" aria-label="ادخل الموقع"><span class="zivo-splash-enter-lbl" data-i18n="splashEnter">ادخل</span></button>
-  </div>
-</div>
-<script>(function(){try{if(sessionStorage.getItem('zivo_splash_seen')==='1'){var s=document.getElementById('zivo-splash');if(s)s.style.display='none'}}catch(e){}})();</script>
+     just CSS alongside it instead of upfront. See room-loader.js's header for the full design. --><style>body.zivo-seo-route>main>#zivo-seo-room{display:block;max-width:900px;margin:110px auto 60px;padding:28px}body.zivo-seo-route .zivo-seo-cta{display:inline-block;margin-top:18px}</style><script type="application/ld+json">{"@context":"https://schema.org","@type":"Game","name":"المختبر الجنائي — ابنِ القضية من الأدلة، لا من التخمين","description":"تحدي تحقيق جنائي تفاعلي: مسرح جريمة، غرفة أدلة، خط زمني، وغرفة استنتاج — المطلوب ربط القرائن وبناء الرواية من الأدلة الفعلية لا تخمين المتهم.","url":"https://zivozone.com/rooms/forensic-lab/","image":"https://zivozone.com/assets/og-image.jpg","genre":"MysteryGame","publisher":{"@type":"Organization","name":"ZIVOZONE"},"inLanguage":"ar"}</script><style id="zv-scroll">html,body{height:auto;min-height:100%}body.zivo-seo-route{overflow:visible}</style></head>
+<body class="zivo-seo-route"><script>window.__ZIVO_SKIP_ONBOARDING=true</script>
+
 <noscript><div style="padding:24px;text-align:center;color:#fff;background:#05060b">ZIVOZONE يحتاج إلى تفعيل JavaScript. / ZIVOZONE requires JavaScript.</div></noscript>
 <div id="app-loader" class="loader"><div class="loader-logo">Z</div><strong>ZIVOZONE</strong><span data-i18n="loader">جاري تجهيز عالمك...</span></div>
 <!-- V1230.169 — left-sidebar nav + restructured header shell (structure-only phase: see the
@@ -229,7 +220,18 @@
       <p>تدخل مسرح الجريمة، تفتح سجل الأدلة، تصنّف كل قرينة وتربطها بخط زمني متماسك قبل أن تصل إلى غرفة الاستنتاج. الاستنتاج الأقوى هو الذي يفسّر كل الأدلة دون قفزات منطقية — لا الذي يخمّن المتهم مباشرة.</p>
       <h2>ما تتعلمه</h2>
       <p>أن الدليل يحتاج سياقًا، وأن خط الزمن قد يكشف تناقض الروايات — مهارة تحليل حقيقية ملبوسة بقالب تحدٍ تفاعلي.</p>
-    </section><p><a class="btn" href="/">العودة إلى الصفحة الرئيسية لـ ZIVOZONE</a></p></article>
+    <!--zv-guide--><h2>كيف يفكّر المحقق</h2>
+<p>المحقق الجيد لا يبدأ بسؤال «من الفاعل؟»، بل بسؤال «ماذا حدث؟». هذا الترتيب مهم، لأن من يختار متهماً في البداية يبدأ دون أن يشعر بالبحث عمّا يؤيد اختياره ويتجاهل ما يعارضه. يسمى هذا الخطأ «الانحياز التأكيدي»، وهو من أشهر أسباب القرارات الخاطئة.</p>
+<h2>الفرق بين الدليل والاستنتاج</h2>
+<p>«الأرض مبللة قرب النافذة» دليل، لأنه شيء تراه. أما «دخل شخص من النافذة» فهو استنتاج، وقد يكون السبب مطراً أو كوباً انسكب. اكتب الأدلة في جهة والاستنتاجات في جهة أخرى، ولا تنقل أي جملة بينهما قبل أن يدعمها دليل ثانٍ.</p>
+<h2>ابنِ خطاً زمنياً</h2>
+<ul><li>ابدأ بالأوقات المؤكدة، مثل وقت تسجيل كاميرا أو مكالمة.</li><li>ضع أقوال الشهود بعدها، واكتب بجانب كل قول هل يؤيده دليل أم لا.</li><li>ابحث عن الفجوات: أين كان كل شخص في الوقت الذي لا نعرف عنه شيئاً؟</li><li>إذا تعارض قولان فلا يعني ذلك أن أحدهما يكذب. قد يخطئ الشاهد الصادق في الوقت أو في الترتيب.</li></ul>
+<h2>مثال قصير</h2>
+<p>اختفت كعكة من مطبخ بين الساعة الرابعة والخامسة. سامي يقول إنه كان في الخارج، وعلى حذائه طين جديد. ليلى تقول إنها كانت تدرس، وعلى كمّها أثر سكر ناعم.</p>
+<p>الطين يؤيد قول سامي، لكنه لا يثبت أنه بقي خارج البيت طوال الساعة. والسكر يربط ليلى بالمطبخ، لكنه لا يخبرنا متى دخلت. الاستنتاج الصحيح هنا هو سؤال جديد: متى وُضع السكر على الكعكة؟ إذا كان ذلك بعد الرابعة، يصبح الأثر أقوى بكثير.</p>
+<h2>أخطاء شائعة</h2>
+<ul><li>الاعتماد على دليل واحد قوي وترك بقية الأدلة.</li><li>اختيار القصة الأكثر إثارة بدل القصة التي تفسّر كل شيء.</li><li>نسيان سؤال: ما الدليل الذي كنت سأتوقعه لو كان رأيي خاطئاً؟</li></ul>
+<p>القضايا في هذه الغرفة خيالية ومكتوبة للتسلية وتدريب التفكير، ولا تمثّل إجراءات التحقيق الرسمية. وإذا أحببت هذا النوع من التفكير فجرّب <a href="/rooms/puzzle-room/">غرفة الألغاز</a>.</p><!--/zv-guide--></section><p><a class="btn" href="/">العودة إلى الصفحة الرئيسية لـ ZIVOZONE</a></p></article>
 </main>
 </div>
 <footer class="footer"><strong>ZIVOZONE</strong><span id="footer-tagline" data-i18n="footerTagline">Built for the next generation.</span><a class="zivo-footer-link" href="/#zivo-rooms-hub" data-i18n="footerRoomsLinks">استكشف كل الغرف والتحديات</a><a class="zivo-footer-link" href="/rooms/daily-challenge/" data-i18n="footerDailyChallenge">تحدي اليوم</a><a class="zivo-footer-link" href="/academy/" data-i18n="footerAcademy">أكاديمية ZIVOZONE</a><a class="zivo-footer-link" href="/terms/" data-i18n="footerTerms">الشروط والاستخدام</a><a class="zivo-footer-link" href="/privacy/" data-i18n="footerPrivacy">سياسة الخصوصية</a><button id="zivo-consent-footer" class="zivo-footer-link" type="button" data-i18n="footerConsent">إعدادات الخصوصية</button><small class="zivo-footer-rights" data-i18n="footerRights">© 2026 ZIVOZONE. جميع الحقوق محفوظة.</small></footer>

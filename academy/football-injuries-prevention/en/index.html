@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<script>try{localStorage.setItem('zivozone_language_v1','en')}catch(_){}</script>
+<!-- V1230.91 — firebase.json rewrites /challenges/**, /stories and /health(/**) straight to THIS
+     file (SPA fallback, no per-route prerendered copy), so the browser's address bar still shows the
+     deeper path (e.g. /challenges/football) while this exact HTML is served. Every local asset below
+     is a RELATIVE path (dist/app.bundle.js, not /dist/app.bundle.js), so without a <base>, the browser
+     resolves them against that deeper path instead of the site root — e.g. /challenges/dist/
+     app.bundle.js, which 404s, which breaks the whole app before it can even boot. The per-language
+     homepages and prerendered story/room pages already learned this the hard way and each carry their
+     own <base href="/">; this file is the one actual destination of those SPA-fallback rewrites and
+     was the one page still missing it, silently breaking every "share your score"-style deep link
+     (V1230.16) and the new "challenge a friend" duel links (V1230.91) for anyone who didn't already
+     have the site loaded. Harmless at the real root "/" itself — same resolution either way there. -->
+<base href="/">
+<!-- V1230.115 — Google AdSense site-verification tag. Pasted exactly as Google's own "Connect your
+     site" dashboard instructs (unconditional, every page), per the explicit choice to prioritize fast
+     AdSense verification over this site's usual GDPR-style consent gate for ad loading — see ads.js's
+     matching V1230.115 note, which removes that same gate from its own dynamic loader so every other
+     page on the site (stories, academy, rooms — everything that loads dist/app.bundle.js, i.e.
+     everywhere) behaves the same way as this literal tag, without needing this exact tag duplicated by
+     hand across 100+ individually-authored HTML files. -->
+<meta name="google-adsense-account" content="ca-pub-3509511160414409">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3509511160414409" crossorigin="anonymous"></script>
+<meta charset="utf-8"><!--zv-harden--><meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; form-action 'self'"><meta name="referrer" content="strict-origin-when-cross-origin"><script>try{if(top!==self&&top.location.hostname!==location.hostname)throw 0}catch(e){document.documentElement.style.display='none'}</script><!--/zv-harden-->
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="The most common injuries at each age, how to prevent them and the signs that need a doctor.">
+<meta name="theme-color" content="#05060b">
+<title>Football injuries: lowering the risk and what to do when one happens | ZIVOZONE</title>
+<link rel="canonical" href="https://zivozone.com/academy/football-injuries-prevention/en/">
+<link rel="alternate" hreflang="ar" href="https://zivozone.com/academy/football-injuries-prevention/">
+<link rel="alternate" hreflang="en" href="https://zivozone.com/academy/football-injuries-prevention/en/">
+<link rel="alternate" hreflang="x-default" href="https://zivozone.com/academy/football-injuries-prevention/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://zivozone.com/academy/football-injuries-prevention/en/">
+<meta property="og:title" content="Football injuries: lowering the risk and what to do when one happens">
+<meta property="og:description" content="The most common injuries at each age, how to prevent them and the signs that need a doctor.">
+<meta property="og:site_name" content="ZIVOZONE">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:image" content="https://zivozone.com/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="ZIVOZONE">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:image" content="https://zivozone.com/assets/og-image.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"ZIVOZONE","url":"https://zivozone.com/","inLanguage":["ar","en","zh","hi","es","fr","fa"],"description":"ZIVOZONE — games, challenges, sport and rooms in one place."}</script>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="assets/icons/zivo-192.png" type="image/png">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="assets/icons/zivo-192.png">
+<!-- V1230.64 — manifest.webmanifest already says display:"standalone" (full screen once installed),
+     but that property is an Android/Chrome thing; iOS Safari ignores the Web App Manifest entirely
+     for "Add to Home Screen" and needs its own proprietary tags instead, which this site never had.
+     Without apple-mobile-web-app-capable, an iPhone opens every page — even one launched from the
+     home-screen icon — inside ordinary Safari chrome (address bar, tab bar), never full screen. -->
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="ZIVOZONE">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!-- V1230.86 — dropped weight 500 from all three families: grepped every .css file in core/styles/
+     for font-weight usage and none use 500 (only 400 implicit, plus 600/700/800/900). Requesting a
+     weight no CSS rule ever selects doesn't cost bytes by itself (browsers only fetch a weight's
+     actual font file when some rendered text needs it), but it trims this stylesheet request and
+     keeps the family list honest about what's really used. -->
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Noto+Sans+SC:wght@400;700;900&family=Noto+Sans+Devanagari:wght@400;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="dist/styles/index.css?v=1230.276">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script>(function(){function r(){var e=document.getElementById("app-loader");if(e){e.classList.add("zivo-loader-released");e.classList.add("hidden");}}setTimeout(r,3500);window.addEventListener("load",r);window.addEventListener("error",r,{once:true});})();</script>
+<link rel="stylesheet" href="dist/styles/core.css?v=1230.276">
+<link rel="stylesheet" href="dist/styles/player-hub.css?v=1230.276">
+<!-- V1230.83 — forensic-case.css, puzzle-room.css, beauty-room.css, horror-room.css,
+     football-room.css and rooms.css used to load eagerly here (~290KB combined) on EVERY visit,
+     even for visitors who never open a single room. Each one is now injected on demand by
+     core/modules/runtime/room-loader.js (and challenges.js's loadForensicCore() for the forensic
+     case specifically) at the exact moment its room's JS is lazy-loaded — same trigger, same click,
+     just CSS alongside it instead of upfront. See room-loader.js's header for the full design. --><style>body.zivo-seo-route>main>#zivo-seo-story{display:block;max-width:900px;margin:110px auto 60px;padding:28px}body.zivo-seo-route>main>#zivo-academy-index{display:block;max-width:900px;margin:110px auto 60px;padding:28px}.zivo-academy-list{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:14px}.zivo-academy-list a{display:block;padding:16px 18px;border:1px solid rgba(255,255,255,.1);border-radius:14px;color:inherit;text-decoration:none}.zivo-academy-list a:hover{border-color:rgba(72,166,255,.4)}.zivo-academy-list small{display:block;color:#8b93a7;margin-top:4px}</style><script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Football injuries: lowering the risk and what to do when one happens","name":"Football injuries: lowering the risk and what to do when one happens","description":"The most common injuries at each age, how to prevent them and the signs that need a doctor.","url":"https://zivozone.com/academy/football-injuries-prevention/en/","image":"https://zivozone.com/assets/og-image.png","wordCount":528,"author":{"@type":"Organization","name":"ZIVOZONE"},"publisher":{"@type":"Organization","name":"ZIVOZONE"},"inLanguage":"en"}</script><style id="zv-scroll">html,body{height:auto;min-height:100%}body.zivo-seo-route{overflow:visible}</style></head>
+<body class="zivo-seo-route"><script>window.__ZIVO_SKIP_ONBOARDING=true</script>
+<noscript><div style="padding:24px;text-align:center;color:#fff;background:#05060b">ZIVOZONE يحتاج إلى تفعيل JavaScript. / ZIVOZONE requires JavaScript.</div></noscript>
+<div id="app-loader" class="loader"><div class="loader-logo">Z</div><strong>ZIVOZONE</strong><span data-i18n="loader">Preparing your world...</span></div>
+<!-- V1230.169 — left-sidebar nav + restructured header shell (structure-only phase: see the
+     module header comment in core/modules/runtime/app-shell.js's sidebar block for the full design.
+     Every pre-existing control below (audio-toggle, firebase-status, both language selects,
+     pwa-install-btn, zivo-profile-chip, login-btn, main-nav + its data-player-home link) keeps its
+     original id/class/data-action so no existing JS wiring breaks; .main-nav is now sidebar-duty-
+     redundant and hidden via CSS (desktop) while the sidebar covers wide screens, kept in the DOM
+     purely so #language-select-nav remains a real, functional element for app-shell.js's language
+     sync. The sidebar itself (#zivo-sidebar) is new: 9 items, each a data-sidebar action handled by
+     app-shell.js's delegated click listener, mapped to the closest real existing destination (no new
+     pages/sections were invented for this pass) — see that listener for the exact mapping. -->
+<nav id="zivo-sidebar" class="zivo-sidebar" aria-label="Open main menu" data-i18n-aria-label="sidebarMenuAria">
+  <a class="zivo-sidebar-brand" href="/" aria-label="ZIVOZONE"><span class="brand-mark">Z</span><span class="zivo-sidebar-brand-name">ZIVOZONE</span></a>
+  <div class="zivo-sidebar-items">
+    <div class="zsb-group" data-i18n="navMine">My account</div>
+    <button type="button" class="zivo-sidebar-item" data-sidebar="profile"><span class="zsb-icon" aria-hidden="true"><img class="zsb-img" src="/assets/icons-zivo/premium.webp" alt="" width="40" height="40" decoding="async" loading="lazy"></span><span class="zsb-label" data-i18n="sidebarProfile">Profile</span></button>
+    <button type="button" class="zivo-sidebar-item" data-sidebar="rewards"><span class="zsb-icon" aria-hidden="true"><img class="zsb-img" src="/assets/icons-zivo/gift2.webp" alt="" width="40" height="40" decoding="async" loading="lazy"></span><span class="zsb-label" data-i18n="sidebarRewards">Rewards</span></button>
+    <button type="button" class="zivo-sidebar-item" data-sidebar="share" data-share-site><span class="zsb-icon zsb-emoji" aria-hidden="true">📤</span><span class="zsb-label" data-i18n="shareSiteLabel">Share the site</span></button>
+    <button type="button" class="zivo-sidebar-item" data-sidebar="settings"><span class="zsb-icon" aria-hidden="true"><img class="zsb-img" src="/assets/icons-zivo/settings.webp" alt="" width="40" height="40" decoding="async" loading="lazy"></span><span class="zsb-label" data-i18n="sidebarSettings">Settings</span></button>
+  </div>
+</nav>
+<!-- V1230.172 — one faint, fixed, sitewide watermark of ZIVO behind every page (see
+     .zivo-watermark in index.css for why it never competes with real content). -->
+<div class="zivo-watermark" aria-hidden="true"></div>
+<div id="zivo-sidebar-backdrop" class="zivo-sidebar-backdrop" hidden></div>
+<header class="topbar">
+  <button id="zivo-sidebar-toggle" type="button" class="zivo-sidebar-toggle" aria-label="Open main menu" aria-expanded="false" data-i18n-aria-label="sidebarMenuAria"><span></span><span></span><span></span></button>
+  <a class="brand" href="/" aria-label="ZIVOZONE"><span class="brand-mark">Z</span><span class="brand-name">ZIVOZONE</span></a>
+  <button id="zivo-nav-toggle" type="button" aria-label="Menu" aria-expanded="false" hidden><span></span><span></span><span></span></button>
+  <div class="zivo-header-search">
+    <span class="zivo-header-search-icon" aria-hidden="true">🔍</span>
+    <input type="search" id="zivo-header-search-input" class="zivo-header-search-input" data-i18n-placeholder="headerSearchPlaceholder" placeholder="Search ZIVOZONE..." aria-label="Search ZIVOZONE..." data-i18n-aria-label="headerSearchPlaceholder">
+  </div>
+  <nav class="main-nav" aria-label="main navigation">
+    <label class="sr-only" for="language-select-nav">Language</label>
+    <select id="language-select-nav" class="nav-language-select" aria-label="Language">
+      <option value="ar">العربية</option>
+      <option value="en">English</option>
+    </select>
+  </nav>
+  <div class="top-actions">
+    <button id="zivo-notif-btn" class="icon-btn zivo-notif-btn" type="button" aria-label="Notifications" data-i18n-aria-label="notificationsAria">🔔<span id="zivo-notif-dot" class="zivo-notif-dot" hidden></span></button>
+    <button id="audio-toggle" class="icon-btn" type="button" aria-label="Sound">🔊</button><span id="firebase-status" class="firebase-status" title="Firebase">●</span>
+    <label class="sr-only" for="language-select">Language</label>
+    <select id="language-select" aria-label="Language">
+      <option value="ar">العربية</option>
+      <option value="en">English</option>
+    </select>
+    <button id="pwa-install-btn" class="btn btn-ghost" type="button" data-i18n="installApp" data-i18n-aria-label="installAppAria" hidden aria-label="Install the ZIVOZONE app on your device">⬇️ Install app</button>
+    <!-- V1230.116 — professional top-bar identity for a logged-in player: avatar + "Hi, {name} ✨"
+         greeting, replacing the old plan of squeezing "👤 Name" into #login-btn's 100-125px-wide
+         button (see index.css's #login-btn media-query history). #login-btn itself is untouched and
+         still used as-is for guests and for the admin account; this chip is shown only in between
+         (populated/toggled by app-shell.js's profile(), reusing the same live player name it already
+         read for #login-btn). data-action="login" reuses the existing account-route click wiring.
+         V1230.169 — chip body now also carries a level/XP/coins meta row (.zprof-meta), filled by
+         app-shell.js's profile() from the same Player/economy state it already reads; purely visual,
+         no new state. -->
+    <button id="zivo-profile-chip" class="zivo-profile-chip" type="button" data-action="login" hidden>
+      <span class="zprof-avatar" id="zivo-profile-avatar">Z</span>
+      <span class="zprof-text">
+        <small class="zprof-greet" id="zivo-profile-greet">أهلاً،</small><b class="zprof-name" id="zivo-profile-name">ZIVO Player</b>
+        <span class="zprof-meta"><b class="zprof-level" id="zivo-profile-level">Lv 1</b><span class="zprof-xpbar"><i class="zprof-xpfill" id="zivo-profile-xpfill" style="width:0%"></i></span></span>
+      </span>
+    </button>
+    <button id="login-btn" class="btn btn-primary" data-i18n="login">🔐 Create account / Sign in</button>
+  </div>
+</header>
+<!-- V1230.169 — minimal settings panel for the sidebar's "⚙️ الإعدادات" item. These controls are
+     NEW elements (distinct ids) wired by app-shell.js to call the exact same changeLanguage()/audio
+     toggle logic the header's own controls already use, rather than moving those real header
+     elements out of the header — so both stay in sync and nothing in the existing header wiring is
+     touched. Reuses the .z101-overlay/.z101-modal classes already defined for economy.js's wallet
+     and earn-ZIVO panels, for a consistent look with zero new CSS needed for the modal shell itself. -->
+<div id="zivo-settings-modal" class="z101-overlay" aria-hidden="true">
+  <div class="z101-modal zivo-settings-card" role="dialog" aria-label="Settings" data-i18n-aria-label="settingsModalTitle">
+    <button type="button" class="z101-modal-close" aria-label="Close">×</button>
+    <h2 data-i18n="settingsModalTitle">Settings</h2>
+    <div class="zsp-row">
+      <label for="zivo-settings-lang" data-i18n="settingsLanguageLabel">Language</label>
+      <select id="zivo-settings-lang" aria-label="Language">
+        <option value="ar">العربية</option>
+        <option value="en">English</option>
+      </select>
+    </div>
+    <button type="button" id="zivo-settings-audio" class="btn btn-ghost zsp-toggle-btn"><span id="zivo-settings-audio-icon">🔊</span> <span data-i18n="settingsSoundLabel">Sound</span></button>
+    <button type="button" id="zivo-settings-install" class="btn btn-ghost zsp-toggle-btn" data-i18n="installApp" hidden>⬇️ Install app</button>
+  </div>
+</div>
+<main>
+<article id="zivo-seo-story" class="zivo-seo-story" itemscope itemtype="https://schema.org/Article"><header><span class="eyebrow">ZIVOZONE ACADEMY</span><h1 itemprop="headline">Football injuries: lowering the risk and what to do when one happens</h1><p class="muted" itemprop="description">The most common injuries at each age, how to prevent them and the signs that need a doctor.</p></header><section itemprop="articleBody"><p>This guide is organised by age, because what suits a seven-year-old does not suit a player of thirty. Go to the group you need, or read it all if you are a coach or parent.</p>
+<ul><li><a href="/academy/football-injuries-prevention/en/#b1">Little champions (6–8)</a></li><li><a href="/academy/football-injuries-prevention/en/#b2">Juniors (9–12)</a></li><li><a href="/academy/football-injuries-prevention/en/#b3">Growing teens (13–15)</a></li><li><a href="/academy/football-injuries-prevention/en/#b4">Young performers (16–18)</a></li><li><a href="/academy/football-injuries-prevention/en/#b5">Adult players (21–35)</a></li><li><a href="/academy/football-injuries-prevention/en/#b6">Veterans (36–60)</a></li></ul>
+<h2 id="b1">Little champions: ages 6 to 8</h2><p>At this age most injuries are simple falls and bruises. Best prevention: varied play, proper shoes, water and enough rest. Any blow to the head is taken seriously.</p>
+<h3>Warm up through play</h3><p>Five to ten minutes of light running, hopping and games is enough. Long stretching is not needed.</p>
+<h3>A knock to the head</h3><p>If a child is hit on the head and shows headache, dizziness, vomiting, unusual drowsiness or confusion, stop play at once and see a doctor. No return the same day.</p>
+<h3>Heat and water</h3><p>Children suffer from heat faster. Regular water breaks, and avoid hard training in midday heat.</p>
+<h3>Notes for each age</h3><ul><li>At six: varied free play, comfortable shoes and water. Bruises are normal.</li><li>At seven: no heavy training. Teach him to tell the coach about any pain.</li><li>At eight: vary sports. Early specialisation raises overuse injuries.</li></ul>
+<p><strong>Today: check that your shoes fit and do not squeeze your toes.</strong></p>
+<h2 id="b2">Juniors: ages 9 to 12</h2><p>With growth, bone growth plates are temporarily weaker than ligaments, so heel and knee pain appears. Prevention is gradual loading, FIFA 11+ and rest.</p>
+<h3>Common growth pains</h3><p>Pain below the kneecap (Osgood-Schlatter) and heel pain (Sever&#x27;s) are common now. They usually ease with less load and rest. If pain wakes you at night or causes a limp see a doctor.</p>
+<h3>The hours rule</h3><p>Weekly sport hours should not greatly exceed your age in years. Overuse injuries rise with too much load.</p>
+<h3>Heading</h3><p>Major federations recommend no heading training for children under about 12, introducing it gradually afterwards with soft balls.</p>
+<h3>Notes for each age</h3><ul><li>At nine: a regular playful warm-up; heading is not appropriate yet.</li><li>At ten: watch heel and knee pain. Reducing load beats ignoring pain.</li><li>At eleven: start FIFA 11+ twice weekly.</li><li>At twelve: heading gradually with soft balls. Watch for the start of the growth spurt.</li></ul>
+<p><strong>Today: do 30 seconds of single-leg balance on each foot.</strong></p>
+<h2 id="b3">Growing teens: ages 13 to 15</h2><p>The growth spurt makes the body less coordinated and raises injury risk. Reduce load during fast growth and focus on strength and balance.</p>
+<h3>FIFA 11+ programme</h3><p>A warm-up of about 20 minutes that trials found reduces injuries notably when done at least twice a week.</p>
+<h3>Ankle and knee</h3><p>Ankle sprain is the commonest. After injury: rest, cooling, light compression and elevation. If you cannot bear weight or swelling is severe you need imaging.</p>
+<h3>Head and concussion</h3><p>Concussion does not require loss of consciousness. If suspected: remove the player, and no return before medical assessment and a graded return.</p>
+<h3>Notes for each age</h3><ul><li>At thirteen: lower load during fast growth and focus on balance.</li><li>At fourteen: concussion is serious. No return before assessment.</li><li>At fifteen: introduce Nordic curls gradually to protect the hamstring.</li></ul>
+<p><strong>Today: do the full FIFA 11+ warm-up before training.</strong></p>
+<h2 id="b4">Young performers: ages 16 to 18</h2><p>Stronger, faster players face more knee and hamstring injuries. Neuromuscular strength, sleep and gradual loading are the best prevention.</p>
+<h3>Hamstring</h3><p>The most common in football. The Nordic hamstring exercise reduces the risk according to reviews. Introduce it gradually and supervised.</p>
+<h3>ACL</h3><p>Girls are at higher risk. Landing technique and thigh and glute strength reduce it. A sudden &quot;pop&quot; with fast swelling needs a doctor.</p>
+<h3>Return to play</h3><p>Do not return just because pain has gone. Regain strength, range and confidence in steps: walk, jog, train, then match.</p>
+<h3>Notes for each age</h3><ul><li>At sixteen: landing drills protect the ACL, especially for girls.</li><li>At seventeen: under 8 hours sleep raises injury risk. Sleep more.</li><li>At eighteen: do not play injured to prove yourself. A rushed return costs more.</li></ul>
+<p><strong>Today: three sets of two-foot landings with soft knees that do not cave inward.</strong></p>
+<h2 id="b5">Adult players: ages 21 to 35</h2><p>Injuries now come mostly from overload, fatigue and rushed returns. Consistency and progression beat intensity.</p>
+<h3>Load progression</h3><p>Do not jump your weekly load. Add a little at a time and keep a rest day.</p>
+<h3>First aid</h3><p>First hours: protect, relative rest, cooling, compression and elevation, avoiding alcohol, heat and hard massage. After a few days begin gentle movement. Severe pain or deformity needs a hospital.</p>
+<h3>Cold and heat</h3><p>Cooling eases pain briefly but there is no strong proof it speeds healing. Appropriate early movement matters more.</p>
+<h3>Notes for each age</h3><ul><li>At twenty-one: gradual weekly load and strength twice a week.</li><li>At twenty-four: do not ignore recurring tendon pain.</li><li>At twenty-seven: a full warm-up even for a friendly.</li><li>At thirty: recovery is slightly slower. Add a rest day.</li><li>At thirty-three: make mobility work a fixed part.</li></ul>
+<p><strong>Today: spend 10 minutes on glute and hamstring strength.</strong></p>
+<h2 id="b6">Veterans: ages 36 to 60</h2><p>Tendons stiffen and recovery slows, so longer warm-ups, progression and rest matter. After 35 have your heart checked before intense sport.</p>
+<h3>Heart first</h3><p>Chest pain or pressure, unusual breathlessness, palpitations, dizziness or fainting on exertion mean stop and see a doctor at once. Check pressure, sugar and lipids, and an ECG when indicated.</p>
+<h3>Achilles and muscles</h3><p>Slow loaded calf work protects tendons. Avoid sudden sprints after a long break.</p>
+<h3>Knees and joints</h3><p>Regular movement helps joints and does not itself cause arthritis. Thigh strength and healthy weight protect the knee.</p>
+<h3>Notes for each age</h3><ul><li>At thirty-six: check heart, pressure and sugar before intense sport.</li><li>At thirty-nine: return gradually after any break; do not restart where you left off.</li><li>At forty-two: Achilles and hamstring are more vulnerable. Warm up longer.</li><li>At forty-five: pick good surfaces and shock-absorbing shoes.</li><li>At forty-eight: chest pain on exertion is never ignored.</li><li>At fifty-one: balance work prevents falls and protects joints.</li><li>At fifty-four: ease off hard surfaces and add muscle strength.</li><li>At fifty-seven: walking and swimming are great rest-day alternatives.</li><li>At sixty: consult your doctor before any new programme; light daily movement is best.</li></ul>
+<p><strong>Today: if over 35 and no heart check for years, book an appointment.</strong></p>
+<h2>Myth or fact?</h2>
+<h3>Long static stretching before a match prevents injury</h3><p><strong>Myth.</strong> Evidence favours dynamic warm-ups like FIFA 11+ over long static stretching, which may briefly reduce power.</p>
+<h3>The FIFA 11+ programme reduces injuries</h3><p><strong>Fact.</strong> Trials and reviews have shown notable reductions with regular adherence.</p>
+<h3>&quot;Play through the pain&quot; is the best treatment</h3><p><strong>Myth.</strong> Pain is a signal. Playing through sharp pain can turn a minor injury into a major one. Mild muscle soreness differs from sharp joint pain.</p>
+<h3>Concussion only happens with loss of consciousness</h3><p><strong>Myth.</strong> Most concussions happen without loss of consciousness. Headache, dizziness or confusion are reason enough to stop.</p>
+<h3>Heading is safe for children without limits</h3><p><strong>Myth.</strong> That is why federations recommend avoiding heading training for under-12s and introducing it gradually.</p>
+<h3>Growth pains mean the child must stop playing forever</h3><p><strong>Myth.</strong> Usually temporarily reducing load and suitable exercise is enough. It improves when growth finishes.</p>
+<h3>Ice heals an injury quickly</h3><p><strong>Partly true.</strong> Ice relieves pain only. Evidence that it speeds healing is weak, and early appropriate movement matters.</p>
+<h3>Sport after 40 is always dangerous to the heart</h3><p><strong>Myth.</strong> Regular activity protects the heart. Risk comes from sudden intense starts without checks. Get checked and begin gradually.</p>
+<h3>A young boy needs no rest as long as he is young</h3><p><strong>Myth.</strong> Children need weekly rest and periods without organised sport to reduce overuse injuries and burnout.</p>
+<h2>Sources</h2><ul dir="ltr"><li>FIFA Medical: FIFA 11+ programme and Nordic hamstring evidence (Soligard et al., BMJ 2008)</li><li>IOC consensus statements on youth athletic development and concussion in sport (Amsterdam 2022)</li><li>American Academy of Pediatrics: Overuse injuries and sports specialisation in children</li><li>The Football Association: concussion and heading guidance in youth football</li></ul>
+<p class="muted">This is general educational information and does not replace a doctor, physiotherapist or dietitian. For lasting pain or any health condition, see a professional.</p><h2>Read next</h2><ul><li><a href="/academy/return-from-football-injury/en/">Coming back to football after injury: stages and mistakes</a></li><li><a href="/academy/football-psychology/en/">Football psychology: motivation and match routines</a></li><li><a href="/academy/football-confidence/en/">How does a footballer build confidence?</a></li></ul></section><p><a class="btn btn-primary" href="/academy/en/">All Academy articles</a> &nbsp; <a class="btn" href="/">Back to ZIVOZONE</a></p></article>
+</main>
+</div>
+<footer class="footer"><strong>ZIVOZONE</strong><span id="footer-tagline" data-i18n="footerTagline">Built for the next generation.</span><a class="zivo-footer-link" href="/#zivo-rooms-hub" data-i18n="footerRoomsLinks">Explore all rooms &amp; challenges</a><a class="zivo-footer-link" href="/rooms/daily-challenge/" data-i18n="footerDailyChallenge">Today&#039;s Challenge</a><a class="zivo-footer-link" href="/academy/" data-i18n="footerAcademy">ZIVOZONE Academy</a><a class="zivo-footer-link" href="/lineups/" data-i18n="footerLineups">Formations guide</a><a class="zivo-footer-link" href="/about/" data-i18n="footerAbout">About us</a><a class="zivo-footer-link" href="/contact/" data-i18n="footerContact">Contact us</a><a class="zivo-footer-link" href="/terms/" data-i18n="footerTerms">Terms of Use</a><a class="zivo-footer-link" href="/privacy/" data-i18n="footerPrivacy">Privacy Policy</a><button type="button" class="zivo-footer-link" data-share-site data-i18n="shareSiteLabel">Share the site</button><button id="zivo-consent-footer" class="zivo-footer-link" type="button" data-i18n="footerConsent">Privacy settings</button><small class="zivo-footer-rights" data-i18n="footerRights">© 2026 ZIVOZONE. All rights reserved. Copying or republishing this site&#039;s content or code without written permission is prohibited.</small></footer>
+<div id="modal-root" class="modal-root" aria-hidden="true"></div><div id="toast-container" class="toast-container" aria-live="polite"></div>
+<script>
+window.ZIVOZONE_FIREBASE_CONFIG={apiKey:'AIzaSyCHTz-ENxa930vgzKcHaH7Ybcax2R_024s',authDomain:'zivozone-fc6ed.firebaseapp.com',projectId:'zivozone-fc6ed',storageBucket:'zivozone-fc6ed.firebasestorage.app',messagingSenderId:'169366383094',appId:'1:169366383094:web:5875e8d24b1c543e4a7fd7',measurementId:'G-ZXW8LP39JY'};
+/* Optional secure backends. Leave blank until a server endpoint is deployed. */
+window.ZIVOZONE_GAME_RULES={questionSeconds:30,version:'V62-clean-engine'};
+// IMPORTANT: raw reCAPTCHA Enterprise SITE KEY only (no <script> tag).
+window.ZIVOZONE_SECURITY={appCheckSiteKey:'6LcDYbctAAAAAHJP_2BRgSXi3cnq1iKxCNTH1zBW'};
+/* Tips payments: fill both to switch on paid tips. paypalClientId = your PayPal app CLIENT ID (public). api = your payment worker address (https). Leave empty = paid cards show 'soon', nothing can be charged. */
+window.ZIVOZONE_TIPS=window.ZIVOZONE_TIPS||{paypalClientId:'',api:''};
+window.ZIVOZONE_AI_CONFIG={model:'gemini-3.5-flash-lite',dailyLimit:10};
+</script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-check-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+
+
+
+
+<script>
+/* ZIVOZONE V47 — runtime guard */
+(function(){
+  function release(){
+    var el=document.getElementById('app-loader');
+    if(el) el.classList.add('hidden');
+  }
+  window.addEventListener('error',function(e){
+    console.error('ZIVOZONE runtime error:',e.error||e.message);
+    release();
+  });
+  window.addEventListener('unhandledrejection',function(e){
+    console.error('ZIVOZONE promise error:',e.reason);
+    release();
+  });
+  setTimeout(release,1800);
+})();
+</script>
+<script>/* V1230.206 - room banners below the first screen load only when scrolled near (saves ~300KB for visitors who do not scroll) */(function(){var im=[].slice.call(document.querySelectorAll('img[data-src]'));function ld(i){var s=i.getAttribute('data-src');if(s){i.src=s;i.removeAttribute('data-src')}}if(!('IntersectionObserver'in window)){im.forEach(ld);return}var o=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){ld(e.target);o.unobserve(e.target)}})},{rootMargin:'250px 0px'});im.forEach(function(i){o.observe(i)})})();</script>
+<script data-bundle-loader>(function(){var V='?v=1230.276',K='zivozone_language_v1',L=['ar','en'],l;try{l=localStorage.getItem(K)}catch(e){}if(L.indexOf(l)<0){l='en';try{var p=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||''];for(var i=0;i<p.length;i++){var b=String(p[i]||'').toLowerCase().split('-')[0];if(L.indexOf(b)>-1){l=b;break}}}catch(e){}}var F=0;try{F=sessionStorage.getItem('zivo_full')==='1'}catch(e){}window.__zivoFullBundle=function(){try{if(!F){sessionStorage.setItem('zivo_full','1');location.reload()}}catch(e){}};document.write('<script src="/dist/app.'+(F?'bundle':l)+'.js'+V+'" onerror="__zivoFullBundle()"><\/script>')})();</script>
+
+
+
+
+<script>if("serviceWorker" in navigator){window.addEventListener("load",()=>navigator.serviceWorker.register("/sw.js",{scope:"/"}).catch(e=>console.warn("ZIVOZONE SW:",e)));}</script>
+
+
+
+
+
+</body>
+</html>

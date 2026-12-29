@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<!-- V1230.91 — firebase.json rewrites /challenges/**, /stories and /health(/**) straight to THIS
+     file (SPA fallback, no per-route prerendered copy), so the browser's address bar still shows the
+     deeper path (e.g. /challenges/football) while this exact HTML is served. Every local asset below
+     is a RELATIVE path (dist/app.bundle.js, not /dist/app.bundle.js), so without a <base>, the browser
+     resolves them against that deeper path instead of the site root — e.g. /challenges/dist/
+     app.bundle.js, which 404s, which breaks the whole app before it can even boot. The per-language
+     homepages and prerendered story/room pages already learned this the hard way and each carry their
+     own <base href="/">; this file is the one actual destination of those SPA-fallback rewrites and
+     was the one page still missing it, silently breaking every "share your score"-style deep link
+     (V1230.16) and the new "challenge a friend" duel links (V1230.91) for anyone who didn't already
+     have the site loaded. Harmless at the real root "/" itself — same resolution either way there. -->
+<base href="/">
+<!-- V1230.115 — Google AdSense site-verification tag. Pasted exactly as Google's own "Connect your
+     site" dashboard instructs (unconditional, every page), per the explicit choice to prioritize fast
+     AdSense verification over this site's usual GDPR-style consent gate for ad loading — see ads.js's
+     matching V1230.115 note, which removes that same gate from its own dynamic loader so every other
+     page on the site (stories, academy, rooms — everything that loads dist/app.bundle.js, i.e.
+     everywhere) behaves the same way as this literal tag, without needing this exact tag duplicated by
+     hand across 100+ individually-authored HTML files. -->
+<meta name="google-adsense-account" content="ca-pub-3509511160414409">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3509511160414409" crossorigin="anonymous"></script>
+<meta charset="utf-8"><!--zv-harden--><meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; form-action 'self'"><meta name="referrer" content="strict-origin-when-cross-origin"><script>try{if(top!==self&&top.location.hostname!==location.hostname)throw 0}catch(e){document.documentElement.style.display='none'}</script><!--/zv-harden-->
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="أكثر الإصابات شيوعاً في كل عمر، وطرق الوقاية، والعلامات التي تحتاج إلى طبيب.">
+<meta name="theme-color" content="#05060b">
+<title>إصابات كرة القدم: كيف تقلل خطرها وماذا تفعل عند حدوثها؟ | ZIVOZONE</title>
+<link rel="canonical" href="https://zivozone.com/academy/football-injuries-prevention/">
+<link rel="alternate" hreflang="ar" href="https://zivozone.com/academy/football-injuries-prevention/">
+<link rel="alternate" hreflang="en" href="https://zivozone.com/academy/football-injuries-prevention/en/">
+<link rel="alternate" hreflang="x-default" href="https://zivozone.com/academy/football-injuries-prevention/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://zivozone.com/academy/football-injuries-prevention/">
+<meta property="og:title" content="إصابات كرة القدم: كيف تقلل خطرها وماذا تفعل عند حدوثها؟">
+<meta property="og:description" content="أكثر الإصابات شيوعاً في كل عمر، وطرق الوقاية، والعلامات التي تحتاج إلى طبيب.">
+<meta property="og:site_name" content="ZIVOZONE">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:image" content="https://zivozone.com/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="ZIVOZONE">
+<meta property="og:locale" content="ar_AR">
+<meta name="twitter:image" content="https://zivozone.com/assets/og-image.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"ZIVOZONE","url":"https://zivozone.com/","inLanguage":["ar","en","zh","hi","es","fr","fa"],"description":"ZIVOZONE — games, challenges, sport and rooms in one place."}</script>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="assets/icons/zivo-192.png" type="image/png">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="assets/icons/zivo-192.png">
+<!-- V1230.64 — manifest.webmanifest already says display:"standalone" (full screen once installed),
+     but that property is an Android/Chrome thing; iOS Safari ignores the Web App Manifest entirely
+     for "Add to Home Screen" and needs its own proprietary tags instead, which this site never had.
+     Without apple-mobile-web-app-capable, an iPhone opens every page — even one launched from the
+     home-screen icon — inside ordinary Safari chrome (address bar, tab bar), never full screen. -->
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="ZIVOZONE">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!-- V1230.86 — dropped weight 500 from all three families: grepped every .css file in core/styles/
+     for font-weight usage and none use 500 (only 400 implicit, plus 600/700/800/900). Requesting a
+     weight no CSS rule ever selects doesn't cost bytes by itself (browsers only fetch a weight's
+     actual font file when some rendered text needs it), but it trims this stylesheet request and
+     keeps the family list honest about what's really used. -->
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Noto+Sans+SC:wght@400;700;900&family=Noto+Sans+Devanagari:wght@400;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="dist/styles/index.css?v=1230.276">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script>(function(){function r(){var e=document.getElementById("app-loader");if(e){e.classList.add("zivo-loader-released");e.classList.add("hidden");}}setTimeout(r,3500);window.addEventListener("load",r);window.addEventListener("error",r,{once:true});})();</script>
+<link rel="stylesheet" href="dist/styles/core.css?v=1230.276">
+<link rel="stylesheet" href="dist/styles/player-hub.css?v=1230.276">
+<!-- V1230.83 — forensic-case.css, puzzle-room.css, beauty-room.css, horror-room.css,
+     football-room.css and rooms.css used to load eagerly here (~290KB combined) on EVERY visit,
+     even for visitors who never open a single room. Each one is now injected on demand by
+     core/modules/runtime/room-loader.js (and challenges.js's loadForensicCore() for the forensic
+     case specifically) at the exact moment its room's JS is lazy-loaded — same trigger, same click,
+     just CSS alongside it instead of upfront. See room-loader.js's header for the full design. --><style>body.zivo-seo-route>main>#zivo-seo-story{display:block;max-width:900px;margin:110px auto 60px;padding:28px}body.zivo-seo-route>main>#zivo-academy-index{display:block;max-width:900px;margin:110px auto 60px;padding:28px}.zivo-academy-list{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:14px}.zivo-academy-list a{display:block;padding:16px 18px;border:1px solid rgba(255,255,255,.1);border-radius:14px;color:inherit;text-decoration:none}.zivo-academy-list a:hover{border-color:rgba(72,166,255,.4)}.zivo-academy-list small{display:block;color:#8b93a7;margin-top:4px}</style><script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"إصابات كرة القدم: كيف تقلل خطرها وماذا تفعل عند حدوثها؟","name":"إصابات كرة القدم: كيف تقلل خطرها وماذا تفعل عند حدوثها؟","description":"أكثر الإصابات شيوعاً في كل عمر، وطرق الوقاية، والعلامات التي تحتاج إلى طبيب.","url":"https://zivozone.com/academy/football-injuries-prevention/","image":"https://zivozone.com/assets/og-image.png","wordCount":408,"author":{"@type":"Organization","name":"ZIVOZONE"},"publisher":{"@type":"Organization","name":"ZIVOZONE"},"inLanguage":"ar"}</script><style id="zv-scroll">html,body{height:auto;min-height:100%}body.zivo-seo-route{overflow:visible}</style></head>
+<body class="zivo-seo-route"><script>window.__ZIVO_SKIP_ONBOARDING=true</script>
+<noscript><div style="padding:24px;text-align:center;color:#fff;background:#05060b">ZIVOZONE يحتاج إلى تفعيل JavaScript. / ZIVOZONE requires JavaScript.</div></noscript>
+<div id="app-loader" class="loader"><div class="loader-logo">Z</div><strong>ZIVOZONE</strong><span data-i18n="loader">جاري تجهيز عالمك...</span></div>
+<!-- V1230.169 — left-sidebar nav + restructured header shell (structure-only phase: see the
+     module header comment in core/modules/runtime/app-shell.js's sidebar block for the full design.
+     Every pre-existing control below (audio-toggle, firebase-status, both language selects,
+     pwa-install-btn, zivo-profile-chip, login-btn, main-nav + its data-player-home link) keeps its
+     original id/class/data-action so no existing JS wiring breaks; .main-nav is now sidebar-duty-
+     redundant and hidden via CSS (desktop) while the sidebar covers wide screens, kept in the DOM
+     purely so #language-select-nav remains a real, functional element for app-shell.js's language
+     sync. The sidebar itself (#zivo-sidebar) is new: 9 items, each a data-sidebar action handled by
+     app-shell.js's delegated click listener, mapped to the closest real existing destination (no new
+     pages/sections were invented for this pass) — see that listener for the exact mapping. -->
+<nav id="zivo-sidebar" class="zivo-sidebar" aria-label="القائمة الرئيسية" data-i18n-aria-label="sidebarMenuAria">
+  <a class="zivo-sidebar-brand" href="/" aria-label="ZIVOZONE"><span class="brand-mark">Z</span><span class="zivo-sidebar-brand-name">ZIVOZONE</span></a>
+  <div class="zivo-sidebar-items">
+    <div class="zsb-group" data-i18n="navMine">حسابي ومكافآتي</div>
+    <button type="button" class="zivo-sidebar-item" data-sidebar="profile"><span class="zsb-icon" aria-hidden="true"><img class="zsb-img" src="/assets/icons-zivo/premium.webp" alt="" width="40" height="40" decoding="async" loading="lazy"></span><span class="zsb-label" data-i18n="sidebarProfile">الملف الشخصي</span></button>
+    <button type="button" class="zivo-sidebar-item" data-sidebar="rewards"><span class="zsb-icon" aria-hidden="true"><img class="zsb-img" src="/assets/icons-zivo/gift2.webp" alt="" width="40" height="40" decoding="async" loading="lazy"></span><span class="zsb-label" data-i18n="sidebarRewards">المكافآت</span></button>
+    <button type="button" class="zivo-sidebar-item" data-sidebar="share" data-share-site><span class="zsb-icon zsb-emoji" aria-hidden="true">📤</span><span class="zsb-label" data-i18n="shareSiteLabel">شارك الموقع</span></button>
+    <button type="button" class="zivo-sidebar-item" data-sidebar="settings"><span class="zsb-icon" aria-hidden="true"><img class="zsb-img" src="/assets/icons-zivo/settings.webp" alt="" width="40" height="40" decoding="async" loading="lazy"></span><span class="zsb-label" data-i18n="sidebarSettings">الإعدادات</span></button>
+  </div>
+</nav>
+<!-- V1230.172 — one faint, fixed, sitewide watermark of ZIVO behind every page (see
+     .zivo-watermark in index.css for why it never competes with real content). -->
+<div class="zivo-watermark" aria-hidden="true"></div>
+<div id="zivo-sidebar-backdrop" class="zivo-sidebar-backdrop" hidden></div>
+<header class="topbar">
+  <button id="zivo-sidebar-toggle" type="button" class="zivo-sidebar-toggle" aria-label="Menu" aria-expanded="false" data-i18n-aria-label="sidebarMenuAria"><span></span><span></span><span></span></button>
+  <a class="brand" href="/" aria-label="ZIVOZONE"><span class="brand-mark">Z</span><span class="brand-name">ZIVOZONE</span></a>
+  <button id="zivo-nav-toggle" type="button" aria-label="Menu" aria-expanded="false" hidden><span></span><span></span><span></span></button>
+  <div class="zivo-header-search">
+    <span class="zivo-header-search-icon" aria-hidden="true">🔍</span>
+    <input type="search" id="zivo-header-search-input" class="zivo-header-search-input" data-i18n-placeholder="headerSearchPlaceholder" placeholder="بحث في ZIVOZONE..." aria-label="بحث" data-i18n-aria-label="headerSearchPlaceholder">
+  </div>
+  <nav class="main-nav" aria-label="main navigation">
+    <label class="sr-only" for="language-select-nav">Language</label>
+    <select id="language-select-nav" class="nav-language-select" aria-label="Language">
+      <option value="ar">العربية</option>
+      <option value="en">English</option>
+    </select>
+  </nav>
+  <div class="top-actions">
+    <button id="zivo-notif-btn" class="icon-btn zivo-notif-btn" type="button" aria-label="Notifications" data-i18n-aria-label="notificationsAria">🔔<span id="zivo-notif-dot" class="zivo-notif-dot" hidden></span></button>
+    <button id="audio-toggle" class="icon-btn" type="button" aria-label="Sound">🔊</button><span id="firebase-status" class="firebase-status" title="Firebase">●</span>
+    <label class="sr-only" for="language-select">Language</label>
+    <select id="language-select" aria-label="Language">
+      <option value="ar">العربية</option>
+      <option value="en">English</option>
+    </select>
+    <button id="pwa-install-btn" class="btn btn-ghost" type="button" data-i18n="installApp" data-i18n-aria-label="installAppAria" hidden>⬇️ ثبّت التطبيق</button>
+    <!-- V1230.116 — professional top-bar identity for a logged-in player: avatar + "Hi, {name} ✨"
+         greeting, replacing the old plan of squeezing "👤 Name" into #login-btn's 100-125px-wide
+         button (see index.css's #login-btn media-query history). #login-btn itself is untouched and
+         still used as-is for guests and for the admin account; this chip is shown only in between
+         (populated/toggled by app-shell.js's profile(), reusing the same live player name it already
+         read for #login-btn). data-action="login" reuses the existing account-route click wiring.
+         V1230.169 — chip body now also carries a level/XP/coins meta row (.zprof-meta), filled by
+         app-shell.js's profile() from the same Player/economy state it already reads; purely visual,
+         no new state. -->
+    <button id="zivo-profile-chip" class="zivo-profile-chip" type="button" data-action="login" hidden>
+      <span class="zprof-avatar" id="zivo-profile-avatar">Z</span>
+      <span class="zprof-text">
+        <small class="zprof-greet" id="zivo-profile-greet">أهلاً،</small><b class="zprof-name" id="zivo-profile-name">ZIVO Player</b>
+        <span class="zprof-meta"><b class="zprof-level" id="zivo-profile-level">Lv 1</b><span class="zprof-xpbar"><i class="zprof-xpfill" id="zivo-profile-xpfill" style="width:0%"></i></span></span>
+      </span>
+    </button>
+    <button id="login-btn" class="btn btn-primary" data-i18n="login">🔐 إنشاء حساب / دخول</button>
+  </div>
+</header>
+<!-- V1230.169 — minimal settings panel for the sidebar's "⚙️ الإعدادات" item. These controls are
+     NEW elements (distinct ids) wired by app-shell.js to call the exact same changeLanguage()/audio
+     toggle logic the header's own controls already use, rather than moving those real header
+     elements out of the header — so both stay in sync and nothing in the existing header wiring is
+     touched. Reuses the .z101-overlay/.z101-modal classes already defined for economy.js's wallet
+     and earn-ZIVO panels, for a consistent look with zero new CSS needed for the modal shell itself. -->
+<div id="zivo-settings-modal" class="z101-overlay" aria-hidden="true">
+  <div class="z101-modal zivo-settings-card" role="dialog" aria-label="الإعدادات" data-i18n-aria-label="settingsModalTitle">
+    <button type="button" class="z101-modal-close" aria-label="Close">×</button>
+    <h2 data-i18n="settingsModalTitle">الإعدادات</h2>
+    <div class="zsp-row">
+      <label for="zivo-settings-lang" data-i18n="settingsLanguageLabel">اللغة</label>
+      <select id="zivo-settings-lang" aria-label="Language">
+        <option value="ar">العربية</option>
+        <option value="en">English</option>
+      </select>
+    </div>
+    <button type="button" id="zivo-settings-audio" class="btn btn-ghost zsp-toggle-btn"><span id="zivo-settings-audio-icon">🔊</span> <span data-i18n="settingsSoundLabel">الصوت</span></button>
+    <button type="button" id="zivo-settings-install" class="btn btn-ghost zsp-toggle-btn" data-i18n="installApp" hidden>⬇️ ثبّت التطبيق</button>
+  </div>
+</div>
+<main>
+<article id="zivo-seo-story" class="zivo-seo-story" itemscope itemtype="https://schema.org/Article"><header><span class="eyebrow">ZIVOZONE ACADEMY</span><h1 itemprop="headline">إصابات كرة القدم: كيف تقلل خطرها وماذا تفعل عند حدوثها؟</h1><p class="muted" itemprop="description">أكثر الإصابات شيوعاً في كل عمر، وطرق الوقاية، والعلامات التي تحتاج إلى طبيب.</p></header><section itemprop="articleBody"><p>هذا الدليل مقسّم حسب العمر، لأن ما يناسب طفلاً في السابعة لا يناسب لاعباً في الثلاثين. انتقل إلى الفئة التي تهمك، أو اقرأه كاملاً إذا كنت مدرباً أو من الأهل.</p>
+<ul><li><a href="/academy/football-injuries-prevention/#b1">أبطال صغار (6–8)</a></li><li><a href="/academy/football-injuries-prevention/#b2">ناشئون (9–12)</a></li><li><a href="/academy/football-injuries-prevention/#b3">مراهقون في مرحلة النمو (13–15)</a></li><li><a href="/academy/football-injuries-prevention/#b4">شباب على أبواب الاحتراف (16–18)</a></li><li><a href="/academy/football-injuries-prevention/#b5">لاعبون بالغون (21–35)</a></li><li><a href="/academy/football-injuries-prevention/#b6">الخبرة والعمر (36–60)</a></li></ul>
+<h2 id="b1">أبطال صغار: من 6 إلى 8 سنة</h2><p>في هذا العمر أغلب الإصابات سقطات وكدمات بسيطة. أفضل وقاية: لعب متنوع، أحذية مناسبة، ماء، وراحة كافية. وأي ضربة على الرأس تُؤخذ بجدية.</p>
+<h3>الإحماء بلعبة</h3><p>خمس إلى عشر دقائق من الجري الخفيف والقفز والألعاب تكفي. وليس مطلوباً إطالة طويلة.</p>
+<h3>ضربة الرأس</h3><p>إذا ضُرب رأس الطفل وظهر صداع أو دوخة أو قيء أو نعاس غير معتاد أو ارتباك، فيوقف اللعب فوراً ويراجَع الطبيب. لا يعود للملعب في اليوم نفسه.</p>
+<h3>الحرارة والماء</h3><p>الأطفال يتأثرون بالحرارة أسرع. استراحات ماء منتظمة، وتجنّب التمرين الشديد وقت الظهيرة الحارة.</p>
+<h3>ملاحظات لكل سنة</h3><ul><li>في السادسة: لعب حر متنوع وأحذية مريحة وماء. الكدمات عادية.</li><li>في السابعة: لا تدريب مكثف. علّمه إبلاغ المدرب عن أي ألم.</li><li>في الثامنة: نوّع الرياضات. تخصص مبكر يزيد إصابات الإفراط.</li></ul>
+<p><strong>اليوم: تأكد أن حذاءك مناسب لقدمك ولا يضغط على أصابعك.</strong></p>
+<h2 id="b2">ناشئون: من 9 إلى 12 سنة</h2><p>مع النمو تصبح مناطق نمو العظام أضعف مؤقتاً من الأربطة، لذلك يظهر ألم الكعب والركبة. الوقاية بالتدرج وتمارين FIFA 11+ والراحة.</p>
+<h3>آلام النمو الشائعة</h3><p>ألم أسفل الركبة (أوزغود-شلاتر) وألم الكعب (سيفر) شائعان في هذه المرحلة. يخف غالباً بتقليل الحمل والراحة. إن كان الألم يوقظك ليلاً أو يسبب عرجاً فاذهب للطبيب.</p>
+<h3>قاعدة الساعات</h3><p>عدد ساعات الرياضة الأسبوعية ينبغي ألا يزيد كثيراً عن عمرك بالسنوات، ولا يتجاوز ضعف ساعات اللعب الحر. الإصابات بالإفراط تزداد مع كثرة الحمل.</p>
+<h3>رأس الكرة</h3><p>توصي اتحادات كبرى بعدم تدريب ضرب الكرة بالرأس للأطفال دون 12 تقريباً، وبإدخاله تدريجياً بعد ذلك بكرات ناعمة.</p>
+<h3>ملاحظات لكل سنة</h3><ul><li>في التاسعة: إحماء لعبي ثابت، ورأس الكرة غير مناسب بعد.</li><li>في العاشرة: راقب آلام الكعب والركبة. تقليل الحمل أفضل من تجاهل الألم.</li><li>في الحادية عشرة: ابدأ FIFA 11+ مرتين أسبوعياً.</li><li>في الثانية عشرة: رأس الكرة تدريجياً وبكرات ناعمة. وانتبه لبداية طفرة النمو.</li></ul>
+<p><strong>اليوم: نفّذ تمرين توازن على قدم واحدة 30 ثانية لكل قدم.</strong></p>
+<h2 id="b3">مراهقون في مرحلة النمو: من 13 إلى 15 سنة</h2><p>طفرة النمو تجعل الجسم أقل تناسقاً ويزيد خطر الإصابة. خفّف الحمل عند النمو السريع وركّز على القوة والتوازن.</p>
+<h3>برنامج FIFA 11+</h3><p>برنامج إحماء مدته نحو 20 دقيقة وأظهرت دراسات تجريبية أنه يقلل الإصابات بنسب ملحوظة عند الالتزام به مرتين أسبوعياً على الأقل.</p>
+<h3>الكاحل والركبة</h3><p>التواء الكاحل هو الأشيع. بعد الإصابة: راحة وتبريد وضغط خفيف ورفع. وإن لم تستطع الوقوف على القدم أو كان هناك تورم شديد فتحتاج تصويراً.</p>
+<h3>الرأس والارتجاج</h3><p>الارتجاج لا يحتاج فقدان وعي. عند الشك: أخرج اللاعب، ولا عودة قبل تقييم طبي وبرنامج عودة تدريجي.</p>
+<h3>ملاحظات لكل سنة</h3><ul><li>في الثالثة عشرة: خفّف الحمل خلال النمو السريع، وركّز على التوازن.</li><li>في الرابعة عشرة: الارتجاج جدي. لا عودة قبل تقييم.</li><li>في الخامسة عشرة: تمرين Nordic تدريجياً لحماية العضلة الخلفية.</li></ul>
+<p><strong>اليوم: نفّذ إحماء FIFA 11+ كاملاً قبل التمرين.</strong></p>
+<h2 id="b4">شباب على أبواب الاحتراف: من 16 إلى 18 سنة</h2><p>اللاعب الأقوى والأسرع أكثر عرضة لإصابات الركبة والأوتار الخلفية. القوة العصبية العضلية والنوم والتحميل التدريجي أفضل وقاية.</p>
+<h3>العضلة الخلفية</h3><p>الأكثر شيوعاً في كرة القدم. تمرين Nordic hamstring يقلل الخطر بحسب مراجعات علمية. مارسه تدريجياً وبإشراف.</p>
+<h3>الرباط الصليبي</h3><p>الفتيات أكثر عرضة. تمارين الهبوط الصحيح وقوة الفخذ والأرداف تقلل الخطر. الصوت المفاجئ «طقة» مع تورم سريع يستوجب طبيباً.</p>
+<h3>العودة للملعب</h3><p>لا عودة بمجرد زوال الألم. تحتاج استعادة القوة والمدى والثقة بخطوات: مشي، جري، تمرين، ثم مباراة.</p>
+<h3>ملاحظات لكل سنة</h3><ul><li>في السادسة عشرة: تمارين الهبوط لحماية الرباط الصليبي، خصوصاً للفتيات.</li><li>في السابعة عشرة: النوم أقل من 8 ساعات يزيد الإصابة. نم أكثر.</li><li>في الثامنة عشرة: لا تلعب مصاباً لتثبت نفسك. العودة المتسرعة تكلفك أكثر.</li></ul>
+<p><strong>اليوم: ثلاث مجموعات هبوط على قدمين بركبتين مرنتين وغير منحنيتين للداخل.</strong></p>
+<h2 id="b5">لاعبون بالغون: من 21 إلى 35 سنة</h2><p>الإصابات الآن غالباً من الحمل الزائد والإرهاق والعودة المتسرعة. الاستمرارية والتدرج أهم من الشدة.</p>
+<h3>زيادة الحمل</h3><p>لا تزد حملك الأسبوعي بقفزات كبيرة. أضف قليلاً تدريجياً، واترك يوم راحة.</p>
+<h3>الإسعاف الأولي</h3><p>في أول ساعات: حماية ثم راحة نسبية وتبريد وضغط ورفع، وتجنب الكحول والحرارة والتدليك القوي. وبعد أيام ابدأ الحركة الخفيفة. أي ألم شديد أو تشوه يحتاج مستشفى.</p>
+<h3>الأمور الباردة والساخنة</h3><p>التبريد يخفف الألم مؤقتاً، لكن لا يسرّع الشفاء بدليل قوي. الحركة المبكرة المناسبة أهم.</p>
+<h3>ملاحظات لكل سنة</h3><ul><li>في الحادية والعشرين: الحمل الأسبوعي تدريجي وتمارين القوة مرتين أسبوعياً.</li><li>في الرابعة والعشرين: لا تتجاهل ألم الوتر الذي يتكرر.</li><li>في السابعة والعشرين: إحماء كامل حتى للمباراة الودية.</li><li>في الثلاثين: التعافي أبطأ قليلاً. أضف يوم راحة.</li><li>في الثالثة والثلاثين: اجعل الإطالة والحركية جزءاً ثابتاً.</li></ul>
+<p><strong>اليوم: خصص 10 دقائق لتمارين قوة الأرداف والفخذ الخلفي.</strong></p>
+<h2 id="b6">الخبرة والعمر: من 36 إلى 60 سنة</h2><p>الأوتار تتيبّس والتعافي أبطأ، لذلك الإحماء الأطول والتدرج والراحة مهمة. وبعد الخامسة والثلاثين افحص القلب قبل الرياضة الشديدة.</p>
+<h3>القلب أولاً</h3><p>ألم أو ضغط في الصدر، ضيق نفس غير معتاد، خفقان، دوخة أو إغماء أثناء الجهد يوجب التوقف وطبيباً فوراً. افحص الضغط والسكر والدهون، ورسم القلب عند الحاجة.</p>
+<h3>وتر أخيل والعضلات</h3><p>تمارين التحميل البطيء للعضلة تحمي الأوتار. تجنب القفز المفاجئ بعد انقطاع طويل.</p>
+<h3>الركبة والمفاصل</h3><p>الحركة المنتظمة تفيد المفاصل ولا تسبب الخشونة بحد ذاتها. تقوية الفخذ ووزن مناسب يحميان الركبة.</p>
+<h3>ملاحظات لكل سنة</h3><ul><li>في السادسة والثلاثين: افحص القلب والضغط والسكر قبل الرياضة الشديدة.</li><li>في التاسعة والثلاثين: عودة تدريجية بعد أي انقطاع، لا تبدأ من حيث توقفت.</li><li>في الثانية والأربعين: وتر أخيل والعضلة الخلفية أكثر عرضة. أحمِ أطول.</li><li>في الخامسة والأربعين: اختر ملاعب جيدة وأحذية تمتص الصدمة.</li><li>في الثامنة والأربعين: ألم الصدر أثناء الجهد لا يُتجاهل أبداً.</li><li>في الحادية والخمسين: تمارين التوازن تقي من السقوط وتحمي المفاصل.</li><li>في الرابعة والخمسين: خفف الأسطح الصلبة وزد القوة العضلية.</li><li>في السابعة والخمسين: المشي والسباحة بدائل ممتازة في أيام الراحة.</li><li>في الستين: استشر طبيبك قبل أي برنامج جديد، والحركة الخفيفة اليومية خير.</li></ul>
+<p><strong>اليوم: إن كنت فوق 35 ولم تفحص قلبك منذ سنوات فاحجز موعداً.</strong></p>
+<h2>خرافة أم حقيقة؟</h2>
+<h3>الإطالة الثابتة الطويلة قبل المباراة تمنع الإصابات</h3><p><strong>خرافة.</strong> الأدلة تدعم الإحماء الديناميكي مثل FIFA 11+ أكثر من الإطالة الثابتة الطويلة التي قد تقلل القوة لفترة قصيرة.</p>
+<h3>برنامج FIFA 11+ يقلل الإصابات</h3><p><strong>حقيقة.</strong> دراسات تجريبية ومراجعات أظهرت انخفاضاً ملحوظاً عند الالتزام المنتظم.</p>
+<h3>«اعمل بالألم» أفضل علاج</h3><p><strong>خرافة.</strong> الألم إشارة. الاستمرار في اللعب مع ألم حاد قد يحول إصابة بسيطة إلى كبيرة. الألم العضلي الخفيف بعد التمرين يختلف عن ألم المفصل الحاد.</p>
+<h3>الارتجاج يحدث فقط مع فقدان الوعي</h3><p><strong>خرافة.</strong> أغلب الارتجاجات تحدث دون فقدان وعي. الصداع والدوخة والارتباك علامات كافية للإيقاف.</p>
+<h3>ضرب الكرة بالرأس آمن للأطفال دون قيود</h3><p><strong>خرافة.</strong> لذلك توصي اتحادات بتجنب تدريب الرأس للصغار دون 12 تقريباً وإدخاله تدريجياً.</p>
+<h3>آلام النمو تعني أن الطفل يجب أن يتوقف عن اللعب نهائياً</h3><p><strong>خرافة.</strong> غالباً يكفي تخفيف الحمل مؤقتاً وتمارين مناسبة. الأمر يتحسن عند اكتمال النمو.</p>
+<h3>الثلج يشفي الإصابة بسرعة</h3><p><strong>صحيح جزئياً.</strong> الثلج يخفف الألم فقط. الأدلة على تسريعه الشفاء ضعيفة، والحركة المبكرة المناسبة مهمة.</p>
+<h3>رياضة الكبار بعد الأربعين خطيرة على القلب دائماً</h3><p><strong>خرافة.</strong> النشاط المنتظم يحمي القلب. الخطر يرتبط بالبدء المفاجئ الشديد دون فحص. افحص قلبك وابدأ تدريجياً.</p>
+<h3>الصبي لا يحتاج وقت راحة طالما هو صغير</h3><p><strong>خرافة.</strong> الأطفال يحتاجون راحة أسبوعية وفترات بلا رياضة منظمة لتقليل إصابات الإفراط والإرهاق.</p>
+<h2>المصادر</h2><ul dir="ltr"><li>FIFA Medical: FIFA 11+ programme and Nordic hamstring evidence (Soligard et al., BMJ 2008)</li><li>IOC consensus statements on youth athletic development and concussion in sport (Amsterdam 2022)</li><li>American Academy of Pediatrics: Overuse injuries and sports specialisation in children</li><li>The Football Association: concussion and heading guidance in youth football</li></ul>
+<p class="muted">هذه معلومات عامة للتثقيف ولا تغني عن الطبيب أو أخصائي العلاج الطبيعي أو التغذية. عند الألم المستمر أو أي حالة صحية استشر مختصاً.</p><h2>اقرأ أيضاً</h2><ul><li><a href="/academy/return-from-football-injury/">العودة إلى كرة القدم بعد الإصابة: المراحل والأخطاء</a></li><li><a href="/academy/football-psychology/">علم النفس في كرة القدم: الدافعية وروتين المباراة</a></li><li><a href="/academy/football-confidence/">كيف يبني لاعب كرة القدم ثقته بنفسه؟</a></li></ul></section><p><a class="btn btn-primary" href="/academy/">كل مقالات الأكاديمية</a> &nbsp; <a class="btn" href="/">العودة إلى ZIVOZONE</a></p></article>
+</main>
+</div>
+<footer class="footer"><strong>ZIVOZONE</strong><span id="footer-tagline" data-i18n="footerTagline">Built for the next generation.</span><a class="zivo-footer-link" href="/#zivo-rooms-hub" data-i18n="footerRoomsLinks">استكشف كل الغرف والتحديات</a><a class="zivo-footer-link" href="/rooms/daily-challenge/" data-i18n="footerDailyChallenge">تحدي اليوم</a><a class="zivo-footer-link" href="/academy/" data-i18n="footerAcademy">أكاديمية ZIVOZONE</a><a class="zivo-footer-link" href="/lineups/" data-i18n="footerLineups">دليل التشكيلات</a><a class="zivo-footer-link" href="/about/" data-i18n="footerAbout">من نحن</a><a class="zivo-footer-link" href="/contact/" data-i18n="footerContact">اتصل بنا</a><a class="zivo-footer-link" href="/terms/" data-i18n="footerTerms">الشروط والاستخدام</a><a class="zivo-footer-link" href="/privacy/" data-i18n="footerPrivacy">سياسة الخصوصية</a><button type="button" class="zivo-footer-link" data-share-site data-i18n="shareSiteLabel">شارك الموقع</button><button id="zivo-consent-footer" class="zivo-footer-link" type="button" data-i18n="footerConsent">إعدادات الخصوصية</button><small class="zivo-footer-rights" data-i18n="footerRights">© 2026 ZIVOZONE. جميع الحقوق محفوظة.</small></footer>
+<div id="modal-root" class="modal-root" aria-hidden="true"></div><div id="toast-container" class="toast-container" aria-live="polite"></div>
+<script>
+window.ZIVOZONE_FIREBASE_CONFIG={apiKey:'AIzaSyCHTz-ENxa930vgzKcHaH7Ybcax2R_024s',authDomain:'zivozone-fc6ed.firebaseapp.com',projectId:'zivozone-fc6ed',storageBucket:'zivozone-fc6ed.firebasestorage.app',messagingSenderId:'169366383094',appId:'1:169366383094:web:5875e8d24b1c543e4a7fd7',measurementId:'G-ZXW8LP39JY'};
+/* Optional secure backends. Leave blank until a server endpoint is deployed. */
+window.ZIVOZONE_GAME_RULES={questionSeconds:30,version:'V62-clean-engine'};
+// IMPORTANT: raw reCAPTCHA Enterprise SITE KEY only (no <script> tag).
+window.ZIVOZONE_SECURITY={appCheckSiteKey:'6LcDYbctAAAAAHJP_2BRgSXi3cnq1iKxCNTH1zBW'};
+/* Tips payments: fill both to switch on paid tips. paypalClientId = your PayPal app CLIENT ID (public). api = your payment worker address (https). Leave empty = paid cards show 'soon', nothing can be charged. */
+window.ZIVOZONE_TIPS=window.ZIVOZONE_TIPS||{paypalClientId:'',api:''};
+window.ZIVOZONE_AI_CONFIG={model:'gemini-3.5-flash-lite',dailyLimit:10};
+</script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-check-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+
+
+
+
+<script>
+/* ZIVOZONE V47 — runtime guard */
+(function(){
+  function release(){
+    var el=document.getElementById('app-loader');
+    if(el) el.classList.add('hidden');
+  }
+  window.addEventListener('error',function(e){
+    console.error('ZIVOZONE runtime error:',e.error||e.message);
+    release();
+  });
+  window.addEventListener('unhandledrejection',function(e){
+    console.error('ZIVOZONE promise error:',e.reason);
+    release();
+  });
+  setTimeout(release,1800);
+})();
+</script>
+<script>/* V1230.206 - room banners below the first screen load only when scrolled near (saves ~300KB for visitors who do not scroll) */(function(){var im=[].slice.call(document.querySelectorAll('img[data-src]'));function ld(i){var s=i.getAttribute('data-src');if(s){i.src=s;i.removeAttribute('data-src')}}if(!('IntersectionObserver'in window)){im.forEach(ld);return}var o=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){ld(e.target);o.unobserve(e.target)}})},{rootMargin:'250px 0px'});im.forEach(function(i){o.observe(i)})})();</script>
+<script data-bundle-loader>(function(){var V='?v=1230.276',K='zivozone_language_v1',L=['ar','en'],l;try{l=localStorage.getItem(K)}catch(e){}if(L.indexOf(l)<0){l='en';try{var p=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||''];for(var i=0;i<p.length;i++){var b=String(p[i]||'').toLowerCase().split('-')[0];if(L.indexOf(b)>-1){l=b;break}}}catch(e){}}var F=0;try{F=sessionStorage.getItem('zivo_full')==='1'}catch(e){}window.__zivoFullBundle=function(){try{if(!F){sessionStorage.setItem('zivo_full','1');location.reload()}}catch(e){}};document.write('<script src="/dist/app.'+(F?'bundle':l)+'.js'+V+'" onerror="__zivoFullBundle()"><\/script>')})();</script>
+
+
+
+
+<script>if("serviceWorker" in navigator){window.addEventListener("load",()=>navigator.serviceWorker.register("/sw.js",{scope:"/"}).catch(e=>console.warn("ZIVOZONE SW:",e)));}</script>
+
+
+
+
+
+</body>
+</html>
