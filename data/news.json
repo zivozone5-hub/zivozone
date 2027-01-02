@@ -1,193 +1,211 @@
 {
-  "updatedAt": 1798833051155,
+  "updatedAt": 1798870151769,
   "sports": [
     {
-      "headline": "مأساة جديدة في صن داونز.. وفاة مهاجم بعد إصابة في التدريبات",
+      "headline": "إسرائيل تبدأ موجة غارات جديدة على إيران",
       "source": "Sky News Arabia",
-      "url": "https://www.skynewsarabia.com/sport/1915130-%D9%85%D8%A3%D8%B3%D8%A7%D8%A9-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D8%B5%D9%86-%D8%AF%D8%A7%D9%88%D9%86%D8%B2-%D9%88%D9%81%D8%A7%D8%A9-%D9%85%D9%87%D8%A7%D8%AC%D9%85-%D8%A5%D8%B5%D8%A7%D8%A8%D8%A9-%D8%A7%D9%84%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8%D8%A7%D8%AA",
-      "published": "Fri, 01 Jan 2027 19:23:22 GMT"
+      "url": "https://www.skynewsarabia.com/middle-east/1915202-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D8%AA%D8%A8%D8%AF%D8%A3-%D9%85%D9%88%D8%AC%D8%A9-%D8%BA%D8%A7%D8%B1%D8%A7%D8%AA-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86",
+      "published": "Sat, 02 Jan 2027 06:06:44 GMT"
     },
     {
-      "headline": "فرنسا تستقبل 2027 بعاصفة وإنذارات حمراء",
+      "headline": "الحشد الشعبي يعلن مقتل 10 من عناصره في ضربات بالعراق",
       "source": "Sky News Arabia",
-      "url": "https://www.skynewsarabia.com/world/1915134-%D9%81%D8%B1%D9%86%D8%B3%D8%A7-%D8%AA%D8%B3%D8%AA%D9%82%D8%A8%D9%84-2027-%D8%A8%D8%B9%D8%A7%D8%B5%D9%81%D8%A9-%D9%88%D8%A5%D9%86%D8%B0%D8%A7%D8%B1%D8%A7%D8%AA-%D8%AD%D9%85%D8%B1%D8%A7%D8%A1",
-      "published": "Fri, 01 Jan 2027 19:20:26 GMT"
+      "url": "https://www.skynewsarabia.com/middle-east/1915201-%D8%A7%D9%84%D8%AD%D8%B4%D8%AF-%D8%A7%D9%84%D8%B4%D8%B9%D8%A8%D9%8A-%D9%8A%D8%B9%D9%84%D9%86-%D9%85%D9%82%D8%AA%D9%84-10-%D8%B9%D9%86%D8%A7%D8%B5%D8%B1%D9%87-%D8%B6%D8%B1%D8%A8%D8%A7%D8%AA-%D8%A8%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82",
+      "published": "Sat, 02 Jan 2027 05:44:20 GMT"
     },
     {
-      "headline": "عملية استخباراتية عراقية عابرة للحدود تطيح بقيادات من \"داعش\"",
+      "headline": "إيران تطالب بعقد اجتماع طارئ لمجلس الأمن الدولي",
       "source": "Sky News Arabia",
-      "url": "https://www.skynewsarabia.com/middle-east/1915128-%D8%B9%D9%85%D9%84%D9%8A%D8%A9-%D8%A7%D8%B3%D8%AA%D8%AE%D8%A8%D8%A7%D8%B1%D8%A7%D8%AA%D9%8A%D8%A9-%D8%B9%D8%B1%D8%A7%D9%82%D9%8A%D8%A9-%D8%B9%D8%A7%D8%A8%D8%B1%D8%A9-%D9%84%D9%84%D8%AD%D8%AF%D9%88%D8%AF-%D8%AA%D8%B7%D9%8A%D8%AD-%D8%A8%D9%82%D9%8A%D8%A7%D8%AF%D8%A7%D8%AA-%D8%AF%D8%A7%D8%B9%D8%B4",
-      "published": "Fri, 01 Jan 2027 18:49:58 GMT"
+      "url": "https://www.skynewsarabia.com/middle-east/1915200-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%AA%D8%B7%D8%A7%D9%84%D8%A8-%D8%A8%D8%B9%D9%82%D8%AF-%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9-%D8%B7%D8%A7%D8%B1%D8%A6-%D9%84%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%A3%D9%85%D9%86-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A",
+      "published": "Sat, 02 Jan 2027 05:28:27 GMT"
     },
     {
-      "headline": "بريطانيا تعلن تسحب موظفيها من إيران بسبب الوضع الأمني",
+      "headline": "وكالة إيرانية: مقتل نائب أمين المجلس الأعلى للشئون الدولية",
       "source": "Sky News Arabia",
-      "url": "https://www.skynewsarabia.com/world/1915137-%D8%A8%D8%B1%D9%8A%D8%B7%D8%A7%D9%86%D9%8A%D8%A7-%D8%AA%D8%B9%D9%84%D9%86-%D8%AA%D8%B3%D8%AD%D8%A8-%D9%85%D9%88%D8%B8%D9%81%D9%8A%D9%87%D8%A7-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%A8%D8%B3%D8%A8%D8%A8-%D8%A7%D9%84%D9%88%D8%B6%D8%B9-%D8%A7%D9%84%D8%A3%D9%85%D9%86%D9%8A",
-      "published": "Fri, 01 Jan 2027 18:38:25 GMT"
+      "url": "https://www.skynewsarabia.com/middle-east/1915197-%D9%88%D9%83%D8%A7%D9%84%D8%A9-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86%D9%8A%D8%A9-%D9%85%D9%82%D8%AA%D9%84-%D9%86%D8%A7%D8%A6%D8%A8-%D8%A3%D9%85%D9%8A%D9%86-%D8%A7%D9%84%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%A3%D8%B9%D9%84%D9%89-%D9%84%D9%84%D8%B4%D8%A6%D9%88%D9%86-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A%D8%A9",
+      "published": "Sat, 02 Jan 2027 05:03:46 GMT"
     },
     {
-      "headline": "انهيارات ثلجية في كشمير تخلف عشرات القتلى والمفقودين",
+      "headline": "وفاة شخص وإصابة 2 في دبي من جراء سقوط شظايا",
       "source": "Sky News Arabia",
-      "url": "https://www.skynewsarabia.com/world/1915132-%D8%A7%D9%86%D9%87%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA-%D8%AB%D9%84%D8%AC%D9%8A%D8%A9-%D9%83%D8%B4%D9%85%D9%8A%D8%B1-%D8%AA%D8%AE%D9%84%D9%81-%D8%B9%D8%B4%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D9%82%D8%AA%D9%84%D9%89-%D9%88%D8%A7%D9%84%D9%85%D9%81%D9%82%D9%88%D8%AF%D9%8A%D9%86",
-      "published": "Fri, 01 Jan 2027 18:10:00 GMT"
+      "url": "https://www.skynewsarabia.com/middle-east/1915199-%D9%88%D9%81%D8%A7%D8%A9-%D8%B4%D8%AE%D8%B5-%D9%88%D8%A5%D8%B5%D8%A7%D8%A8%D8%A9-2-%D8%AF%D8%A8%D9%8A-%D8%AC%D8%B1%D8%A7%D8%A1-%D8%B3%D9%82%D9%88%D8%B7-%D8%B4%D8%B8%D8%A7%D9%8A%D8%A7",
+      "published": "Sat, 02 Jan 2027 05:01:48 GMT"
     },
     {
-      "headline": "فليك يزف بشرى سارة لجماهير برشلونة",
+      "headline": "إنفوغرافيك: خامنئي في مرمى النار و\"أم القنابل\" تدخل الحرب",
       "source": "Sky News Arabia",
-      "url": "https://www.skynewsarabia.com/sport/1915126-%D9%81%D9%84%D9%8A%D9%83-%D9%8A%D8%B2%D9%81-%D8%A8%D8%B4%D8%B1%D9%89-%D8%B3%D8%A7%D8%B1%D8%A9-%D9%84%D8%AC%D9%85%D8%A7%D9%87%D9%8A%D8%B1-%D8%A8%D8%B1%D8%B4%D9%84%D9%88%D9%86%D8%A9",
-      "published": "Fri, 01 Jan 2027 17:59:59 GMT"
+      "url": "https://www.skynewsarabia.com/world/1915193-%D8%A5%D9%86%D9%81%D9%88%D8%BA%D8%B1%D8%A7%D9%81%D9%8A%D9%83-%D8%AE%D8%A7%D9%85%D9%86%D8%A6%D9%8A-%D9%85%D8%B1%D9%85%D9%89-%D8%A7%D9%84%D9%86%D8%A7%D8%B1-%D9%88-%D8%A3%D9%85-%D8%A7%D9%84%D9%82%D9%86%D8%A7%D8%A8%D9%84-%D8%AA%D8%AF%D8%AE%D9%84-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8",
+      "published": "Sat, 02 Jan 2027 04:44:20 GMT"
     },
     {
-      "headline": "آبي أحمد ينتقد \"الحرمان\" من البحر الأحمر ويفتح صفحة مع العرب",
+      "headline": "انقطاع الإنترنت في إيران بعد الهجوم الأميركي الإسرائيلي",
       "source": "Sky News Arabia",
-      "url": "https://www.skynewsarabia.com/world/1915131-%D8%A2%D8%A8%D9%8A-%D8%A3%D8%AD%D9%85%D8%AF-%D9%8A%D9%86%D8%AA%D9%82%D8%AF-%D8%A7%D9%84%D8%AD%D8%B1%D9%85%D8%A7%D9%86-%D8%A7%D9%84%D8%A8%D8%AD%D8%B1-%D8%A7%D9%84%D8%A3%D8%AD%D9%85%D8%B1-%D9%88%D9%8A%D9%81%D8%AA%D8%AD-%D8%B5%D9%81%D8%AD%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8",
-      "published": "Fri, 01 Jan 2027 17:43:52 GMT"
+      "url": "https://www.skynewsarabia.com/middle-east/1915196-%D8%A7%D9%86%D9%82%D8%B7%D8%A7%D8%B9-%D8%A7%D9%84%D8%A5%D9%86%D8%AA%D8%B1%D9%86%D8%AA-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%A7%D9%84%D9%87%D8%AC%D9%88%D9%85-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A",
+      "published": "Sat, 02 Jan 2027 04:39:33 GMT"
     },
     {
-      "headline": "آيزنكوت يرسم ملامح 2027.. ماذا سيتغير في إسرائيل؟",
+      "headline": "البحرين تعلن التصدي لاعتداءات جوية إيرانية",
       "source": "Sky News Arabia",
-      "url": "https://www.skynewsarabia.com/world/1915117-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%8A%D8%B1%D8%B3%D9%85-%D9%85%D9%84%D8%A7%D9%85%D8%AD-2027-%D8%B3%D9%8A%D8%AA%D8%BA%D9%8A%D8%B1-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84",
-      "published": "Fri, 01 Jan 2027 17:04:03 GMT"
+      "url": "https://www.skynewsarabia.com/middle-east/1915185-%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%D9%8A%D9%86-%D8%AA%D8%B9%D9%84%D9%86-%D8%A7%D9%84%D8%AA%D8%B5%D8%AF%D9%8A-%D9%84%D8%A7%D8%B9%D8%AA%D8%AF%D8%A7%D8%A1%D8%A7%D8%AA-%D8%AC%D9%88%D9%8A%D8%A9-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86%D9%8A%D8%A9",
+      "published": "Sat, 02 Jan 2027 03:49:24 GMT"
     },
     {
-      "headline": "كوبا تكشف تفاصيل الموقع العسكري الذي استهدفته واشنطن",
+      "headline": "\"أم القنابل\".. ما هي قنبلة GBU-43 المستخدمة ضد إيران؟",
       "source": "Sky News Arabia",
-      "url": "https://www.skynewsarabia.com/world/1915123-%D9%83%D9%88%D8%A8%D8%A7-%D8%AA%D9%83%D8%B4%D9%81-%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-%D8%A7%D9%84%D9%85%D9%88%D9%82%D8%B9-%D8%A7%D9%84%D8%B9%D8%B3%D9%83%D8%B1%D9%8A-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D9%81%D8%AA%D9%87-%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86",
-      "published": "Fri, 01 Jan 2027 17:02:19 GMT"
+      "url": "https://www.skynewsarabia.com/world/1915184-%D8%A3%D9%85-%D8%A7%D9%84%D9%82%D9%86%D8%A7%D8%A8%D9%84-%D9%87%D9%8A-%D9%82%D9%86%D8%A8%D9%84%D8%A9-gbu-43-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%AE%D8%AF%D9%85%D8%A9-%D8%B6%D8%AF-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86",
+      "published": "Sat, 02 Jan 2027 03:44:41 GMT"
     },
     {
-      "headline": "مقاتلات سويدية و100 طائرة \"إف-16\".. زيلينسكي يكشف خطة التسلح",
+      "headline": "إيران تعلن تعرض منشأة فوردو النووية لهجوم أميركي إسرائيلي",
       "source": "Sky News Arabia",
-      "url": "https://www.skynewsarabia.com/world/1915094-%D9%85%D9%82%D8%A7%D8%AA%D9%84%D8%A7%D8%AA-%D8%B3%D9%88%D9%8A%D8%AF%D9%8A%D8%A9-%D9%88100-%D8%B7%D8%A7%D8%A6%D8%B1%D8%A9-%D8%A5%D9%81-16-%D8%B2%D9%8A%D9%84%D9%8A%D9%86%D8%B3%D9%83%D9%8A-%D9%8A%D9%83%D8%B4%D9%81-%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%AA%D8%B3%D9%84%D8%AD",
-      "published": "Fri, 01 Jan 2027 17:01:07 GMT"
+      "url": "https://www.skynewsarabia.com/middle-east/1915183-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%AA%D8%B9%D9%84%D9%86-%D8%AA%D8%B9%D8%B1%D8%B6-%D9%85%D9%86%D8%B4%D8%A3%D8%A9-%D9%81%D9%88%D8%B1%D8%AF%D9%88-%D8%A7%D9%84%D9%86%D9%88%D9%88%D9%8A%D8%A9-%D9%84%D9%87%D8%AC%D9%88%D9%85-%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A",
+      "published": "Sat, 02 Jan 2027 03:24:03 GMT"
     },
     {
-      "headline": "فيديو لحادث مروّع في الهند يسفر عن سقوط قتلى",
+      "headline": "قطر تعلن التصدي لهجمات جوية معادية",
       "source": "Sky News Arabia",
-      "url": "https://www.skynewsarabia.com/varieties/1915078-%D9%81%D9%8A%D8%AF%D9%8A%D9%88-%D9%84%D8%AD%D8%A7%D8%AF%D8%AB-%D9%85%D8%B1%D9%88%D8%B9-%D8%A7%D9%84%D9%87%D9%86%D8%AF-%D9%8A%D8%B3%D9%81%D8%B1-%D8%B3%D9%82%D9%88%D8%B7-%D9%82%D8%AA%D9%84%D9%89",
-      "published": "Fri, 01 Jan 2027 16:34:10 GMT"
+      "url": "https://www.skynewsarabia.com/middle-east/1915182-%D9%82%D8%B7%D8%B1-%D8%AA%D8%B9%D9%84%D9%86-%D8%A7%D9%84%D8%AA%D8%B5%D8%AF%D9%8A-%D9%84%D9%87%D8%AC%D9%85%D8%A7%D8%AA-%D8%AC%D9%88%D9%8A%D8%A9-%D9%85%D8%B9%D8%A7%D8%AF%D9%8A%D8%A9",
+      "published": "Sat, 02 Jan 2027 03:08:19 GMT"
     },
     {
-      "headline": "فيديو: الروبوتات تدخل المستطيل الأخضر.. ماذا كشفت \"تسلا\"؟",
+      "headline": "ترامب بعد استهداف خامنئي: سنعرف مصيره خلال يوم أو اثنين",
       "source": "Sky News Arabia",
-      "url": "https://www.skynewsarabia.com/technology/1915107-%D9%81%D9%8A%D8%AF%D9%8A%D9%88-%D8%A7%D9%84%D8%B1%D9%88%D8%A8%D9%88%D8%AA%D8%A7%D8%AA-%D8%AA%D8%AF%D8%AE%D9%84-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%B7%D9%8A%D9%84-%D8%A7%D9%84%D8%A3%D8%AE%D8%B6%D8%B1-%D9%83%D8%B4%D9%81%D8%AA-%D8%AA%D8%B3%D9%84%D8%A7",
-      "published": "Fri, 01 Jan 2027 16:19:23 GMT"
+      "url": "https://www.skynewsarabia.com/middle-east/1915179-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D8%A7%D9%81-%D8%AE%D8%A7%D9%85%D9%86%D8%A6%D9%8A-%D8%B3%D9%86%D8%B9%D8%B1%D9%81-%D9%85%D8%B5%D9%8A%D8%B1%D9%87-%D9%8A%D9%88%D9%85-%D8%A7%D8%AB%D9%86%D9%8A%D9%86",
+      "published": "Sat, 02 Jan 2027 02:31:52 GMT"
     },
     {
-      "headline": "مسيرات كوبا ونيكاراغوا.. الاستخبارات الأميركية تكشف دور بكين",
+      "headline": "مقتل كبير المفاوضين النوويين الإيرانيين السابق وأسرته",
       "source": "Sky News Arabia",
-      "url": "https://www.skynewsarabia.com/world/1915116-%D9%85%D8%B3%D9%8A%D8%B1%D8%A7%D8%AA-%D9%83%D9%88%D8%A8%D8%A7-%D9%88%D9%86%D9%8A%D9%83%D8%A7%D8%B1%D8%A7%D8%BA%D9%88%D8%A7-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AE%D8%A8%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A%D8%A9-%D8%AA%D9%83%D8%B4%D9%81-%D8%AF%D9%88%D8%B1-%D8%A8%D9%83%D9%8A%D9%86",
-      "published": "Fri, 01 Jan 2027 16:18:35 GMT"
+      "url": "https://www.skynewsarabia.com/middle-east/1915176-%D9%85%D9%82%D8%AA%D9%84-%D9%83%D8%A8%D9%8A%D8%B1-%D8%A7%D9%84%D9%85%D9%81%D8%A7%D9%88%D8%B6%D9%8A%D9%86-%D8%A7%D9%84%D9%86%D9%88%D9%88%D9%8A%D9%8A%D9%86-%D8%A7%D9%84%D8%A5%D9%8A%D8%B1%D8%A7%D9%86%D9%8A%D9%8A%D9%86-%D8%A7%D9%84%D8%B3%D8%A7%D8%A8%D9%82-%D9%88%D8%A3%D8%B3%D8%B1%D8%AA%D9%87",
+      "published": "Sat, 02 Jan 2027 02:14:02 GMT"
     },
     {
-      "headline": "بـ7 أرقام قياسية.. مهرجان الشيخ زايد يستقبل 2027",
+      "headline": "السعودية تعلن اعتراض وتدمير 5 صواريخ إيرانية",
       "source": "Sky News Arabia",
-      "url": "https://www.skynewsarabia.com/varieties/1915096-%D8%A87-%D8%A3%D8%B1%D9%82%D8%A7%D9%85-%D9%82%D9%8A%D8%A7%D8%B3%D9%8A%D8%A9-%D9%85%D9%87%D8%B1%D8%AC%D8%A7%D9%86-%D8%A7%D9%84%D8%B4%D9%8A%D8%AE-%D8%B2%D8%A7%D9%8A%D8%AF-%D9%8A%D8%B3%D8%AA%D9%82%D8%A8%D9%84-2027",
-      "published": "Fri, 01 Jan 2027 15:30:04 GMT"
+      "url": "https://www.skynewsarabia.com/middle-east/1915174-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%AA%D8%B9%D9%84%D9%86-%D8%A7%D8%B9%D8%AA%D8%B1%D8%A7%D8%B6-%D9%88%D8%AA%D8%AF%D9%85%D9%8A%D8%B1-5-%D8%B5%D9%88%D8%A7%D8%B1%D9%8A%D8%AE-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86%D9%8A%D8%A9",
+      "published": "Sat, 02 Jan 2027 02:03:36 GMT"
     },
     {
-      "headline": "هجوم دموي.. أعلى حصيلة قتلى في غزة منذ تولي آيزنكوت منصبه",
+      "headline": "الجيش الكويتي يعلن التصدي لهجمات إيرانية",
       "source": "Sky News Arabia",
-      "url": "https://www.skynewsarabia.com/middle-east/1915102-%D9%87%D8%AC%D9%88%D9%85-%D8%AF%D9%85%D9%88%D9%8A-%D8%A3%D8%B9%D9%84%D9%89-%D8%AD%D8%B5%D9%8A%D9%84%D8%A9-%D9%82%D8%AA%D9%84%D9%89-%D8%BA%D8%B2%D8%A9-%D8%AA%D9%88%D9%84%D9%8A-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%85%D9%86%D8%B5%D8%A8%D9%87",
-      "published": "Fri, 01 Jan 2027 15:29:23 GMT"
+      "url": "https://www.skynewsarabia.com/middle-east/1915173-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA%D9%8A-%D9%8A%D8%B9%D9%84%D9%86-%D8%A7%D9%84%D8%AA%D8%B5%D8%AF%D9%8A-%D9%84%D9%87%D8%AC%D9%85%D8%A7%D8%AA-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86%D9%8A%D8%A9",
+      "published": "Sat, 02 Jan 2027 01:46:00 GMT"
     },
     {
-      "headline": "تفاصيل جديدة عن ارتباط الأمير أندرو بإبستين في تقرير من 332 صفحة",
+      "headline": "دون قيود جغرافية.. إيران تتوعد بضربات مدمرة للولايات المتحدة وإسرائيل وحلفائهما",
       "source": "الجزيرة",
-      "url": "https://www.aljazeera.net/politics/2027/1/1/%d8%aa%d9%81%d8%a7%d8%b5%d9%8a%d9%84-%d8%ac%d8%af%d9%8a%d8%af%d8%a9-%d8%b9%d9%86-%d8%a7%d8%b1%d8%aa%d8%a8%d8%a7%d8%b7-%d8%a7%d9%84%d8%a3%d9%85%d9%8a%d8%b1-%d8%a3%d9%86%d8%af%d8%b1%d9%88?traffic_source=rss",
-      "published": "Fri, 01 Jan 2027 19:24:38 +0300"
+      "url": "https://www.aljazeera.net/news/2027/1/2/%d8%a7%d9%84%d8%a8%d8%b1%d9%84%d9%85%d8%a7%d9%86-%d8%a7%d9%84%d8%a5%d9%8a%d8%b1%d8%a7%d9%86%d9%8a-%d8%b3%d9%86%d8%b1%d8%af-%d8%a8%d8%b6%d8%b1%d8%a8%d8%a7%d8%aa-%d9%85%d8%af%d9%85%d8%b1%d8%a9?traffic_source=rss",
+      "published": "Sat, 02 Jan 2027 05:06:33 +0300"
     },
     {
-      "headline": "ترمب وآيزنكوت يبحثان الملف الإيراني وإسرائيل في حالة تأهب قصوى",
+      "headline": "ما تأثير تجدد الحرب على اقتصادات الخليج؟",
       "source": "الجزيرة",
-      "url": "https://www.aljazeera.net/news/2027/1/1/%d8%aa%d8%b1%d9%85%d8%a8-%d9%8a%d8%a8%d8%ad%d8%ab-%d9%85%d8%b9-%d8%a2%d9%8a%d8%b2%d9%86%d9%83%d9%88%d8%aa-%d8%a7%d9%84%d9%85%d9%84%d9%81-%d8%a7%d9%84%d8%a5%d9%8a%d8%b1%d8%a7%d9%86%d9%8a?traffic_source=rss",
-      "published": "Fri, 01 Jan 2027 19:23:52 +0300"
+      "url": "https://www.aljazeera.net/ebusiness/2027/1/2/%d9%85%d8%a7-%d8%aa%d8%a3%d8%ab%d9%8a%d8%b1-%d8%aa%d8%ac%d8%af%d8%af-%d8%a7%d9%84%d8%ad%d8%b1%d8%a8-%d8%b9%d9%84%d9%89-%d8%a7%d9%82%d8%aa%d8%b5%d8%a7%d8%af%d8%a7%d8%aa?traffic_source=rss",
+      "published": "Sat, 02 Jan 2027 04:55:37 +0300"
     },
     {
-      "headline": "\"ممسوس\" يتصدر شباك التذاكر المصري ويتفوق على \"حدوتة\" أحمد حلمي",
+      "headline": "غارات تستهدف مواقع للحشد الشعبي بالعراق والزيدي يتفقد الجرحى",
       "source": "الجزيرة",
-      "url": "https://www.aljazeera.net/arts/2027/1/1/%d9%85%d9%85%d8%b3%d9%88%d8%b3-%d9%8a%d8%aa%d8%b5%d8%af%d8%b1-%d8%b4%d8%a8%d8%a7%d9%83-%d8%a7%d9%84%d8%aa%d8%b0%d8%a7%d9%83%d8%b1-%d8%a7%d9%84%d9%85%d8%b5%d8%b1%d9%8a?traffic_source=rss",
-      "published": "Fri, 01 Jan 2027 19:21:25 +0300"
+      "url": "https://www.aljazeera.net/news/2027/1/2/%d9%87%d8%ac%d9%85%d8%a7%d8%aa-%d8%aa%d8%b3%d8%aa%d9%87%d8%af%d9%81-%d9%85%d9%88%d8%a7%d9%82%d8%b9-%d9%84%d9%84%d8%ad%d8%b4%d8%af-%d8%a7%d9%84%d8%b4%d8%b9%d8%a8%d9%8a?traffic_source=rss",
+      "published": "Sat, 02 Jan 2027 04:36:48 +0300"
     },
     {
-      "headline": "برشلونة يضع عينه على المجد.. 10 تحديات تنتظر الفريق الكتالوني في 2027",
+      "headline": "هجمات على دول عربية عقب استئناف الضربات الأمريكية على إيران وإدانات واسعة",
       "source": "الجزيرة",
-      "url": "https://www.aljazeera.net/sport/2027/1/1/%d8%a8%d8%b1%d8%b4%d9%84%d9%88%d9%86%d8%a9-%d9%84%d8%a7%d9%85%d9%8a%d9%86-%d8%ac%d9%85%d8%a7%d9%84-%d8%b1%d8%a7%d9%81%d9%8a%d9%86%d9%8a%d8%a7-2027-10?traffic_source=rss",
-      "published": "Fri, 01 Jan 2027 19:20:00 +0300"
+      "url": "https://www.aljazeera.net/news/2027/1/2/%d9%87%d8%ac%d9%85%d8%a7%d8%aa-%d8%b9%d9%84%d9%89-%d8%af%d9%88%d9%84-%d8%b9%d8%b1%d8%a8%d9%8a%d8%a9-%d8%b9%d9%82%d8%a8-%d8%a7%d8%b3%d8%aa%d8%a6%d9%86%d8%a7%d9%81?traffic_source=rss",
+      "published": "Sat, 02 Jan 2027 04:36:42 +0300"
     },
     {
-      "headline": "طائرة كبيرة وفجوة صغيرة.. هل ضُرب مبنى البنتاغون في هجمات سبتمبر؟",
+      "headline": "الذكاء الاصطناعي ليس صديقك.. تذكّر هذه النصائح الأربع",
       "source": "الجزيرة",
-      "url": "https://www.aljazeera.net/news/2027/1/1/%d8%b7%d8%a7%d8%a6%d8%b1%d8%a9-%d9%83%d8%a8%d9%8a%d8%b1%d8%a9-%d9%88%d9%81%d8%ac%d9%88%d8%a9-%d8%b5%d8%ba%d9%8a%d8%b1%d8%a9-%d9%87%d9%84-%d8%b6%d8%b1%d8%a8-%d9%85%d8%a8%d9%86%d9%89?traffic_source=rss",
-      "published": "Fri, 01 Jan 2027 19:19:59 +0300"
+      "url": "https://www.aljazeera.net/politics/2027/1/2/%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d9%84%d9%8a%d8%b3-%d8%b5%d8%af%d9%8a%d9%82%d9%83-%d8%aa%d8%b0%d9%83%d8%b1-%d9%87%d8%b0%d9%87?traffic_source=rss",
+      "published": "Sat, 02 Jan 2027 04:10:45 +0300"
     },
     {
-      "headline": "تقارير تتهم وحكومة تنفي.. ما الذي يجري بحق السجناء السياسيين في تونس؟",
+      "headline": "قُتل مع عائلته.. اغتيال سعيد جليلي الذي قاد مفاوضات إيران النووية",
       "source": "الجزيرة",
-      "url": "https://www.aljazeera.net/programs/discussions/2027/1/1/%d8%aa%d9%82%d8%a7%d8%b1%d9%8a%d8%b1-%d8%aa%d8%aa%d9%87%d9%85-%d9%88%d8%ad%d9%83%d9%88%d9%85%d8%a9-%d8%aa%d9%86%d9%81%d9%8a-%d9%85%d8%a7-%d8%a7%d9%84%d8%b0%d9%8a-%d9%8a%d8%ac%d8%b1%d9%8a?traffic_source=rss",
-      "published": "Fri, 01 Jan 2027 19:15:11 +0300"
+      "url": "https://www.aljazeera.net/news/2027/1/2/%d8%a7%d8%ba%d8%aa%d9%8a%d8%a7%d9%84-%d8%b3%d8%b9%d9%8a%d8%af-%d8%ac%d9%84%d9%8a%d9%84%d9%8a-%d8%a7%d9%84%d8%b4%d9%87%d9%8a%d8%af-%d8%a7%d9%84%d8%ad%d9%8a-%d8%a7%d9%84%d8%b0%d9%8a?traffic_source=rss",
+      "published": "Sat, 02 Jan 2027 04:09:16 +0300"
     },
     {
-      "headline": "الغاز الروسي بعد الحظر.. معركة التحقق من منشأ الشحنات",
+      "headline": "كوبا في مرمى ترمب.. عودة سياسة الهيمنة الأمريكية وتهديد بإشعال صراع عالمي",
       "source": "الجزيرة",
-      "url": "https://www.aljazeera.net/ebusiness/2027/1/1/%d8%a7%d9%84%d8%ba%d8%a7%d8%b2-%d8%a7%d9%84%d8%b1%d9%88%d8%b3%d9%8a-%d8%a8%d8%b9%d8%af-%d8%a7%d9%84%d8%ad%d8%b8%d8%b1-%d9%85%d8%b9%d8%b1%d9%83%d8%a9-%d8%a7%d9%84%d8%aa%d8%ad%d9%82%d9%82-%d9%85%d9%86?traffic_source=rss",
-      "published": "Fri, 01 Jan 2027 19:13:24 +0300"
+      "url": "https://www.aljazeera.net/politics/2027/1/2/%d9%83%d9%88%d8%a8%d8%a7-%d9%81%d9%8a-%d9%85%d8%b1%d9%85%d9%89-%d8%aa%d8%b1%d9%85%d8%a8-%d8%b9%d9%88%d8%af%d8%a9-%d8%b3%d9%8a%d8%a7%d8%b3%d8%a9-%d8%a7%d9%84%d9%87%d9%8a%d9%85%d9%86%d8%a9?traffic_source=rss",
+      "published": "Sat, 02 Jan 2027 03:34:38 +0300"
     },
     {
-      "headline": "\"ما وراء الخبر\" يناقش قضية الغنوشي وأوضاع سجناء الرأي في تونس",
+      "headline": "مقتل 29 عنصرا من جماعة مسلحة في قصف للجيش الكولومبي",
       "source": "الجزيرة",
-      "url": "https://www.aljazeera.net/video/behindthenews/2027/1/1/%d9%85%d8%a7-%d9%88%d8%b1%d8%a7%d8%a1-%d8%a7%d9%84%d8%ae%d8%a8%d8%b1-%d9%8a%d9%86%d8%a7%d9%82%d8%b4-%d9%82%d8%b6%d9%8a%d8%a9-%d8%a7%d9%84%d8%ba%d9%86%d9%88%d8%b4%d9%8a?traffic_source=rss",
-      "published": "Fri, 01 Jan 2027 19:09:02 +0300"
+      "url": "https://www.aljazeera.net/news/2027/1/2/%d9%85%d9%82%d8%aa%d9%84-29-%d8%b9%d9%86%d8%b5%d8%b1%d8%a7-%d9%85%d9%86-%d8%ac%d9%85%d8%a7%d8%b9%d8%a9-%d9%85%d8%b3%d9%84%d8%ad%d8%a9-%d9%81%d9%8a-%d9%82%d8%b5%d9%81-%d9%84%d9%84%d8%ac%d9%8a%d8%b4?traffic_source=rss",
+      "published": "Sat, 02 Jan 2027 03:29:00 +0300"
     },
     {
-      "headline": "الأقصى يودع عاما شهد أطول فترة إغلاق.. ماذا ينتظره في 2027؟",
+      "headline": "\"حلف حقيقي\".. مسميات العملية الأمريكية والإسرائيلية ضد إيران ودلالاتها",
       "source": "الجزيرة",
-      "url": "https://www.aljazeera.net/politics/2027/1/1/%d8%a7%d9%84%d9%82%d8%af%d8%b3-%d8%a7%d9%84%d8%a3%d9%82%d8%b5%d9%89-%d9%85%d8%b3%d8%aa%d9%88%d8%b7%d9%86%d9%88%d9%86-%d8%a7%d9%82%d8%aa%d8%ad%d8%a7%d9%85-2?traffic_source=rss",
-      "published": "Fri, 01 Jan 2027 18:43:44 +0300"
+      "url": "https://www.aljazeera.net/news/2027/1/2/%d8%a3%d8%ad%d8%af%d8%ab%d9%87%d8%a7-%d8%ad%d9%84%d9%81-%d8%ad%d9%82%d9%8a%d9%82%d9%8a-%d9%85%d8%b3%d9%85%d9%8a%d8%a7%d8%aa-%d8%a7%d9%84%d8%b9%d9%85%d9%84%d9%8a%d8%a7%d8%aa?traffic_source=rss",
+      "published": "Sat, 02 Jan 2027 03:28:32 +0300"
     },
     {
-      "headline": "شجار سيدتين في السينما ينتهي بطعن",
+      "headline": "هل يصمد الاقتصاد الإيراني أمام تجدد الحرب؟",
       "source": "الجزيرة",
-      "url": "https://www.aljazeera.net/misc/2027/1/1/%d8%b4%d8%ac%d8%a7%d8%b1-%d8%b3%d9%8a%d8%af%d8%aa%d9%8a%d9%86-%d9%81%d9%8a-%d8%a7%d9%84%d8%b3%d9%8a%d9%86%d9%85%d8%a7-%d9%8a%d9%86%d8%aa%d9%87%d9%8a-%d8%a8%d8%b7%d8%b9%d9%86?traffic_source=rss",
-      "published": "Fri, 01 Jan 2027 18:42:35 +0300"
+      "url": "https://www.aljazeera.net/ebusiness/2027/1/2/%d9%87%d9%84-%d9%8a%d8%b5%d9%85%d8%af-%d8%a7%d9%84%d8%a7%d9%82%d8%aa%d8%b5%d8%a7%d8%af-%d8%a7%d9%84%d8%a5%d9%8a%d8%b1%d8%a7%d9%86%d9%8a-%d8%a3%d9%85%d8%a7%d9%85-%d8%aa%d8%ac%d8%af%d8%af?traffic_source=rss",
+      "published": "Sat, 02 Jan 2027 03:27:59 +0300"
     },
     {
-      "headline": "تقرير فيرنر.. اللبنة الأولى لتوحيد العملة الأوروبية",
+      "headline": "الصحافة الأمريكية: ترمب حسم قراره باستئناف ضرب إيران رغم الانقسام داخل إدارته",
       "source": "الجزيرة",
-      "url": "https://www.aljazeera.net/encyclopedia/2027/1/1/%d8%aa%d9%82%d8%b1%d9%8a%d8%b1-%d9%81%d9%8a%d8%b1%d9%86%d8%b1-%d8%a7%d9%84%d9%84%d8%a8%d9%86%d8%a9-%d8%a7%d9%84%d8%a3%d9%88%d9%84%d9%89-%d9%84%d8%aa%d9%88%d8%ad%d9%8a%d8%af?traffic_source=rss",
-      "published": "Fri, 01 Jan 2027 18:41:26 +0300"
+      "url": "https://www.aljazeera.net/politics/2027/1/2/%d9%88%d8%a7%d8%b4%d9%86%d8%b7%d9%86-%d9%88%d8%aa%d9%84-%d8%a3%d8%a8%d9%8a%d8%a8-%d8%aa%d8%b3%d8%aa%d8%a3%d9%86%d9%81%d8%a7%d9%86-%d8%a7%d9%84%d8%ad%d8%b1%d8%a8-%d8%b9%d9%84%d9%89?traffic_source=rss",
+      "published": "Sat, 02 Jan 2027 02:42:08 +0300"
     },
     {
-      "headline": "أوامر بالقتل ومحاولات لطمس الأدلة.. الجزيرة تكشف خفايا حكم حسينة",
+      "headline": "شلل جوي بالشرق الأوسط.. تعليق رحلات وإغلاق أجواء بعد تجدد حرب إيران",
       "source": "الجزيرة",
-      "url": "https://www.aljazeera.net/video/al-jazeeraspecialprograms/2027/1/1/%d8%a3%d9%88%d8%a7%d9%85%d8%b1-%d8%a8%d8%a7%d9%84%d9%82%d8%aa%d9%84-%d9%88%d9%85%d8%ad%d8%a7%d9%88%d9%84%d8%a7%d8%aa-%d9%84%d8%b7%d9%85%d8%b3-%d8%a7%d9%84%d8%a3%d8%af%d9%84%d8%a9?traffic_source=rss",
-      "published": "Fri, 01 Jan 2027 18:40:37 +0300"
+      "url": "https://www.aljazeera.net/news/2027/1/2/%d8%b4%d9%84%d9%84-%d8%ac%d9%88%d9%8a-%d8%a8%d8%a7%d9%84%d8%b4%d8%b1%d9%82-%d8%a7%d9%84%d8%a3%d9%88%d8%b3%d8%b7-%d8%aa%d8%b9%d9%84%d9%8a%d9%82-%d8%b1%d8%ad%d9%84%d8%a7%d8%aa?traffic_source=rss",
+      "published": "Sat, 02 Jan 2027 02:19:59 +0300"
     },
     {
-      "headline": "في تشريح الهوس الإسرائيلي بقطر",
+      "headline": "بعد استئناف الضربات على إيران.. ردود فعل دولية مطالبة بالتهدئة والديمقراطيون يتوعدون ترمب",
       "source": "الجزيرة",
-      "url": "https://www.aljazeera.net/opinions/2027/1/1/%d9%81%d9%8a-%d8%aa%d8%b4%d8%b1%d9%8a%d8%ad-%d8%a7%d9%84%d9%87%d9%88%d8%b3-%d8%a7%d9%84%d8%a5%d8%b3%d8%b1%d8%a7%d8%a6%d9%8a%d9%84%d9%8a-%d8%a8%d9%82%d8%b7%d8%b1?traffic_source=rss",
-      "published": "Fri, 01 Jan 2027 18:33:33 +0300"
+      "url": "https://www.aljazeera.net/news/2027/1/2/%d8%a8%d8%b9%d8%af-%d8%a7%d8%b3%d8%aa%d8%a6%d9%86%d8%a7%d9%81-%d8%a7%d9%84%d8%b6%d8%b1%d8%a8%d8%a7%d8%aa-%d8%b9%d9%84%d9%89-%d8%a5%d9%8a%d8%b1%d8%a7%d9%86-%d8%b1%d8%af%d9%88%d8%af-%d9%81%d8%b9%d9%84?traffic_source=rss",
+      "published": "Sat, 02 Jan 2027 02:09:11 +0300"
     },
     {
-      "headline": "مهد الطريق لأجيال من اللاعبين السود.. وفاة رائد كرة القدم البريطانية ستيف ستايسي",
+      "headline": "أنباء عن محاولة اغتيال مجتبى خامنئي.. ماذا نعرف عنها حتى الآن؟",
       "source": "الجزيرة",
-      "url": "https://www.aljazeera.net/sport/2027/1/1/%d9%88%d9%81%d8%a7%d8%a9-%d8%b3%d8%aa%d9%8a%d9%81-%d8%b3%d8%aa%d8%a7%d9%8a%d8%b3%d9%8a-%d8%a7%d9%84%d8%af%d9%88%d8%b1%d9%8a-%d8%a7%d9%84%d8%a5%d9%86%d8%ac%d9%84%d9%8a%d8%b2%d9%8a?traffic_source=rss",
-      "published": "Fri, 01 Jan 2027 18:20:00 +0300"
+      "url": "https://www.aljazeera.net/news/2027/1/2/%d8%a3%d9%86%d8%a8%d8%a7%d8%a1-%d8%b9%d9%86-%d9%85%d8%ad%d8%a7%d9%88%d9%84%d8%a9-%d8%a7%d8%ba%d8%aa%d9%8a%d8%a7%d9%84-%d9%85%d8%ac%d8%aa%d8%a8%d9%89-%d8%ae%d8%a7%d9%85%d9%86%d8%a6%d9%8a?traffic_source=rss",
+      "published": "Sat, 02 Jan 2027 02:06:33 +0300"
     },
     {
-      "headline": "الفقد والبتر والمرأة.. تشكيليون يترجمون بلوحاتهم أوجاع الحرب في غزة",
+      "headline": "لماذا استأنف ترمب الحرب على إيران الآن؟",
       "source": "الجزيرة",
-      "url": "https://www.aljazeera.net/arts/2027/1/1/%d9%81%d9%86%d8%a7%d9%86%d9%88-%d8%ba%d8%b2%d8%a9-%d9%81%d9%86-%d8%aa%d8%b4%d9%83%d9%8a%d9%84%d9%8a-%d9%85%d8%b9%d8%b1%d8%b6-%d9%82%d9%8a%d8%af-%d8%a7%d9%84%d8%a5%d8%a8%d8%af%d8%a7%d8%b9?traffic_source=rss",
-      "published": "Fri, 01 Jan 2027 18:14:00 +0300"
+      "url": "https://www.aljazeera.net/politics/2027/1/2/%d9%84%d9%85%d8%a7%d8%b0%d8%a7-%d8%a7%d8%b3%d8%aa%d8%a3%d9%86%d9%81-%d8%aa%d8%b1%d9%85%d8%a8-%d8%a7%d9%84%d8%ad%d8%b1%d8%a8-%d8%b9%d9%84%d9%89-%d8%a5%d9%8a%d8%b1%d8%a7%d9%86?traffic_source=rss",
+      "published": "Sat, 02 Jan 2027 01:54:25 +0300"
     }
   ],
   "general": [
     {
-      "headline": "السعودية وتركيا ومصر في اجتماع إقليمي في طهران لبحث \"التهديدات والتحديات الأمنية\"",
+      "headline": "طهران تتعهد بـ \"تركيع\" أعدائها، وترامب يتوعد بـ \"تدمير\" إيران إذا هاجمت منشآت الطاقة في المنطقة",
+      "source": "BBC عربي",
+      "url": "https://www.bbc.co.uk/arabic/live/c60rr108y98nt?at_medium=RSS&at_campaign=rss",
+      "published": ""
+    },
+    {
+      "headline": "ما هي \"أم القنابل\"؟",
+      "source": "BBC عربي",
+      "url": "https://www.bbc.com/arabic/articles/c6ly0gdxd5jlo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 02 Jan 2027 04:10:35 GMT"
+    },
+    {
+      "headline": "السعودية وتركيا ومصر في اجتماع إقليمي في طهران، وبريطانيا تسحب موظفيها من إيران كإجراء احترازي",
       "source": "BBC عربي",
       "url": "https://www.bbc.com/arabic/articles/crx227qd90xxo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 01 Jan 2027 14:15:14 GMT"
+      "published": "Fri, 01 Jan 2027 19:54:55 GMT"
+    },
+    {
+      "headline": "انفجار يهز حياً بـ \"أكمله\" في نيويورك ويسفر عن 8 إصابات",
+      "source": "BBC عربي",
+      "url": "https://www.bbc.com/arabic/articles/cqzjj4km7k4po?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 01 Jan 2027 22:38:19 GMT"
     },
     {
       "headline": "الجيش اللبناني يتحدث عن إصابات بين صفوفه في احتجاجات لمناصرين لحزب الله",
@@ -212,30 +230,6 @@
       "source": "BBC عربي",
       "url": "https://www.bbc.com/arabic/articles/cmwyyw5xjeq2o?at_medium=RSS&at_campaign=rss",
       "published": "Fri, 01 Jan 2027 12:36:09 GMT"
-    },
-    {
-      "headline": "\"على الديمقراطيين كبح جماح ترامب قبل فوات الأوان\" - جولة الصحف",
-      "source": "BBC عربي",
-      "url": "https://www.bbc.com/arabic/articles/cw622nm56x61o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 01 Jan 2027 11:27:01 GMT"
-    },
-    {
-      "headline": "مقتل 11 يمنياً في غارة شمالي صنعاء، واستهداف مسجد في تعز",
-      "source": "BBC عربي",
-      "url": "https://www.bbc.com/arabic/articles/c8zxx1yq2lv9o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 01 Jan 2027 11:48:35 GMT"
-    },
-    {
-      "headline": "بالصور: كيف استقبل العالم سنة 2027؟",
-      "source": "BBC عربي",
-      "url": "https://www.bbc.com/arabic/articles/cxr55d9zq71yo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 01 Jan 2027 12:55:06 GMT"
-    },
-    {
-      "headline": "مصرع 40 شخصاً على الأقل في انهيار ثلجي يدفن قرية في كشمير",
-      "source": "BBC عربي",
-      "url": "https://www.bbc.com/arabic/articles/c5evvd7lg43vo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 01 Jan 2027 12:06:41 GMT"
     },
     {
       "headline": "بوكو حرام، ماذا نعرف عن هذه الجماعة المسلحة؟",
@@ -274,94 +268,100 @@
       "published": "Fri, 01 Jan 2027 17:57:54 GMT"
     },
     {
-      "headline": "مأساة جديدة في صن داونز.. وفاة مهاجم بعد إصابة في التدريبات",
-      "source": "Sky News Arabia",
-      "url": "https://www.skynewsarabia.com/sport/1915130-%D9%85%D8%A3%D8%B3%D8%A7%D8%A9-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D8%B5%D9%86-%D8%AF%D8%A7%D9%88%D9%86%D8%B2-%D9%88%D9%81%D8%A7%D8%A9-%D9%85%D9%87%D8%A7%D8%AC%D9%85-%D8%A5%D8%B5%D8%A7%D8%A8%D8%A9-%D8%A7%D9%84%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8%D8%A7%D8%AA",
-      "published": "Fri, 01 Jan 2027 19:23:22 GMT"
+      "headline": "أنطون في بلا قيود: الثقافة لن تغيّر شيئا إن لم تقترن بفعل سياسي",
+      "source": "BBC عربي",
+      "url": "https://www.bbc.com/arabic/watch/cr2kk09498wqo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 24 Dec 2026 16:51:44 GMT"
     },
     {
-      "headline": "فرنسا تستقبل 2027 بعاصفة وإنذارات حمراء",
+      "headline": "إسرائيل تبدأ موجة غارات جديدة على إيران",
       "source": "Sky News Arabia",
-      "url": "https://www.skynewsarabia.com/world/1915134-%D9%81%D8%B1%D9%86%D8%B3%D8%A7-%D8%AA%D8%B3%D8%AA%D9%82%D8%A8%D9%84-2027-%D8%A8%D8%B9%D8%A7%D8%B5%D9%81%D8%A9-%D9%88%D8%A5%D9%86%D8%B0%D8%A7%D8%B1%D8%A7%D8%AA-%D8%AD%D9%85%D8%B1%D8%A7%D8%A1",
-      "published": "Fri, 01 Jan 2027 19:20:26 GMT"
+      "url": "https://www.skynewsarabia.com/middle-east/1915202-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D8%AA%D8%A8%D8%AF%D8%A3-%D9%85%D9%88%D8%AC%D8%A9-%D8%BA%D8%A7%D8%B1%D8%A7%D8%AA-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86",
+      "published": "Sat, 02 Jan 2027 06:06:44 GMT"
     },
     {
-      "headline": "عملية استخباراتية عراقية عابرة للحدود تطيح بقيادات من \"داعش\"",
+      "headline": "الحشد الشعبي يعلن مقتل 10 من عناصره في ضربات بالعراق",
       "source": "Sky News Arabia",
-      "url": "https://www.skynewsarabia.com/middle-east/1915128-%D8%B9%D9%85%D9%84%D9%8A%D8%A9-%D8%A7%D8%B3%D8%AA%D8%AE%D8%A8%D8%A7%D8%B1%D8%A7%D8%AA%D9%8A%D8%A9-%D8%B9%D8%B1%D8%A7%D9%82%D9%8A%D8%A9-%D8%B9%D8%A7%D8%A8%D8%B1%D8%A9-%D9%84%D9%84%D8%AD%D8%AF%D9%88%D8%AF-%D8%AA%D8%B7%D9%8A%D8%AD-%D8%A8%D9%82%D9%8A%D8%A7%D8%AF%D8%A7%D8%AA-%D8%AF%D8%A7%D8%B9%D8%B4",
-      "published": "Fri, 01 Jan 2027 18:49:58 GMT"
+      "url": "https://www.skynewsarabia.com/middle-east/1915201-%D8%A7%D9%84%D8%AD%D8%B4%D8%AF-%D8%A7%D9%84%D8%B4%D8%B9%D8%A8%D9%8A-%D9%8A%D8%B9%D9%84%D9%86-%D9%85%D9%82%D8%AA%D9%84-10-%D8%B9%D9%86%D8%A7%D8%B5%D8%B1%D9%87-%D8%B6%D8%B1%D8%A8%D8%A7%D8%AA-%D8%A8%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82",
+      "published": "Sat, 02 Jan 2027 05:44:20 GMT"
     },
     {
-      "headline": "بريطانيا تعلن تسحب موظفيها من إيران بسبب الوضع الأمني",
+      "headline": "إيران تطالب بعقد اجتماع طارئ لمجلس الأمن الدولي",
       "source": "Sky News Arabia",
-      "url": "https://www.skynewsarabia.com/world/1915137-%D8%A8%D8%B1%D9%8A%D8%B7%D8%A7%D9%86%D9%8A%D8%A7-%D8%AA%D8%B9%D9%84%D9%86-%D8%AA%D8%B3%D8%AD%D8%A8-%D9%85%D9%88%D8%B8%D9%81%D9%8A%D9%87%D8%A7-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%A8%D8%B3%D8%A8%D8%A8-%D8%A7%D9%84%D9%88%D8%B6%D8%B9-%D8%A7%D9%84%D8%A3%D9%85%D9%86%D9%8A",
-      "published": "Fri, 01 Jan 2027 18:38:25 GMT"
+      "url": "https://www.skynewsarabia.com/middle-east/1915200-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%AA%D8%B7%D8%A7%D9%84%D8%A8-%D8%A8%D8%B9%D9%82%D8%AF-%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9-%D8%B7%D8%A7%D8%B1%D8%A6-%D9%84%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%A3%D9%85%D9%86-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A",
+      "published": "Sat, 02 Jan 2027 05:28:27 GMT"
     },
     {
-      "headline": "انهيارات ثلجية في كشمير تخلف عشرات القتلى والمفقودين",
+      "headline": "وكالة إيرانية: مقتل نائب أمين المجلس الأعلى للشئون الدولية",
       "source": "Sky News Arabia",
-      "url": "https://www.skynewsarabia.com/world/1915132-%D8%A7%D9%86%D9%87%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA-%D8%AB%D9%84%D8%AC%D9%8A%D8%A9-%D9%83%D8%B4%D9%85%D9%8A%D8%B1-%D8%AA%D8%AE%D9%84%D9%81-%D8%B9%D8%B4%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D9%82%D8%AA%D9%84%D9%89-%D9%88%D8%A7%D9%84%D9%85%D9%81%D9%82%D9%88%D8%AF%D9%8A%D9%86",
-      "published": "Fri, 01 Jan 2027 18:10:00 GMT"
+      "url": "https://www.skynewsarabia.com/middle-east/1915197-%D9%88%D9%83%D8%A7%D9%84%D8%A9-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86%D9%8A%D8%A9-%D9%85%D9%82%D8%AA%D9%84-%D9%86%D8%A7%D8%A6%D8%A8-%D8%A3%D9%85%D9%8A%D9%86-%D8%A7%D9%84%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%A3%D8%B9%D9%84%D9%89-%D9%84%D9%84%D8%B4%D8%A6%D9%88%D9%86-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A%D8%A9",
+      "published": "Sat, 02 Jan 2027 05:03:46 GMT"
     },
     {
-      "headline": "فليك يزف بشرى سارة لجماهير برشلونة",
+      "headline": "وفاة شخص وإصابة 2 في دبي من جراء سقوط شظايا",
       "source": "Sky News Arabia",
-      "url": "https://www.skynewsarabia.com/sport/1915126-%D9%81%D9%84%D9%8A%D9%83-%D9%8A%D8%B2%D9%81-%D8%A8%D8%B4%D8%B1%D9%89-%D8%B3%D8%A7%D8%B1%D8%A9-%D9%84%D8%AC%D9%85%D8%A7%D9%87%D9%8A%D8%B1-%D8%A8%D8%B1%D8%B4%D9%84%D9%88%D9%86%D8%A9",
-      "published": "Fri, 01 Jan 2027 17:59:59 GMT"
+      "url": "https://www.skynewsarabia.com/middle-east/1915199-%D9%88%D9%81%D8%A7%D8%A9-%D8%B4%D8%AE%D8%B5-%D9%88%D8%A5%D8%B5%D8%A7%D8%A8%D8%A9-2-%D8%AF%D8%A8%D9%8A-%D8%AC%D8%B1%D8%A7%D8%A1-%D8%B3%D9%82%D9%88%D8%B7-%D8%B4%D8%B8%D8%A7%D9%8A%D8%A7",
+      "published": "Sat, 02 Jan 2027 05:01:48 GMT"
     },
     {
-      "headline": "آبي أحمد ينتقد \"الحرمان\" من البحر الأحمر ويفتح صفحة مع العرب",
+      "headline": "إنفوغرافيك: خامنئي في مرمى النار و\"أم القنابل\" تدخل الحرب",
       "source": "Sky News Arabia",
-      "url": "https://www.skynewsarabia.com/world/1915131-%D8%A2%D8%A8%D9%8A-%D8%A3%D8%AD%D9%85%D8%AF-%D9%8A%D9%86%D8%AA%D9%82%D8%AF-%D8%A7%D9%84%D8%AD%D8%B1%D9%85%D8%A7%D9%86-%D8%A7%D9%84%D8%A8%D8%AD%D8%B1-%D8%A7%D9%84%D8%A3%D8%AD%D9%85%D8%B1-%D9%88%D9%8A%D9%81%D8%AA%D8%AD-%D8%B5%D9%81%D8%AD%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8",
-      "published": "Fri, 01 Jan 2027 17:43:52 GMT"
+      "url": "https://www.skynewsarabia.com/world/1915193-%D8%A5%D9%86%D9%81%D9%88%D8%BA%D8%B1%D8%A7%D9%81%D9%8A%D9%83-%D8%AE%D8%A7%D9%85%D9%86%D8%A6%D9%8A-%D9%85%D8%B1%D9%85%D9%89-%D8%A7%D9%84%D9%86%D8%A7%D8%B1-%D9%88-%D8%A3%D9%85-%D8%A7%D9%84%D9%82%D9%86%D8%A7%D8%A8%D9%84-%D8%AA%D8%AF%D8%AE%D9%84-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8",
+      "published": "Sat, 02 Jan 2027 04:44:20 GMT"
     },
     {
-      "headline": "آيزنكوت يرسم ملامح 2027.. ماذا سيتغير في إسرائيل؟",
+      "headline": "انقطاع الإنترنت في إيران بعد الهجوم الأميركي الإسرائيلي",
       "source": "Sky News Arabia",
-      "url": "https://www.skynewsarabia.com/world/1915117-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%8A%D8%B1%D8%B3%D9%85-%D9%85%D9%84%D8%A7%D9%85%D8%AD-2027-%D8%B3%D9%8A%D8%AA%D8%BA%D9%8A%D8%B1-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84",
-      "published": "Fri, 01 Jan 2027 17:04:03 GMT"
+      "url": "https://www.skynewsarabia.com/middle-east/1915196-%D8%A7%D9%86%D9%82%D8%B7%D8%A7%D8%B9-%D8%A7%D9%84%D8%A5%D9%86%D8%AA%D8%B1%D9%86%D8%AA-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%A7%D9%84%D9%87%D8%AC%D9%88%D9%85-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A",
+      "published": "Sat, 02 Jan 2027 04:39:33 GMT"
     },
     {
-      "headline": "كوبا تكشف تفاصيل الموقع العسكري الذي استهدفته واشنطن",
+      "headline": "البحرين تعلن التصدي لاعتداءات جوية إيرانية",
       "source": "Sky News Arabia",
-      "url": "https://www.skynewsarabia.com/world/1915123-%D9%83%D9%88%D8%A8%D8%A7-%D8%AA%D9%83%D8%B4%D9%81-%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-%D8%A7%D9%84%D9%85%D9%88%D9%82%D8%B9-%D8%A7%D9%84%D8%B9%D8%B3%D9%83%D8%B1%D9%8A-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D9%81%D8%AA%D9%87-%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86",
-      "published": "Fri, 01 Jan 2027 17:02:19 GMT"
+      "url": "https://www.skynewsarabia.com/middle-east/1915185-%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%D9%8A%D9%86-%D8%AA%D8%B9%D9%84%D9%86-%D8%A7%D9%84%D8%AA%D8%B5%D8%AF%D9%8A-%D9%84%D8%A7%D8%B9%D8%AA%D8%AF%D8%A7%D8%A1%D8%A7%D8%AA-%D8%AC%D9%88%D9%8A%D8%A9-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86%D9%8A%D8%A9",
+      "published": "Sat, 02 Jan 2027 03:49:24 GMT"
     },
     {
-      "headline": "مقاتلات سويدية و100 طائرة \"إف-16\".. زيلينسكي يكشف خطة التسلح",
+      "headline": "\"أم القنابل\".. ما هي قنبلة GBU-43 المستخدمة ضد إيران؟",
       "source": "Sky News Arabia",
-      "url": "https://www.skynewsarabia.com/world/1915094-%D9%85%D9%82%D8%A7%D8%AA%D9%84%D8%A7%D8%AA-%D8%B3%D9%88%D9%8A%D8%AF%D9%8A%D8%A9-%D9%88100-%D8%B7%D8%A7%D8%A6%D8%B1%D8%A9-%D8%A5%D9%81-16-%D8%B2%D9%8A%D9%84%D9%8A%D9%86%D8%B3%D9%83%D9%8A-%D9%8A%D9%83%D8%B4%D9%81-%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%AA%D8%B3%D9%84%D8%AD",
-      "published": "Fri, 01 Jan 2027 17:01:07 GMT"
+      "url": "https://www.skynewsarabia.com/world/1915184-%D8%A3%D9%85-%D8%A7%D9%84%D9%82%D9%86%D8%A7%D8%A8%D9%84-%D9%87%D9%8A-%D9%82%D9%86%D8%A8%D9%84%D8%A9-gbu-43-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%AE%D8%AF%D9%85%D8%A9-%D8%B6%D8%AF-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86",
+      "published": "Sat, 02 Jan 2027 03:44:41 GMT"
     },
     {
-      "headline": "فيديو لحادث مروّع في الهند يسفر عن سقوط قتلى",
+      "headline": "إيران تعلن تعرض منشأة فوردو النووية لهجوم أميركي إسرائيلي",
       "source": "Sky News Arabia",
-      "url": "https://www.skynewsarabia.com/varieties/1915078-%D9%81%D9%8A%D8%AF%D9%8A%D9%88-%D9%84%D8%AD%D8%A7%D8%AF%D8%AB-%D9%85%D8%B1%D9%88%D8%B9-%D8%A7%D9%84%D9%87%D9%86%D8%AF-%D9%8A%D8%B3%D9%81%D8%B1-%D8%B3%D9%82%D9%88%D8%B7-%D9%82%D8%AA%D9%84%D9%89",
-      "published": "Fri, 01 Jan 2027 16:34:10 GMT"
+      "url": "https://www.skynewsarabia.com/middle-east/1915183-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%AA%D8%B9%D9%84%D9%86-%D8%AA%D8%B9%D8%B1%D8%B6-%D9%85%D9%86%D8%B4%D8%A3%D8%A9-%D9%81%D9%88%D8%B1%D8%AF%D9%88-%D8%A7%D9%84%D9%86%D9%88%D9%88%D9%8A%D8%A9-%D9%84%D9%87%D8%AC%D9%88%D9%85-%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A",
+      "published": "Sat, 02 Jan 2027 03:24:03 GMT"
     },
     {
-      "headline": "فيديو: الروبوتات تدخل المستطيل الأخضر.. ماذا كشفت \"تسلا\"؟",
+      "headline": "قطر تعلن التصدي لهجمات جوية معادية",
       "source": "Sky News Arabia",
-      "url": "https://www.skynewsarabia.com/technology/1915107-%D9%81%D9%8A%D8%AF%D9%8A%D9%88-%D8%A7%D9%84%D8%B1%D9%88%D8%A8%D9%88%D8%AA%D8%A7%D8%AA-%D8%AA%D8%AF%D8%AE%D9%84-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%B7%D9%8A%D9%84-%D8%A7%D9%84%D8%A3%D8%AE%D8%B6%D8%B1-%D9%83%D8%B4%D9%81%D8%AA-%D8%AA%D8%B3%D9%84%D8%A7",
-      "published": "Fri, 01 Jan 2027 16:19:23 GMT"
+      "url": "https://www.skynewsarabia.com/middle-east/1915182-%D9%82%D8%B7%D8%B1-%D8%AA%D8%B9%D9%84%D9%86-%D8%A7%D9%84%D8%AA%D8%B5%D8%AF%D9%8A-%D9%84%D9%87%D8%AC%D9%85%D8%A7%D8%AA-%D8%AC%D9%88%D9%8A%D8%A9-%D9%85%D8%B9%D8%A7%D8%AF%D9%8A%D8%A9",
+      "published": "Sat, 02 Jan 2027 03:08:19 GMT"
     },
     {
-      "headline": "مسيرات كوبا ونيكاراغوا.. الاستخبارات الأميركية تكشف دور بكين",
+      "headline": "ترامب بعد استهداف خامنئي: سنعرف مصيره خلال يوم أو اثنين",
       "source": "Sky News Arabia",
-      "url": "https://www.skynewsarabia.com/world/1915116-%D9%85%D8%B3%D9%8A%D8%B1%D8%A7%D8%AA-%D9%83%D9%88%D8%A8%D8%A7-%D9%88%D9%86%D9%8A%D9%83%D8%A7%D8%B1%D8%A7%D8%BA%D9%88%D8%A7-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AE%D8%A8%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A%D8%A9-%D8%AA%D9%83%D8%B4%D9%81-%D8%AF%D9%88%D8%B1-%D8%A8%D9%83%D9%8A%D9%86",
-      "published": "Fri, 01 Jan 2027 16:18:35 GMT"
+      "url": "https://www.skynewsarabia.com/middle-east/1915179-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D8%A7%D9%81-%D8%AE%D8%A7%D9%85%D9%86%D8%A6%D9%8A-%D8%B3%D9%86%D8%B9%D8%B1%D9%81-%D9%85%D8%B5%D9%8A%D8%B1%D9%87-%D9%8A%D9%88%D9%85-%D8%A7%D8%AB%D9%86%D9%8A%D9%86",
+      "published": "Sat, 02 Jan 2027 02:31:52 GMT"
     },
     {
-      "headline": "بـ7 أرقام قياسية.. مهرجان الشيخ زايد يستقبل 2027",
+      "headline": "مقتل كبير المفاوضين النوويين الإيرانيين السابق وأسرته",
       "source": "Sky News Arabia",
-      "url": "https://www.skynewsarabia.com/varieties/1915096-%D8%A87-%D8%A3%D8%B1%D9%82%D8%A7%D9%85-%D9%82%D9%8A%D8%A7%D8%B3%D9%8A%D8%A9-%D9%85%D9%87%D8%B1%D8%AC%D8%A7%D9%86-%D8%A7%D9%84%D8%B4%D9%8A%D8%AE-%D8%B2%D8%A7%D9%8A%D8%AF-%D9%8A%D8%B3%D8%AA%D9%82%D8%A8%D9%84-2027",
-      "published": "Fri, 01 Jan 2027 15:30:04 GMT"
+      "url": "https://www.skynewsarabia.com/middle-east/1915176-%D9%85%D9%82%D8%AA%D9%84-%D9%83%D8%A8%D9%8A%D8%B1-%D8%A7%D9%84%D9%85%D9%81%D8%A7%D9%88%D8%B6%D9%8A%D9%86-%D8%A7%D9%84%D9%86%D9%88%D9%88%D9%8A%D9%8A%D9%86-%D8%A7%D9%84%D8%A5%D9%8A%D8%B1%D8%A7%D9%86%D9%8A%D9%8A%D9%86-%D8%A7%D9%84%D8%B3%D8%A7%D8%A8%D9%82-%D9%88%D8%A3%D8%B3%D8%B1%D8%AA%D9%87",
+      "published": "Sat, 02 Jan 2027 02:14:02 GMT"
     },
     {
-      "headline": "هجوم دموي.. أعلى حصيلة قتلى في غزة منذ تولي آيزنكوت منصبه",
+      "headline": "السعودية تعلن اعتراض وتدمير 5 صواريخ إيرانية",
       "source": "Sky News Arabia",
-      "url": "https://www.skynewsarabia.com/middle-east/1915102-%D9%87%D8%AC%D9%88%D9%85-%D8%AF%D9%85%D9%88%D9%8A-%D8%A3%D8%B9%D9%84%D9%89-%D8%AD%D8%B5%D9%8A%D9%84%D8%A9-%D9%82%D8%AA%D9%84%D9%89-%D8%BA%D8%B2%D8%A9-%D8%AA%D9%88%D9%84%D9%8A-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%85%D9%86%D8%B5%D8%A8%D9%87",
-      "published": "Fri, 01 Jan 2027 15:29:23 GMT"
+      "url": "https://www.skynewsarabia.com/middle-east/1915174-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%AA%D8%B9%D9%84%D9%86-%D8%A7%D8%B9%D8%AA%D8%B1%D8%A7%D8%B6-%D9%88%D8%AA%D8%AF%D9%85%D9%8A%D8%B1-5-%D8%B5%D9%88%D8%A7%D8%B1%D9%8A%D8%AE-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86%D9%8A%D8%A9",
+      "published": "Sat, 02 Jan 2027 02:03:36 GMT"
+    },
+    {
+      "headline": "الجيش الكويتي يعلن التصدي لهجمات إيرانية",
+      "source": "Sky News Arabia",
+      "url": "https://www.skynewsarabia.com/middle-east/1915173-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA%D9%8A-%D9%8A%D8%B9%D9%84%D9%86-%D8%A7%D9%84%D8%AA%D8%B5%D8%AF%D9%8A-%D9%84%D9%87%D8%AC%D9%85%D8%A7%D8%AA-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86%D9%8A%D8%A9",
+      "published": "Sat, 02 Jan 2027 01:46:00 GMT"
     }
   ]
 }
